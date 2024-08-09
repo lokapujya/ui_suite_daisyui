@@ -1,0 +1,74 @@
+card:
+  label: Card
+  description: Cards are used to group and display content in a way that is easily readable.
+  links:
+    - https://daisyui.com/components/card/
+  category: Data display
+  variants:
+    default:
+      label: Default
+    compact:
+      label: Compact
+    side:
+      label: Side
+    responsive:
+      label: Responsive
+  settings:
+    heading_level:
+      type: "select"
+      label: "Heading level"
+      options:
+        2: "h2 (Default)"
+        3: "h3"
+        4: "h4"
+        5: "h5"
+        6: "h6"
+      preview: 2
+      allow_expose: true
+      allow_token: true
+    image_bottom:
+      type: boolean
+      label: Image bottom
+      description: "Do you want to display image at bottom of the card?"
+    centered:
+      type: boolean
+      label: Centered
+      description: "Do you want to display centered card body?"
+    image_full:
+      type: boolean
+      label: Image full
+      description: "Do you want to display image full?"
+    actions_top:
+      type: boolean
+      label: Actions top
+      description: "Do you want to display actions on top of the card body?"
+  fields:
+    image:
+      label: Image
+      type: render
+      description: "Card image."
+      preview:
+        theme: "image"
+        uri: "https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
+        alt: "Shoes"
+    title:
+      label: Title
+      type: text
+      description: "Card title. Plain text."
+      preview: "Shoes!"
+    text:
+      label: Text
+      type: text
+      description: "Card text."
+      preview:
+        type: html_tag
+        tag: p
+        value: "If a dog chews shoes whose shoes does he choose?"
+    actions:
+      label: Actions
+      type: render
+      preview:
+        type: pattern
+        id: button
+        variant: primary
+        label: "Buy Now"

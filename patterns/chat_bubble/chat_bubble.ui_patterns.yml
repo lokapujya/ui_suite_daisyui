@@ -1,0 +1,55 @@
+chat_bubble:
+  label: Chat bubble
+  description: Chat bubbles are used to show one line of conversation and all its data, including the author image, author name, time, etc.
+  links:
+    - https://daisyui.com/components/chat/
+  category: Data display
+  variants:
+    default:
+      label: Default
+    primary:
+      label: Primary
+    secondary:
+      label: Secondary
+    accent:
+      label: Accent
+    info:
+      label: Info
+    success:
+      label: Success
+    warning:
+      label: Warning
+    error:
+      label: Error
+  settings:
+    position:
+      type: select
+      label: Position
+      description: "Start or end position."
+      options:
+        start: Start
+        end: End
+  fields:
+    avatar:
+      label: Avatar
+      type: render
+      preview:
+        theme: "image"
+        uri: "https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp"
+        alt: "Tailwind CSS chat bubble component"
+    header:
+      label: Header
+      type: text
+      preview: "Obi-Wan Kenobi"
+    time:
+      label: Time
+      type: text
+      preview: "12:45"
+    text:
+      label: Text
+      type: text
+      preview: "You were the Chosen One!"
+    footer:
+      label: Footer
+      type: text
+      preview: "Delivered"

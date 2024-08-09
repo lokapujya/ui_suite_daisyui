@@ -1,0 +1,39 @@
+{% set attributes = attributes.addClass('btn') %}
+
+{% set attributes = attributes.setAttribute('onclick', modal_id ~ '.showModal()') %}
+
+{% set modal_dialog_attributes = create_attribute().setAttribute('id', modal_id).addClass('modal') %}
+{% if responsive %}
+  {% set modal_dialog_attributes = modal_dialog_attributes.addClass(['modal-' ~ responsive, 'sm:modal-middle']) %}
+{% endif %}
+
+<!-- Open the modal using ID.showModal() method -->
+<button {{ attributes }}>{{ open_label }}</button>
+<dialog {{ modal_dialog_attributes }}>
+  {% if custom_width %}
+    <div class="modal-box w-11/12 max-w-5xl">
+  {% else %}
+    <div class="modal-box">
+  {% endif %}
+  {% if close_corner %}
+    <form method="dialog">
+      <button class="btn btn-sm btn-circle btn-ghost absolute right-2 top-2">✕</button>
+    </form>
+  {% endif %}
+  <h3 class="font-bold text-lg">{{ title }}</h3>
+  <p class="py-4">{{ message }}</p>
+
+  {% if not close_corner and not close_outside %}
+    <div class="modal-action">
+      <form method="dialog">
+        <button class="btn">{{ close_label }}</button>
+      </form>
+    </div>
+  {% endif %}
+  </div>
+  {% if close_outside %}
+    <form method="dialog" class="modal-backdrop">
+      <button>close</button>
+    </form>
+  {% endif %}
+</dialog>

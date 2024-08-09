@@ -1,0 +1,34 @@
+progress:
+  label: Progress
+  description: Progress bar can be used to show the progress of a task or to show the passing of time.
+  links:
+    - https://daisyui.com/components/progress/
+  category: Feedback
+  variants:
+    default:
+      label: Default
+    primary:
+      label: Primary
+    secondary:
+      label: Secondary
+    accent:
+      label: Accent
+    info:
+      label: Info
+    success:
+      label: Success
+    warning:
+      label: Warning
+    error:
+      label: Error
+  settings:
+    value:
+      type: textfield
+      label: Value
+      description: Value of progress
+      preview: "10"
+    max:
+      type: textfield
+      label: Max
+      description: Max of progress, if missing component will display as indeterminate
+      preview: "100"

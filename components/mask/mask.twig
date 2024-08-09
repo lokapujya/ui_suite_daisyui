@@ -1,0 +1,11 @@
+{% set image = image|add_class('mask') %}
+
+{% if variant %}
+{% set attributes = attributes.addClass('mask-' ~ variant) %}
+{% endif %}
+
+{% for attribute, value in attributes %}
+    {% set image = image|set_attribute(attribute, value) %}
+{% endfor %}
+
+{{ image }}

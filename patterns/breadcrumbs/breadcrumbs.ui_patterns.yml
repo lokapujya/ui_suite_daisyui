@@ -1,0 +1,26 @@
+breadcrumbs:
+  label: Breadcrumbs
+  description: Breadcrumbs helps users to navigate through the website.
+  links:
+    - https://daisyui.com/components/breadcrumbs/
+  category: Navigation
+  settings:
+    items:
+      type: links
+      label: Items
+      description: "Each item can contain: title, url."
+      preview:
+        - title: Home
+          url: "#"
+        - title: Library
+          url: "#"
+        - title: Data
+        - title: Data
+        - title: Data
+        - title: Data
+        - title: Data
+    max_width:
+      type: boolean
+      label: Max-width
+      description: "Do you want to set max-width so that the list gets larger than the container and will scroll?"
+      preview: True

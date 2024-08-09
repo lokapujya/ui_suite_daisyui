@@ -1,0 +1,82 @@
+button:
+  label: Button
+  description: Buttons allow the user to take actions or make choices.
+  links:
+    - https://daisyui.com/components/button/
+  category: Actions
+  variants:
+    default:
+      label: Default
+    neutral:
+      label: Neutral
+    primary:
+      label: Primary
+    secondary:
+      label: Secondary
+    accent:
+      label: Accent
+    ghost:
+      label: Ghost
+    link:
+      label: Link
+    info:
+      label: Info
+    success:
+      label: Success
+    warning:
+      label: Warning
+    error:
+      label: Error
+  settings:
+    active:
+      type: "boolean"
+      label: "Active?"
+      description: "It is possible to set button as active?"
+    outline:
+      type: "boolean"
+      label: "Outlined?"
+      description: "It is possible to outline any button?"
+    size:
+      type: select
+      label: Size
+      description: "It is possible to set the size of buttons."
+      options:
+        xs: Extra small
+        sm: Small
+        md: Medium
+        lg: Large
+      preview: md
+    wide:
+      type: "boolean"
+      label: "Wide?"
+      description: "It is possible to display a wide button."
+    glass:
+      type: "boolean"
+      label: "Glass?"
+      description: "It is possible to display a glass button."
+    url:
+      type: "url"
+      label: "URL"
+      description: "The button URL. Optional."
+      preview: https://example.com
+    disabled:
+      type: "boolean"
+      label: "Disable?"
+      description: "It is possible to set button as disabled?"
+    square:
+      type: "boolean"
+      label: "Square?"
+      description: "It is possible to display button as squared?"
+    circle:
+      type: "boolean"
+      label: "Circle?"
+      description: "It is possible to display button as circled?"
+    _block:
+      type: "boolean"
+      label: "Block?"
+      description: "It is possible to display button as a block?"
+  fields:
+    label:
+      label: Label
+      type: text
+      preview: Label

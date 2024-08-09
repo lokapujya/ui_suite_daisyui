@@ -1,0 +1,84 @@
+carousel:
+  label: Carousel
+  description: Carousel show images or content in a scrollable area.
+  links:
+    - https://daisyui.com/components/carousel
+  category: Data display
+  variants:
+    default:
+      label: Snap to start
+    center:
+      label: Snap to center
+    end:
+      label: Snap to end
+  settings:
+    carousel_id:
+      type: machine_name
+      label: HTML ID
+      description: Will be automatically generated if empty.
+    full_width:
+      type: "boolean"
+      label: "Full width items?"
+      description: "Carousel with full width items"
+    vertical:
+      type: "boolean"
+      label: "Vertical?"
+      description: "Vertical carousel"
+    half_width:
+      type: "boolean"
+      label: "Half width?"
+      description: "Carousel with half width items"
+    full_bleed:
+      type: "boolean"
+      label: "Full bleed?"
+      description: "Full-bleed carousel"
+    indicator_buttons:
+      type: "boolean"
+      label: "Indicator buttons?"
+      description: "Carousel with indicator buttons"
+      preview: True
+    next_prev_buttons:
+      type: "boolean"
+      label: "Next/Prev buttons?"
+      description: "Carousel with next/prev buttons"
+      preview: True
+  fields:
+    items:
+      label: Items
+      type: render
+      preview:
+        - type: html_tag
+          tag: img
+          attributes:
+            src: https://img.daisyui.com/images/stock/photo-1559703248-dcaaec9fab78.webp
+            alt: Burger
+        - type: html_tag
+          tag: img
+          attributes:
+            src: https://img.daisyui.com/images/stock/photo-1565098772267-60af42b81ef2.webp
+            alt: Burger
+        - type: html_tag
+          tag: img
+          attributes:
+            src: https://img.daisyui.com/images/stock/photo-1572635148818-ef6fd45eb394.webp
+            alt: Burger
+        - type: html_tag
+          tag: img
+          attributes:
+            src: https://img.daisyui.com/images/stock/photo-1494253109108-2e30c049369b.webp
+            alt: Burger
+        - type: html_tag
+          tag: img
+          attributes:
+            src: https://img.daisyui.com/images/stock/photo-1550258987-190a2d41a8ba.webp
+            alt: Burger
+        - type: html_tag
+          tag: img
+          attributes:
+            src: https://img.daisyui.com/images/stock/photo-1559181567-c3190ca9959b.webp
+            alt: Burger
+        - type: html_tag
+          tag: img
+          attributes:
+            src: https://img.daisyui.com/images/stock/photo-1601004890684-d8cbf643f5f2.webp
+            alt: Burger

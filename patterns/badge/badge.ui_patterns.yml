@@ -1,0 +1,48 @@
+badge:
+  label: Badge
+  description: Badges are used to inform the user of the status of specific data.
+  links:
+    - https://daisyui.com/components/badge/
+  category: Data display
+  variants:
+    default:
+      label: Default
+    neutral:
+      label: Neutral
+    primary:
+      label: Primary
+    secondary:
+      label: Secondary
+    accent:
+      label: Accent
+    ghost:
+      label: Ghost
+    info:
+      label: Info
+    success:
+      label: Success
+    warning:
+      label: Warning
+    error:
+      label: Error
+  settings:
+    outline:
+      type: "boolean"
+      label: "Outlined?"
+      description: "It is possible to outline any badge?"
+      preview: True
+    size:
+      type: select
+      label: Size
+      description: "It is possible to set the size of badges."
+      options:
+        xs: Extra small
+        sm: Small
+        md: Medium
+        lg: Large
+      preview: lg
+  fields:
+    label:
+      label: Label
+      type: text
+      preview: Label

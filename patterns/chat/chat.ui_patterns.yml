@@ -1,0 +1,33 @@
+chat:
+  label: Chat
+  description: Chat is used to show lines of conversation and all their data, including author images, author names, times, etc.
+  links:
+    - https://daisyui.com/components/chat/
+  category: Data display
+  fields:
+    items:
+      label: Items
+      description: Expect a list of chat bubble components
+      type: render
+      preview:
+        - type: pattern
+          id: chat_bubble
+          avatar:
+            theme: "image"
+            uri: "https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp"
+            alt: "Tailwind CSS chat bubble component"
+          header: "Obi-Wan Kenobi"
+          time: "12:45"
+          text: "You were the Chosen One!"
+          footer: "Delivered"
+        - type: pattern
+          id: chat_bubble
+          position: end
+          avatar:
+            theme: "image"
+            uri: "https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp"
+            alt: "Tailwind CSS chat bubble component"
+          header: "Anakin"
+          time: "12:46"
+          text: "I hate you!"
+          footer: "Seen at 12:46"

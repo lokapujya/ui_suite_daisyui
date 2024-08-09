@@ -1,0 +1,7 @@
+{% set attributes = attributes.addClass(['bg-base-100', 'shadow-xl']) %}
+
+{% if variant != 'side' and variant != 'responsive' %}
+{% set attributes = attributes.addClass('w-96') %}
+{% endif %}
+
+{% extends 'pattern-card.html.twig' %}

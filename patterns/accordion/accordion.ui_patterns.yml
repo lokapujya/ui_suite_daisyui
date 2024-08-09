@@ -1,0 +1,45 @@
+accordion:
+  label: Accordion
+  description: Accordion is used for showing and hiding content but only one item can stay open at a time.
+  links:
+    - https://daisyui.com/components/accordion/
+  category: Data display
+  fields:
+    items:
+      label: Items
+      description: Expect a list of Collapses with accordion_id filled with same value
+      type: render
+      preview:
+        - type: pattern
+          id: collapse
+          title: "Click to open this one and close others"
+          content: "Hello"
+          accordion_id: "my-accordion-1"
+          arrow: True
+          checked: True
+          attributes:
+            class: bg-base-200
+        - type: pattern
+          id: collapse
+          title: "Click to open this one and close others"
+          content: "Hello"
+          accordion_id: "my-accordion-1"
+          arrow: True
+          attributes:
+            class: bg-base-200
+        - type: pattern
+          id: collapse
+          title: "Click to open this one and close others"
+          content: "Hello"
+          accordion_id: "my-accordion-1"
+          arrow: True
+          attributes:
+            class: bg-base-200
+        - type: pattern
+          id: collapse
+          title: "Click to open this one and close others"
+          content: "Hello"
+          accordion_id: "my-accordion-1"
+          arrow: True
+          attributes:
+            class: bg-base-200

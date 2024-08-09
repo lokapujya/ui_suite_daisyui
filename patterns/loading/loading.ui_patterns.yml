@@ -1,0 +1,44 @@
+loading:
+  label: Loading
+  description: Loading shows an animation to indicate that something is loading.
+  links:
+    - https://daisyui.com/components/loading/
+  category: Feedback
+  variants:
+    default:
+      label: Default
+    spinner:
+      label: Spinner
+    dots:
+      label: Dots
+    ring:
+      label: Ring
+    ball:
+      label: Ball
+    bars:
+      label: Bars
+    infinity:
+      label: Infinity
+  settings:
+    color:
+      type: select
+      label: Color
+      description: "Loading with colors?"
+      options:
+        primary: Primary
+        secondary: Secondary
+        accent: Accent
+        neutral: Neutral
+        info: Info
+        success: Success
+        warning: Warning
+        error: Error
+    size:
+      type: select
+      label: Size
+      description: "It is possible to set the size of loading."
+      options:
+        xs: Extra small
+        sm: Small
+        md: Medium
+        lg: Large

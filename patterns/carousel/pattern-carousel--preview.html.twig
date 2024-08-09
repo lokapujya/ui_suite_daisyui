@@ -1,0 +1,19 @@
+{% set attributes = attributes.addClass('rounded-box') %}
+
+{% if full_width %}
+  {% set attributes = attributes.addClass('w-64') %}
+{% endif %}
+
+{% if vertical %}
+  {% set attributes = attributes.addClass('h-96') %}
+{% endif %}
+
+{% if half_width %}
+  {% set attributes = attributes.addClass('w-96') %}
+{% endif %}
+
+{% if full_bleed %}
+  {% set attributes = attributes.addClass(['bg-neutral', 'max-w-md', 'space-x-4', 'p-4']) %}
+{% endif %}
+
+{% extends 'pattern-carousel.html.twig' %}

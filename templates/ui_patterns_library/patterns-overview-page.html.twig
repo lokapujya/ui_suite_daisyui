@@ -1,0 +1,44 @@
+{#
+/**
+ * @file
+ * UI Pattern library page template, override this in your theme.
+ */
+#}
+
+{% if patterns is not empty %}
+<div class="grid grid-cols-4 gap-4">
+<div>
+  <h2 class="text-primary font-bold">{{ 'Available components'|t }}</h2>
+
+  {# List of available patterns with anchor links. #}
+  {% for group_name, group_patterns in patterns %}
+    {% if patterns|length > 1 %}
+    <h3 class="text-secondary font-medium py-2">{{ group_name }}</h3>
+    {% endif %}
+    <ul>
+    {% for pattern_name, pattern in group_patterns %}
+      <li class="py-1">
+        <a href="#{{ pattern_name }}">{{ pattern.label }}</a>
+      </li>
+    {% endfor %}
+    </ul>
+  {% endfor %}
+  </nav>
+
+</div>
+<div class="col-span-3">
+
+  {% for group_patterns in patterns %}
+    {% for pattern_name, pattern in group_patterns %}
+      <div class="pattern-preview pattern-preview__{{ pattern.definition.id }}" id="{{ pattern_name }}">
+        <h3 class="text-2xl my-5"><a href="{{ url('ui_patterns.patterns.single', {name: pattern_name}) }}">{{ pattern.label }}</a></h3>
+        {{ pattern.meta }}
+        {{ pattern.rendered }}
+      </div>
+      <hr class="my-5">
+    {% endfor %}
+  {% endfor %}
+
+</div>
+
+{% endif %}

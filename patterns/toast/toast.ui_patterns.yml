@@ -1,0 +1,37 @@
+toast:
+  label: Toast
+  description: Toast is a wrapper to stack elements, positioned on the corner of page.
+  links:
+    - https://daisyui.com/components/toast/
+  category: Feedback
+  settings:
+    position_x:
+      type: select
+      label: Position x
+      description: "Position on horizontal axe."
+      options:
+        start: Start
+        center: Center
+        end: End
+    position_y:
+      type: select
+      label: Position y
+      description: "Position on vertical axe."
+      options:
+        top: Top
+        middle: Middle
+        bottom: Bottom
+  fields:
+    items:
+      label: Items
+      description: Expect a list of items
+      type: render
+      preview:
+        - type: pattern
+          id: alert
+          variant: info
+          message: New mail arrived.
+        - type: pattern
+          id: alert
+          variant: success
+          message: Message sent successfully.

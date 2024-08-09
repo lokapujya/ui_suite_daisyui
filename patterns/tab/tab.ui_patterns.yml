@@ -1,0 +1,23 @@
+tab:
+  label: (Tab)
+  description: Tab item shows a link in a tabbed format.
+  links:
+    - https://daisyui.com/components/tab/
+  category: Navigation
+  settings:
+    active:
+      type: "boolean"
+      label: "Active link"
+      description: "Css class for whether the link corresponds to the current url."
+      preview: True
+  fields:
+    link:
+      type: "render"
+      label: "Link"
+      description: "The link item."
+      preview:
+        type: "html_tag"
+        tag: "a"
+        value: "Link"
+        attributes:
+          href: "https://example.com"

@@ -1,0 +1,16 @@
+name: UI Suite DaisyUI
+description: "DaisyUI adds component class names to Tailwind CSS so you can make beautiful websites faster than ever."
+type: theme
+base theme: false
+core_version_requirement: ^10
+dependencies:
+  - ui_patterns:ui_patterns (>=2.0)
+  - ui_styles:ui_styles_block
+libraries:
+  - ui_suite_daisyui/daisy
+regions:
+  header: Header
+  content: Content
+  sidebar_first: Sidebar - First
+  sidebar_second: Sidebar - Second
+  footer: Footer

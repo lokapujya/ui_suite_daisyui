@@ -1,0 +1,136 @@
+table:
+  label: "Table"
+  description: "Table can be used to show a list of data in a table format."
+  links:
+    - https://daisyui.com/components/table/
+  category: Data display
+  variants:
+    xs: Extra small
+    sm: Small
+    md: Medium
+    lg: Large
+  settings:
+    zebra:
+      type: "boolean"
+      label: "Zebra"
+      description: "Table with Zebra display"
+    pinned_rows:
+      type: "boolean"
+      label: "Pinned rows?"
+      description: "Table with pinned-rows"
+    pinned_cols:
+      type: "boolean"
+      label: "Pinned cols?"
+      description: "Table with pinned-cols"
+  fields:
+    header:
+      type: "Render"
+      label: "Header"
+      description: "A sequence of cell components."
+      preview:
+        - type: pattern
+          id: table_cell
+          tag: th
+          content: ""
+        - type: pattern
+          id: table_cell
+          tag: th
+          content: "Name"
+        - type: pattern
+          id: table_cell
+          tag: th
+          content: "Job"
+        - type: pattern
+          id: table_cell
+          tag: th
+          content: "Company"
+        - type: pattern
+          id: table_cell
+          tag: th
+          content: "Location"
+        - type: pattern
+          id: table_cell
+          tag: th
+          content: ""
+    body:
+      type: "Render"
+      label: "Header"
+      description: "A sequence of cell components."
+      preview:
+        - - type: pattern
+            id: table_cell
+            tag: th
+            content: "1"
+          - type: pattern
+            id: table_cell
+            tag: td
+            content: "Cy Ganderton"
+          - type: pattern
+            id: table_cell
+            tag: td
+            content: "Quality Control Specialist"
+          - type: pattern
+            id: table_cell
+            tag: td
+            content: "Littel, Schaden and Vandervort"
+          - type: pattern
+            id: table_cell
+            tag: td
+            content: "Canada"
+          - type: pattern
+            id: table_cell
+            tag: th
+            content: "1"
+        - - type: pattern
+            id: table_cell
+            tag: th
+            content: "2"
+          - type: pattern
+            id: table_cell
+            tag: td
+            content: "Hart Hagerty"
+          - type: pattern
+            id: table_cell
+            tag: td
+            content: "Desktop Support Technician"
+          - type: pattern
+            id: table_cell
+            tag: td
+            content: "Zemlak, Daniel and Leannon"
+          - type: pattern
+            id: table_cell
+            tag: td
+            content: "United States"
+          - type: pattern
+            id: table_cell
+            tag: th
+            content: "2"
+    footer:
+      type: "Render"
+      label: "Footer"
+      description: "A sequence of cell components."
+      preview:
+        - type: pattern
+          id: table_cell
+          tag: th
+          content: ""
+        - type: pattern
+          id: table_cell
+          tag: th
+          content: "Name"
+        - type: pattern
+          id: table_cell
+          tag: th
+          content: "Job"
+        - type: pattern
+          id: table_cell
+          tag: th
+          content: "Company"
+        - type: pattern
+          id: table_cell
+          tag: th
+          content: "Location"
+        - type: pattern
+          id: table_cell
+          tag: th
+          content: ""

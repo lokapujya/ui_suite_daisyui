@@ -1,0 +1,36 @@
+avatar_group:
+  label: (Avatar group)
+  description: Avatar groups are used to show a group of avatar.
+  links:
+    - https://daisyui.com/components/avatar/
+  category: Data display
+  fields:
+    items:
+      label: Items
+      description: Expect a list of Avatar item components
+      type: render
+      preview:
+        - type: pattern
+          id: avatar
+          size: w-12
+          image:
+            theme: "image"
+            uri: "https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp"
+        - type: pattern
+          id: avatar
+          size: w-12
+          image:
+            theme: "image"
+            uri: "https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp"
+        - type: pattern
+          id: avatar
+          size: w-12
+          image:
+            theme: "image"
+            uri: "https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp"
+        - type: pattern
+          id: avatar
+          size: w-12
+          image:
+            theme: "image"
+            uri: "https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp"

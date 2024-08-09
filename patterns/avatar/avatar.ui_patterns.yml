@@ -1,0 +1,71 @@
+avatar:
+  label: Avatar
+  description: Avatars are used to show a thumbnail representation of an individual or business in the interface.
+  links:
+    - https://daisyui.com/components/avatar/
+  category: Data display
+  variants:
+    default:
+      label: Default
+    online:
+      label: Online
+    offline:
+      label: Offline
+  settings:
+    size:
+      type: select
+      label: Size
+      description: "It is possible to set the size of avatars."
+      options:
+        w-8: "8"
+        w-12: "12"
+        w-16: "16"
+        w-20: "20"
+        w-24: "24"
+        w-28: "28"
+        w-32: "32"
+      preview: w-24
+    rounded:
+      type: select
+      label: Rounded
+      description: "It is possible to set rounded size of avatars."
+      options:
+        rounded: "Default"
+        rounded-xl: "Extra large"
+        rounded-full: "Full"
+      preview: rounded
+    mask:
+      type: select
+      label: Mask
+      description: "It is possible to set mask display to avatars."
+      options:
+        mask-squircle: "Squircle"
+        mask-heart: "Heart"
+        mask-hexagon: "Hexagon"
+        mask-hexagon-2: "Hexagon-2"
+        mask-decagon: "Decagon"
+        mask-pentagon: "Pentagon"
+        mask-diamond: "Diamond"
+        mask-square: "Square"
+        mask-circle: "Circle"
+        mask-parallelogram: "Parallelogram"
+        mask-parallelogram-2: "Parallelogram-2"
+        mask-parallelogram-3: "Parallelogram-3"
+        mask-parallelogram-4: "Parallelogram-4"
+        mask-star: "Star"
+        mask-star-2: "Star-2"
+        mask-triangle: "Triangle"
+        mask-triangle-2: "Triangle-2"
+        mask-triangle-3: "Triangle-3"
+        mask-triangle-4: "Triangle-4"
+    ring:
+      type: boolean
+      label: Ring
+      description: "Do you want to set ring around avatar?"
+  fields:
+    image:
+      label: Image
+      type: render
+      preview:
+        theme: "image"
+        uri: "https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp"

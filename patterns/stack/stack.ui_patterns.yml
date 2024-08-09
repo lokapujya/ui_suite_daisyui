@@ -1,0 +1,26 @@
+stack:
+  label: Stack
+  description: Stack visually puts elements on top of each other.
+  links:
+    - https://daisyui.com/components/stack/
+  category: Layout
+  fields:
+    items:
+      label: Items
+      description: Expect a list of items
+      type: render
+      preview:
+        - type: pattern
+          id: alert
+          title: Notification 1
+          message: You have 3 unread messages. Tap here to see.
+        - type: pattern
+          id: alert
+          variant: success
+          title: Notification 2
+          message: You have 3 unread messages. Tap here to see.
+        - type: pattern
+          id: alert
+          variant: warning
+          title: Notification 3
+          message: You have 3 unread messages. Tap here to see.

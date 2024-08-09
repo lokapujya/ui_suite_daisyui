@@ -1,0 +1,41 @@
+link:
+  label: Link
+  description: Link adds the missing underline style to links.
+  links:
+    - https://daisyui.com/components/link/
+  category: Navigation
+  variants:
+    default:
+      label: Default
+    primary:
+      label: Primary
+    secondary:
+      label: Secondary
+    accent:
+      label: Accent
+    neutral:
+      label: Neutral
+    success:
+      label: Success
+    info:
+      label: Info
+    warning:
+      label: Warning
+    error:
+      label: Error
+  settings:
+    url:
+      type: url
+      label: URL
+      description: The link URL. Optional.
+      preview: "/"
+    underline_hover:
+      type: boolean
+      label: Underline on hover
+      description: Show underline only on hover.
+      preview: True
+  fields:
+    label:
+      type: text
+      label: Label
+      preview: Simple Link

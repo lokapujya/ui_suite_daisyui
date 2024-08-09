@@ -1,0 +1,49 @@
+modal:
+  label: Modal
+  description: Modal is used to show a dialog or a box when you click a button.
+  links:
+    - https://daisyui.com/components/modal/
+  category: Actions
+  settings:
+    modal_id:
+      type: "token"
+      label: "Modal ID"
+      description: "The modal ID. Required."
+      preview: "my_modal_1"
+    close_outside:
+      type: "boolean"
+      label: "Clicked outside closes?"
+      description: "Dialog modal, closes when clicked outside."
+    close_corner:
+      type: "boolean"
+      label: "Clicked corner closes?"
+      description: "Dialog modal with a close button at corner."
+    custom_width:
+      type: "boolean"
+      label: "Set custom width?"
+      description: "Dialog modal with custom width."
+    responsive:
+      type: select
+      label: "Responsive modal?"
+      description: "Modal goes bottom or top or middle on mobile screen and goes middle on desktop."
+      options:
+        bottom: Bottom
+        middle: Middle
+        top: Top
+  fields:
+    open_label:
+      label: Button label
+      type: render
+      preview: open modal
+    close_label:
+      label: Button label
+      type: render
+      preview: Close
+    title:
+      label: Title
+      type: render
+      preview: Hello!
+    message:
+      label: Message
+      type: render
+      preview: Press ESC key or click to close me!

@@ -1,0 +1,53 @@
+mask:
+  label: Mask
+  description: Mask crops the content of the element to common shapes.
+  links:
+    - https://daisyui.com/components/mask/
+  category: Layout
+  variants:
+    squircle:
+      label: Squircle
+    heart:
+      label: Heart
+    hexagon:
+      label: Hexagon
+    hexagon-2:
+      label: Hexagon-2
+    decagon:
+      label: Decagon
+    pentagon:
+      label: Pentagon
+    diamond:
+      label: Diamond
+    square:
+      label: Square
+    circle:
+      label: Circle
+    parallelogram:
+      label: Parallelogram
+    parallelogram-2:
+      label: Parallelogram-2
+    parallelogram-3:
+      label: Parallelogram-3
+    parallelogram-4:
+      label: Parallelogram-4
+    star:
+      label: Star
+    star-2:
+      label: Star-2
+    triangle:
+      label: Triangle
+    triangle-2:
+      label: Triangle-2
+    triangle-3:
+      label: Triangle-3
+    triangle-4:
+      label: Triangle-4
+  fields:
+    image:
+      label: Image
+      type: render
+      preview:
+        theme: "image"
+        uri: "https://img.daisyui.com/images/stock/photo-1567653418876-5bb0e566e1c2.webp"
+        alt: "Lollipop"

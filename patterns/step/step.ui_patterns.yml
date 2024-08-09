@@ -1,0 +1,38 @@
+step:
+  label: Step
+  description: Step can be used to show a step in a process.
+  links:
+    - https://daisyui.com/components/steps/
+  category: Navigation
+  variants:
+    default:
+      label: Default
+    neutral:
+      label: Neutral
+    primary:
+      label: Primary
+    secondary:
+      label: Secondary
+    accent:
+      label: Accent
+    info:
+      label: Info
+    success:
+      label: Success
+    warning:
+      label: Warning
+    error:
+      label: Error
+  settings:
+    empty_data_content:
+      type: "boolean"
+      label: "Empty data content?"
+      description: "Show step empty data content."
+  fields:
+    data_content:
+      label: Data content
+      type: text
+    text:
+      label: Text
+      type: text
+      preview: "Register"
