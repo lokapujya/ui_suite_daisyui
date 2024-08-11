@@ -16,8 +16,4 @@
  * @ingroup themeable
  */
 #}
-{{ pattern('tab', {
-  attributes: attributes,
-  active: is_active,
-  link: link
-}) }}
+{{ component('ui_suite_daisyui:tab', {link: link}, {attributes: attributes, active: is_active|default(false)}) }}

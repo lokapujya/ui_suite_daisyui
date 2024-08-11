@@ -10,7 +10,5 @@
  */
 #}
 {% if breadcrumb %}
-  {{ pattern('breadcrumbs', {
-  items: breadcrumb
-}) }}
+  {{ component('ui_suite_daisyui:breadcrumbs', {}, {items: breadcrumb}) }}
 {% endif %}

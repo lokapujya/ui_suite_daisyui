@@ -34,7 +34,5 @@
  */
 #}
 {% if items %}
-  {{ pattern('pagination', {
-  items: items,
-}) }}
+  {{ component('ui_suite_daisyui:pagination', {}, {items: items}) }}
 {% endif %}

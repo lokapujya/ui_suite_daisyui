@@ -15,15 +15,9 @@
 #}
 {% if primary %}
   <h2 class="visually-hidden">{{ 'Primary tabs'|t }}</h2>
-  {{ pattern('tabs', {
-    variant: 'lifted',
-    items: primary
-  }) }}
+  {{ component('ui_suite_daisyui:tabs', {}, {variant: 'lifted', items: primary}) }}
 {% endif %}
 {% if secondary %}
   <h2 class="visually-hidden">{{ 'Secondary tabs'|t }}</h2>
-  {{ pattern('tabs', {
-    variant: 'bordered',
-    items: secondary
-  }) }}
+  {{ component('ui_suite_daisyui:tabs', {}, {variant: 'bordered', items: secondary}) }}
 {% endif %}
