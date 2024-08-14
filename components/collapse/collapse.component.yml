@@ -48,7 +48,7 @@ props:
     accordion_id:
       title: "Accordion ID"
       description: "To fill for collapse used inside an Accordion component."
-      $ref: "ui-patterns://string"
+      $ref: "ui-patterns://machine_name"
     checked:
       title: "Checked?"
       description: "To set to true for a collapse used inside an Accordion component."

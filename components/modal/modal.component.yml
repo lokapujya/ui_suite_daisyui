@@ -18,7 +18,7 @@ props:
     modal_id:
       title: "Modal ID"
       description: "The modal ID. Required."
-      $ref: "ui-patterns://string"
+      $ref: "ui-patterns://machine_name"
     close_outside:
       title: "Clicked outside closes?"
       description: "Dialog modal, closes when clicked outside."
