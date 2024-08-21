@@ -15,9 +15,9 @@
 #}
 {% if primary %}
   <h2 class="visually-hidden">{{ 'Primary tabs'|t }}</h2>
-  {{ component('ui_suite_daisyui:tabs', {}, {variant: 'lifted', items: primary}) }}
+  {{ component('ui_suite_daisyui:tabs', {}, {variant: 'lifted', items: primary, attributes: attributes.addClass('pb-3')}) }}
 {% endif %}
 {% if secondary %}
   <h2 class="visually-hidden">{{ 'Secondary tabs'|t }}</h2>
-  {{ component('ui_suite_daisyui:tabs', {}, {variant: 'bordered', items: secondary}) }}
+  {{ component('ui_suite_daisyui:tabs', {}, {variant: 'bordered', items: secondary, attributes: attributes.addClass('pb-3')}) }}
 {% endif %}

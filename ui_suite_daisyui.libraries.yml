@@ -1,8 +1,15 @@
 daisy:
+  remote: https://daisyui.com/
+  license: MIT
   css:
     theme:
       https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css: {}
-      https://unpkg.com/@tailwindcss/typography@0.1.2/dist/typography.min.css:
-        {}
   js:
     https://cdn.tailwindcss.com: {}
+
+tailwind_typography:
+  remote: https://github.com/tailwindlabs/tailwindcss-typography
+  license: MIT
+  css:
+    theme:
+      css/typography.css: {}

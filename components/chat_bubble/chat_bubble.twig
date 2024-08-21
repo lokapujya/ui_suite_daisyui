@@ -8,13 +8,7 @@
 {% endif %}
 
 <div {{ attributes }}>
-  {% if avatar %}
-  <div class="chat-image avatar">
-    <div class="w-10 rounded-full">
-      {{ avatar }}
-    </div>
-  </div>
-  {% endif %}
+  {{ avatar|add_class('chat-image') }}
   {% if header or time %}
   <div class="chat-header">
     {{ header }}

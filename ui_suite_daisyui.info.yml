@@ -3,14 +3,17 @@ description: "DaisyUI adds component class names to Tailwind CSS so you can make
 type: theme
 base theme: false
 core_version_requirement: ^10.3 || ^11
+logo: logo.png
 dependencies:
   - ui_patterns:ui_patterns (>=2.0)
   - ui_styles:ui_styles_block
 libraries:
   - ui_suite_daisyui/daisy
+  - ui_suite_daisyui/tailwind_typography
 regions:
-  header: Header
+  navbar_start: Navbar start
+  navbar_center: Navbar center
+  navbar_end: Navbar end
   content: Content
-  sidebar_first: Sidebar - First
-  sidebar_second: Sidebar - Second
+  side: Sidebar
   footer: Footer

@@ -45,35 +45,33 @@
  * @ingroup themeable
  */
 #}
-<div class="container mx-auto">
+<div class="container mx-auto prose pb-5">
 
-  <header role="banner">
-    {{ page.header }}
-  </header>
+  {{
+    component(
+      'ui_suite_daisyui:navbar',
+      {
+        start: page.navbar_start,
+        center: page.navbar_center,
+        end: page.navbar_end,
+      }
+    )
+  }}
 
   <a id="main-content" tabindex="-1"></a>{# link is in html.html.twig #}
-  <main role="main" class="grid grid-cols-12 gap-4">
+  <main role="main" class="grid grid-cols-12">
 
-    {% if page.sidebar_first or page.sidebar_second %}
+    {% if page.sidebar %}
     <div class="col-span-9">
-    {% elseif page.sidebar_first and page.sidebar_second %}
-    <div class="col-span-6">
-    {% else %}
-    <div class="col-span-12">
-    {% endif %}
       {{ page.content }}
     </div>
-
-    {% if page.sidebar_first %}
     <aside class="col-span-3" role="complementary">
-      {{ page.sidebar_first }}
+      {{ page.sidebar }}
     </aside>
-    {% endif %}
-
-    {% if page.sidebar_second %}
-    <aside class="col-span-3" role="complementary">
-      {{ page.sidebar_second }}
-    </aside>
+    {% else %}
+    <div class="col-span-12">
+      {{ page.content }}
+    </div>
     {% endif %}
 
   </main>

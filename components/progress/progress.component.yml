@@ -35,5 +35,5 @@ stories:
   preview:
     title: Preview
     props:
-      value: "10"
-      max: "100"
+      value: 10
+      max: 100
