@@ -1,15 +1,16 @@
-{% set attributes = attributes.addClass('btn') %}
+{%
+  set classes = [
+    'modal',
+    responsive ? 'modal-' ~ responsive,
+    responsive ? 'sm:modal-middle'
+  ]
+%}
 
-{% set attributes = attributes.setAttribute('onclick', modal_id ~ '.showModal()') %}
+{% set modal_id = modal_id|default('modal-' ~ random()) %}
 
-{% set modal_dialog_attributes = create_attribute().setAttribute('id', modal_id).addClass('modal') %}
-{% if responsive %}
-  {% set modal_dialog_attributes = modal_dialog_attributes.addClass(['modal-' ~ responsive, 'sm:modal-middle']) %}
-{% endif %}
+{% set attributes = attributes.setAttribute('id', modal_id).addClass(classes) %}
 
-<!-- Open the modal using ID.showModal() method -->
-<button {{ attributes }}>{{ open_label }}</button>
-<dialog {{ modal_dialog_attributes }}>
+<dialog {{ attributes }}>
   {% if custom_width %}
     <div class="modal-box w-11/12 max-w-5xl">
   {% else %}

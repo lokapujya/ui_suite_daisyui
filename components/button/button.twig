@@ -1,39 +1,22 @@
-{% set attributes = attributes.addClass('btn') %}
+{%
+  set classes = [
+    'btn',
+    variant and variant != 'default' ? 'btn-' ~ variant,
+    active ? 'btn-active',
+    outline ? 'btn-outline',
+    size ? 'btn-' ~ size,
+    wide ? 'btn-wide',
+    glass ? 'glass',
+    square ? 'btn-square',
+    circle ? 'btn-circle',
+    _block ? 'btn-block',
+  ]
+%}
 
-{% if variant %}
-{% set attributes = (variant != 'default') ? attributes.addClass('btn-' ~ variant) : attributes %}
-{% endif %}
+{% set attributes = attributes.addClass(classes) %}
 
-{% if active %}
-    {% set attributes = attributes.addClass('btn-active') %}
-{% endif %}
-
-{% if outline %}
-    {% set attributes = attributes.addClass('btn-outline') %}
-{% endif %}
-
-{% if size %}
-    {% set attributes = attributes.addClass('btn-' ~ size) %}
-{% endif %}
-
-{% if wide %}
-    {% set attributes = attributes.addClass('btn-wide') %}
-{% endif %}
-
-{% if glass %}
-    {% set attributes = attributes.addClass('glass') %}
-{% endif %}
-
-{% if square %}
-    {% set attributes = attributes.addClass('btn-square') %}
-{% endif %}
-
-{% if circle %}
-    {% set attributes = attributes.addClass('btn-circle') %}
-{% endif %}
-
-{% if _block %}
-    {% set attributes = attributes.addClass('btn-block') %}
+{% if modal_id %}
+  {% set attributes = attributes.setAttribute('onclick', modal_id ~ '.showModal()') %}
 {% endif %}
 
 {% if url or attributes.href %}

@@ -4,8 +4,6 @@ group: Actions
 links:
   - "https://daisyui.com/components/modal/"
 slots:
-  open_label:
-    title: "Button label"
   close_label:
     title: "Button label"
   title:
@@ -17,7 +15,7 @@ props:
   properties:
     modal_id:
       title: "Modal ID"
-      description: "The modal ID. Required."
+      description: "To be used in combination with Button component. Randomly generated if missing"
       $ref: "ui-patterns://machine_name"
     close_outside:
       title: "Clicked outside closes?"

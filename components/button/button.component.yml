@@ -66,6 +66,10 @@ props:
       title: URL
       description: "The button URL. Optional."
       $ref: "ui-patterns://url"
+    modal_id:
+      title: "Modal ID"
+      description: "To use in combination with Modal component, with same modal ID."
+      $ref: "ui-patterns://machine_name"
     disabled:
       title: "Disable?"
       description: "It is possible to set button as disabled?"
