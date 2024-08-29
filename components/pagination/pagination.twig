@@ -1,5 +1,5 @@
 {% if items %}
-<div {{ attributes.addClass('join') }}>
+<div {{ attributes.addClass('join', 'not-prose') }}>
 {% for item in items %}
   {% set item_attributes = item.attributes|default(create_attribute()) %}
     {% if size %}

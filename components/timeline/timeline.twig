@@ -1,7 +1,7 @@
 {% set attributes = (variant != 'default') ? attributes.addClass('timeline-' ~ variant) : attributes %}
 
 {% if items %}
-<ul {{ attributes.addClass('timeline') }}>
+<ul {{ attributes.addClass('timeline', 'not-prose') }}>
 {% for item in items %}
   <li>
   {% if not loop.first %}

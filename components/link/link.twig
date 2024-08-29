@@ -1,4 +1,4 @@
-{% set attributes = attributes.addClass('link') %}
+{% set attributes = attributes.addClass('link', 'not-prose') %}
 
 {% if variant %}
 {% set attributes = (variant != 'default') ? attributes.addClass('link-' ~ variant) : attributes %}

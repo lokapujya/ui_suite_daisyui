@@ -4,7 +4,7 @@
 
 {% set attributes = variant ? attributes.addClass('table-' ~ variant) : attributes %}
 
-<table{{ attributes.addClass('table') }}>
+<table{{ attributes.addClass('table', 'not-prose') }}>
 {% if header %}
   <thead>
     <tr>

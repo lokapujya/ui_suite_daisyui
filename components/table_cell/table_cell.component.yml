@@ -17,7 +17,7 @@ props:
         - th
         - td
       "meta:enum":
-        th: Head
+        th: "Head"
         td: "Data (default)"
 stories:
   preview:

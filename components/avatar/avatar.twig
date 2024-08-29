@@ -1,4 +1,4 @@
-{% set attributes = attributes.addClass('avatar').addClass('not-prose') %}
+{% set attributes = attributes.addClass(['avatar', 'not-prose']) %}
 
 {% if variant %}
 {% set attributes = (variant != 'default') ? attributes.addClass(variant) : attributes %}
