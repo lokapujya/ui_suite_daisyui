@@ -5,11 +5,4 @@ daisy:
     theme:
       https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css: {}
   js:
-    https://cdn.tailwindcss.com: {}
-
-tailwind_typography:
-  remote: https://github.com/tailwindlabs/tailwindcss-typography
-  license: MIT
-  css:
-    theme:
-      css/typography.css: {}
+    https://cdn.tailwindcss.com?plugins=typography: {}
