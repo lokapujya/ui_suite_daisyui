@@ -1,0 +1,13 @@
+{% set attributes = attributes.addClass('grid') %}
+
+{% set grid_cols = grid_cols|default('grid-cols-12') %}
+{% set attributes = attributes.addClass(grid_cols, grid_cols_lg, grid_cols_md, grid_cols_sm) %}
+
+{% set col_first_classes = [col_span, col_start, col_span_lg, col_start_lg, col_span_md, col_start_md, col_span_sm, col_start_sm] %}
+{% set col_first_attributes = create_attribute().addClass(col_first_classes) %}
+
+<div {{ attributes }}>
+  <div {{ col_first_attributes }}>
+    {{ col_first }}
+  </div>
+</div>

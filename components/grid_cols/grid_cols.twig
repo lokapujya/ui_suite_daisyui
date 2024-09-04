@@ -1,0 +1,8 @@
+{% set attributes = attributes.addClass('grid') %}
+
+{% set grid_cols = grid_cols|default('grid-cols-4') %}
+{% set attributes = attributes.addClass(gap, gap_lg, gap_md, gap_sm, grid_cols, grid_cols_lg, grid_cols_md, grid_cols_sm) %}
+
+<div {{ attributes }}>
+  {{ items }}
+</div>
