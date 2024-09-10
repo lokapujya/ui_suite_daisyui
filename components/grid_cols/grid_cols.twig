@@ -1,3 +1,7 @@
+{% if container %}
+  {% set attributes = attributes.addClass(['container', 'mx-auto']) %}
+{% endif %}
+
 {% set attributes = attributes.addClass('grid') %}
 
 {% set grid_cols = grid_cols|default('grid-cols-4') %}

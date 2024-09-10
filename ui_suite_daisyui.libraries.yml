@@ -6,3 +6,7 @@ daisy:
       https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css: {}
   js:
     https://cdn.tailwindcss.com?plugins=typography: {}
+custom_css:
+  css:
+    theme:
+      css/custom.css: {}

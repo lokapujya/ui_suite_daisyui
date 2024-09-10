@@ -9,6 +9,7 @@ dependencies:
   - ui_styles:ui_styles_block
 libraries:
   - ui_suite_daisyui/daisy
+  - ui_suite_daisyui/custom_css
 regions:
   navbar_start: Navbar start
   navbar_center: Navbar center

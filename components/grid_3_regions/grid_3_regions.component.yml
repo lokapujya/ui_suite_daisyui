@@ -3,6 +3,7 @@ description: "The grid system of tailwind CSS uses a series of utility classes f
 group: "Grid"
 links:
   - "https://daisyui.com/docs/layout-and-typography/"
+  - "https://tailwindcss.com/docs/container"
   - "https://tailwindcss.com/docs/grid-template-columns"
   - "https://tailwindcss.com/docs/grid-column"
   - "https://tailwindcss.com/docs/gap"
@@ -16,6 +17,10 @@ slots:
 props:
   type: object
   properties:
+    container:
+      title: "Container"
+      description: "Utilities for conrtolling if container class is injected in the markup."
+      $ref: "ui-patterns://boolean"
     gap:
       title: "Gap"
       description: "Utilities for controlling gutters between grid and flexbox items, for 'xl' and every other breakpoints."
