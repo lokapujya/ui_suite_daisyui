@@ -409,6 +409,9 @@ stories:
             props:
               variant: primary
               size: sm
+        props:
+          attributes:
+            class: ["bg-base-100", "shadow-xl"]
     props:
       grid_cols: "grid-cols-6"
       col_span: "col-span-4"

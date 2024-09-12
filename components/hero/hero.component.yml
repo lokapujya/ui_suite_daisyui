@@ -75,3 +75,5 @@ stories:
       heading_level: 1
       reverse: true
       responsive_centered: true
+      attributes:
+        class: ["bg-base-200", "rounded", "min-h-[30rem]"]

@@ -85,5 +85,5 @@ stories:
             src: "https://img.daisyui.com/images/stock/photo-1601004890684-d8cbf643f5f2.webp"
             alt: Burger
     props:
-      indicator_buttons: true
-      next_prev_buttons: true
+      attributes:
+        class: rounded-box

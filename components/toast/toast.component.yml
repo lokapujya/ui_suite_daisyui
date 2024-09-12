@@ -51,3 +51,6 @@ stories:
             message: "Message sent successfully."
           props:
             variant: success
+    props:
+      attributes:
+        class: relative

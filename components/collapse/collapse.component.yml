@@ -66,3 +66,5 @@ stories:
       focus: true
       border: true
       plus: true
+      attributes:
+        class: bg-base-200

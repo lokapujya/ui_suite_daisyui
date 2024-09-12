@@ -90,11 +90,29 @@ stories:
           component: "ui_suite_daisyui:grid_1_region"
           slots:
             col_first:
-              type: html_tag
-              tag: div
-              value: "Col First"
-              attributes:
-                class: h-48 w-full bg-slate-200 text-center content-center
+              - type: component
+                component: "ui_suite_daisyui:card"
+                slots:
+                  image:
+                    theme: image
+                    uri: "https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
+                    alt: Shoes
+                  title: Shoes!
+                  text:
+                    type: html_tag
+                    tag: p
+                    value: "If a dog chews shoes whose shoes does he choose?"
+                  actions:
+                    type: component
+                    component: "ui_suite_daisyui:button"
+                    slots:
+                      label: "Buy Now"
+                    props:
+                      variant: primary
+                      size: sm
+                props:
+                  attributes:
+                    class: ["bg-base-100", "shadow-xl"]
           props:
             container: true
             grid_cols: "grid-cols-6"
@@ -104,3 +122,5 @@ stories:
       container: "container"
       background_image: "https://img.daisyui.com/images/stock/photo-1560717789-0ac7c58ac90a-blur.webp"
       background_size: "bg-cover"
+      attributes:
+        class: p-16

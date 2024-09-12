@@ -13,8 +13,6 @@ stories:
     slots:
       items:
         - type: component
-          attributes:
-            class: bg-base-200
           component: "ui_suite_daisyui:collapse"
           slots:
             title: "Click to open this one and close others"
@@ -23,9 +21,9 @@ stories:
             accordion_id: my-accordion-1
             arrow: true
             checked: true
+            attributes:
+              class: bg-base-200
         - type: component
-          attributes:
-            class: bg-base-200
           component: "ui_suite_daisyui:collapse"
           slots:
             title: "Click to open this one and close others"
@@ -33,9 +31,9 @@ stories:
           props:
             accordion_id: my-accordion-1
             arrow: true
+            attributes:
+              class: bg-base-200
         - type: component
-          attributes:
-            class: bg-base-200
           component: "ui_suite_daisyui:collapse"
           slots:
             title: "Click to open this one and close others"
@@ -43,9 +41,9 @@ stories:
           props:
             accordion_id: my-accordion-1
             arrow: true
+            attributes:
+              class: bg-base-200
         - type: component
-          attributes:
-            class: bg-base-200
           component: "ui_suite_daisyui:collapse"
           slots:
             title: "Click to open this one and close others"
@@ -53,3 +51,5 @@ stories:
           props:
             accordion_id: my-accordion-1
             arrow: true
+            attributes:
+              class: bg-base-200

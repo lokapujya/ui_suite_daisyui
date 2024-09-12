@@ -217,6 +217,9 @@ stories:
               props:
                 variant: primary
                 size: sm
+          props:
+          attributes:
+            class: ["bg-base-100", "shadow-xl"]
         - type: component
           component: "ui_suite_daisyui:card"
           slots:
@@ -237,6 +240,9 @@ stories:
               props:
                 variant: primary
                 size: sm
+          props:
+          attributes:
+            class: ["bg-base-100", "shadow-xl"]
         - type: component
           component: "ui_suite_daisyui:card"
           slots:
@@ -257,6 +263,9 @@ stories:
               props:
                 variant: primary
                 size: sm
+          props:
+          attributes:
+            class: ["bg-base-100", "shadow-xl"]
         - type: component
           component: "ui_suite_daisyui:card"
           slots:
@@ -277,5 +286,100 @@ stories:
               props:
                 variant: primary
                 size: sm
+          props:
+          attributes:
+            class: ["bg-base-100", "shadow-xl"]
+        - type: component
+          component: "ui_suite_daisyui:card"
+          slots:
+            image:
+              theme: image
+              uri: "https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
+              alt: Shoes
+            title: Shoes!
+            text:
+              type: html_tag
+              tag: p
+              value: "If a dog chews shoes whose shoes does he choose?"
+            actions:
+              type: component
+              component: "ui_suite_daisyui:button"
+              slots:
+                label: "Buy Now"
+              props:
+                variant: primary
+                size: sm
+          props:
+          attributes:
+            class: ["bg-base-100", "shadow-xl"]
+        - type: component
+          component: "ui_suite_daisyui:card"
+          slots:
+            image:
+              theme: image
+              uri: "https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
+              alt: Shoes
+            title: Shoes!
+            text:
+              type: html_tag
+              tag: p
+              value: "If a dog chews shoes whose shoes does he choose?"
+            actions:
+              type: component
+              component: "ui_suite_daisyui:button"
+              slots:
+                label: "Buy Now"
+              props:
+                variant: primary
+                size: sm
+          props:
+          attributes:
+            class: ["bg-base-100", "shadow-xl"]
+        - type: component
+          component: "ui_suite_daisyui:card"
+          slots:
+            image:
+              theme: image
+              uri: "https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
+              alt: Shoes
+            title: Shoes!
+            text:
+              type: html_tag
+              tag: p
+              value: "If a dog chews shoes whose shoes does he choose?"
+            actions:
+              type: component
+              component: "ui_suite_daisyui:button"
+              slots:
+                label: "Buy Now"
+              props:
+                variant: primary
+                size: sm
+          props:
+          attributes:
+            class: ["bg-base-100", "shadow-xl"]
+        - type: component
+          component: "ui_suite_daisyui:card"
+          slots:
+            image:
+              theme: image
+              uri: "https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
+              alt: Shoes
+            title: Shoes!
+            text:
+              type: html_tag
+              tag: p
+              value: "If a dog chews shoes whose shoes does he choose?"
+            actions:
+              type: component
+              component: "ui_suite_daisyui:button"
+              slots:
+                label: "Buy Now"
+              props:
+                variant: primary
+                size: sm
+          props:
+          attributes:
+            class: ["bg-base-100", "shadow-xl"]
     props:
       gap: "gap-4"

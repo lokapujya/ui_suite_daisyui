@@ -1158,6 +1158,9 @@ stories:
             props:
               variant: primary
               size: sm
+        props:
+          attributes:
+            class: ["bg-base-100", "shadow-xl"]
       col_second:
         type: component
         component: "ui_suite_daisyui:card"
@@ -1179,6 +1182,9 @@ stories:
             props:
               variant: primary
               size: sm
+        props:
+          attributes:
+            class: ["bg-base-100", "shadow-xl"]
       col_third:
         type: component
         component: "ui_suite_daisyui:card"
@@ -1200,6 +1206,9 @@ stories:
             props:
               variant: primary
               size: sm
+        props:
+          attributes:
+            class: ["bg-base-100", "shadow-xl"]
     props:
       col_span_first: "col-span-4"
       col_span_second: "col-span-4"
