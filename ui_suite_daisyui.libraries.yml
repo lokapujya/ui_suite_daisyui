@@ -9,4 +9,4 @@ daisy:
 custom_css:
   css:
     theme:
-      css/custom.css: {}
+      dist/css/custom/custom.css: {}
