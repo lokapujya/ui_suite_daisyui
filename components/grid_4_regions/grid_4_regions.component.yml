@@ -200,7 +200,7 @@ props:
         sm:grid-cols-11: "11 columns"
         sm:grid-cols-12: "12 columns"
     col_span_first:
-      title: "Grid Column Span"
+      title: "Grid Column Span first"
       description: "Use the col-span-* utilities to make an element span n columns, for 'xl' and every other breakpoints."
       $ref: "ui-patterns://enum"
       enum:
@@ -224,7 +224,7 @@ props:
         col-span-8: "span 8"
         col-span-9: "span 9"
     col_start_first:
-      title: "Grid Column Start"
+      title: "Grid Column Start first"
       description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'xl' and every other breakpoints."
       $ref: "ui-patterns://enum"
       enum:
@@ -248,7 +248,7 @@ props:
         col-start-8: "start 8"
         col-start-9: "start 9"
     col_end_first:
-      title: "Grid Column End"
+      title: "Grid Column End first"
       description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'xl' and every other breakpoints."
       $ref: "ui-patterns://enum"
       enum:
@@ -272,7 +272,7 @@ props:
         col-end-9: "end 9"
         col-end-10: "end 10"
     col_span_second:
-      title: "Grid Column Span"
+      title: "Grid Column Span second"
       description: "Use the col-span-* utilities to make an element span n columns, for 'xl' and every other breakpoints."
       $ref: "ui-patterns://enum"
       enum:
@@ -296,7 +296,7 @@ props:
         col-span-8: "span 8"
         col-span-9: "span 9"
     col_start_second:
-      title: "Grid Column Start"
+      title: "Grid Column Start second"
       description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'xl' and every other breakpoints."
       $ref: "ui-patterns://enum"
       enum:
@@ -320,7 +320,7 @@ props:
         col-start-9: "start 9"
         col-start-10: "start 10"
     col_end_second:
-      title: "Grid Column End"
+      title: "Grid Column End second"
       description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'xl' and every other breakpoints."
       $ref: "ui-patterns://enum"
       enum:
@@ -344,7 +344,7 @@ props:
         col-end-10: "end 10"
         col-end-11: "end 11"
     col_span_third:
-      title: "Grid Column Span"
+      title: "Grid Column Span third"
       description: "Use the col-span-* utilities to make an element span n columns, for 'xl' and every other breakpoints."
       $ref: "ui-patterns://enum"
       enum:
@@ -368,7 +368,7 @@ props:
         col-span-8: "span 8"
         col-span-9: "span 9"
     col_start_third:
-      title: "Grid Column Start"
+      title: "Grid Column Start third"
       description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'xl' and every other breakpoints."
       $ref: "ui-patterns://enum"
       enum:
@@ -392,7 +392,7 @@ props:
         col-start-10: "start 10"
         col-start-11: "start 11"
     col_end_third:
-      title: "Grid Column End"
+      title: "Grid Column End third"
       description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'xl' and every other breakpoints."
       $ref: "ui-patterns://enum"
       enum:
@@ -416,7 +416,7 @@ props:
         col-end-11: "end 11"
         col-end-12: "end 12"
     col_span_fourth:
-      title: "Grid Column Span"
+      title: "Grid Column Span fourth"
       description: "Use the col-span-* utilities to make an element span n columns, for 'xl' and every other breakpoints."
       $ref: "ui-patterns://enum"
       enum:
@@ -440,7 +440,7 @@ props:
         col-span-8: "span 8"
         col-span-9: "span 9"
     col_start_fourth:
-      title: "Grid Column Start"
+      title: "Grid Column Start fourth"
       description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'xl' and every other breakpoints."
       $ref: "ui-patterns://enum"
       enum:
@@ -464,7 +464,7 @@ props:
         col-start-11: "start 11"
         col-start-12: "start 12"
     col_end_fourth:
-      title: "Grid Column End"
+      title: "Grid Column End fourth"
       description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'xl' and every other breakpoints."
       $ref: "ui-patterns://enum"
       enum:
@@ -488,7 +488,7 @@ props:
         col-end-12: "end 12"
         col-end-13: "end 13"
     col_span_first_lg:
-      title: "Grid Column Span (lg)"
+      title: "Grid Column Span first (lg)"
       description: "Use the col-span-* utilities to make an element span n columns, for 'lg' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -512,7 +512,7 @@ props:
         lg:col-span-8: "span 8"
         lg:col-span-9: "span 9"
     col_start_first_lg:
-      title: "Grid Column Start (lg)"
+      title: "Grid Column Start first (lg)"
       description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'lg' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -536,7 +536,7 @@ props:
         lg:col-start-8: "start 8"
         lg:col-start-9: "start 9"
     col_end_first_lg:
-      title: "Grid Column End (lg)"
+      title: "Grid Column End first (lg)"
       description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'lg' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -560,7 +560,7 @@ props:
         lg:col-end-9: "end 9"
         lg:col-end-10: "end 10"
     col_span_second_lg:
-      title: "Grid Column Span (lg)"
+      title: "Grid Column Span second (lg)"
       description: "Use the col-span-* utilities to make an element span n columns, for 'lg' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -584,7 +584,7 @@ props:
         lg:col-span-8: "span 8"
         lg:col-span-9: "span 9"
     col_start_second_lg:
-      title: "Grid Column Start (lg)"
+      title: "Grid Column Start second (lg)"
       description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'lg' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -608,7 +608,7 @@ props:
         lg:col-start-9: "start 9"
         lg:col-start-10: "start 10"
     col_end_second_lg:
-      title: "Grid Column End (lg)"
+      title: "Grid Column End second (lg)"
       description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'lg' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -632,7 +632,7 @@ props:
         lg:col-end-10: "end 10"
         lg:col-end-11: "end 11"
     col_span_third_lg:
-      title: "Grid Column Span (lg)"
+      title: "Grid Column Span third (lg)"
       description: "Use the col-span-* utilities to make an element span n columns, for 'lg' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -656,7 +656,7 @@ props:
         lg:col-span-8: "span 8"
         lg:col-span-9: "span 9"
     col_start_third_lg:
-      title: "Grid Column Start (lg)"
+      title: "Grid Column Start third (lg)"
       description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'lg' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -680,7 +680,7 @@ props:
         lg:col-start-10: "start 10"
         lg:col-start-11: "start 11"
     col_end_third_lg:
-      title: "Grid Column End (lg)"
+      title: "Grid Column End third (lg)"
       description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'lg' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -704,7 +704,7 @@ props:
         lg:col-end-11: "end 11"
         lg:col-end-12: "end 12"
     col_span_fourth_lg:
-      title: "Grid Column Span (lg)"
+      title: "Grid Column Span fourth (lg)"
       description: "Use the col-span-* utilities to make an element span n columns, for 'lg' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -728,7 +728,7 @@ props:
         lg:col-span-8: "span 8"
         lg:col-span-9: "span 9"
     col_start_fourth_lg:
-      title: "Grid Column Start (lg)"
+      title: "Grid Column Start fourth (lg)"
       description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'lg' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -752,7 +752,7 @@ props:
         lg:col-start-11: "start 11"
         lg:col-start-12: "start 12"
     col_end_fourth_lg:
-      title: "Grid Column End (lg)"
+      title: "Grid Column End fourth (lg)"
       description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'lg' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -776,7 +776,7 @@ props:
         lg:col-end-12: "end 12"
         lg:col-end-13: "end 13"
     col_span_first_md:
-      title: "Grid Column Span (md)"
+      title: "Grid Column Span first (md)"
       description: "Use the col-span-* utilities to make an element span n columns, for 'md' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -800,7 +800,7 @@ props:
         md:col-span-8: "span 8"
         md:col-span-9: "span 9"
     col_start_first_md:
-      title: "Grid Column Start (md)"
+      title: "Grid Column Start first (md)"
       description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'md' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -824,7 +824,7 @@ props:
         md:col-start-8: "start 8"
         md:col-start-9: "start 9"
     col_end_first_md:
-      title: "Grid Column End (md)"
+      title: "Grid Column End first (md)"
       description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'md' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -848,7 +848,7 @@ props:
         md:col-end-9: "end 9"
         md:col-end-10: "end 10"
     col_span_second_md:
-      title: "Grid Column Span (md)"
+      title: "Grid Column Span second (md)"
       description: "Use the col-span-* utilities to make an element span n columns, for 'md' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -872,7 +872,7 @@ props:
         md:col-span-8: "span 8"
         md:col-span-9: "span 9"
     col_start_second_md:
-      title: "Grid Column Start (md)"
+      title: "Grid Column Start second (md)"
       description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'md' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -896,7 +896,7 @@ props:
         md:col-start-9: "start 9"
         md:col-start-10: "start 10"
     col_end_second_md:
-      title: "Grid Column End (md)"
+      title: "Grid Column End second (md)"
       description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'md' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -920,7 +920,7 @@ props:
         md:col-end-10: "end 10"
         md:col-end-11: "end 11"
     col_span_third_md:
-      title: "Grid Column Span (md)"
+      title: "Grid Column Span third (md)"
       description: "Use the col-span-* utilities to make an element span n columns, for 'md' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -944,7 +944,7 @@ props:
         md:col-span-8: "span 8"
         md:col-span-9: "span 9"
     col_start_third_md:
-      title: "Grid Column Start (md)"
+      title: "Grid Column Start third (md)"
       description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'md' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -968,7 +968,7 @@ props:
         md:col-start-10: "start 10"
         md:col-start-11: "start 11"
     col_end_third_md:
-      title: "Grid Column End (md)"
+      title: "Grid Column End third (md)"
       description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'md' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -992,7 +992,7 @@ props:
         md:col-end-11: "end 11"
         md:col-end-12: "end 12"
     col_span_fourth_md:
-      title: "Grid Column Span (md)"
+      title: "Grid Column Span fourth (md)"
       description: "Use the col-span-* utilities to make an element span n columns, for 'md' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -1016,7 +1016,7 @@ props:
         md:col-span-8: "span 8"
         md:col-span-9: "span 9"
     col_start_fourth_md:
-      title: "Grid Column Start (md)"
+      title: "Grid Column Start fourth (md)"
       description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'md' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -1040,7 +1040,7 @@ props:
         md:col-start-11: "start 11"
         md:col-start-12: "start 12"
     col_end_fourth_md:
-      title: "Grid Column End (md)"
+      title: "Grid Column End fourth (md)"
       description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'md' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -1064,7 +1064,7 @@ props:
         md:col-end-12: "end 12"
         md:col-end-13: "end 13"
     col_span_first_sm:
-      title: "Grid Column Span (sm)"
+      title: "Grid Column Span first (sm)"
       description: "Use the col-span-* utilities to make an element span n columns, for 'sm' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -1088,7 +1088,7 @@ props:
         sm:col-span-8: "span 8"
         sm:col-span-9: "span 9"
     col_start_first_sm:
-      title: "Grid Column Start (sm)"
+      title: "Grid Column Start first (sm)"
       description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'sm' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -1112,7 +1112,7 @@ props:
         sm:col-start-8: "start 8"
         sm:col-start-9: "start 9"
     col_end_first_sm:
-      title: "Grid Column End (sm)"
+      title: "Grid Column End first (sm)"
       description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'sm' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -1136,7 +1136,7 @@ props:
         sm:col-end-9: "end 9"
         sm:col-end-10: "end 10"
     col_span_second_sm:
-      title: "Grid Column Span (sm)"
+      title: "Grid Column Span second (sm)"
       description: "Use the col-span-* utilities to make an element span n columns, for 'sm' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -1160,7 +1160,7 @@ props:
         sm:col-span-8: "span 8"
         sm:col-span-9: "span 9"
     col_start_second_sm:
-      title: "Grid Column Start (sm)"
+      title: "Grid Column Start second (sm)"
       description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'sm' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -1184,7 +1184,7 @@ props:
         sm:col-start-9: "start 9"
         sm:col-start-10: "start 10"
     col_end_second_sm:
-      title: "Grid Column End (sm)"
+      title: "Grid Column End second (sm)"
       description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'sm' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -1208,7 +1208,7 @@ props:
         sm:col-end-10: "end 10"
         sm:col-end-11: "end 11"
     col_span_third_sm:
-      title: "Grid Column Span (sm)"
+      title: "Grid Column Span third (sm)"
       description: "Use the col-span-* utilities to make an element span n columns, for 'sm' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -1232,7 +1232,7 @@ props:
         sm:col-span-8: "span 8"
         sm:col-span-9: "span 9"
     col_start_third_sm:
-      title: "Grid Column Start (sm)"
+      title: "Grid Column Start third (sm)"
       description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'sm' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -1256,7 +1256,7 @@ props:
         sm:col-start-10: "start 10"
         sm:col-start-11: "start 11"
     col_end_third_sm:
-      title: "Grid Column End (sm)"
+      title: "Grid Column End third (sm)"
       description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'sm' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -1280,7 +1280,7 @@ props:
         sm:col-end-11: "end 11"
         sm:col-end-12: "end 12"
     col_span_fourth_sm:
-      title: "Grid Column Span (sm)"
+      title: "Grid Column Span fourth (sm)"
       description: "Use the col-span-* utilities to make an element span n columns, for 'sm' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -1304,7 +1304,7 @@ props:
         sm:col-span-8: "span 8"
         sm:col-span-9: "span 9"
     col_start_fourth_sm:
-      title: "Grid Column Start (sm)"
+      title: "Grid Column Start fourth (sm)"
       description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'sm' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
@@ -1328,7 +1328,7 @@ props:
         sm:col-start-11: "start 11"
         sm:col-start-12: "start 12"
     col_end_fourth_sm:
-      title: "Grid Column End (sm)"
+      title: "Grid Column End fourth (sm)"
       description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'sm' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
