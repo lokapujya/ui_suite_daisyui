@@ -6,6 +6,8 @@ links:
   - "https://tailwindcss.com/docs/container"
   - "https://tailwindcss.com/docs/grid-template-columns"
   - "https://tailwindcss.com/docs/grid-column"
+icon_map:
+  - [col_first]
 slots:
   col_first:
     title: First col
