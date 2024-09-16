@@ -16,6 +16,38 @@ daisyui_glass:
     - my-3
     - p-2
 
+daisyui_mask:
+  category: "DaisyUI effects"
+  label: "Mask"
+  description: "Utilities for applying a mask effect to images or components."
+  links:
+    - "https://daisyui.com/components/mask/"
+  options:
+    mask mask-squircle: "Squircle"
+    mask mask-heart: "Heart"
+    mask mask-hexagon: "Hexagon"
+    mask mask-hexagon-2: "Hexagon-2"
+    mask mask-decagon: "Decagon"
+    mask mask-pentagon: "Pentagon"
+    mask mask-diamond: "Diamond"
+    mask mask-square: "Square"
+    mask mask-circle: "Circle"
+    mask mask-parallelogram: "Parallelogram"
+    mask mask-parallelogram-2: "Parallelogram-2"
+    mask mask-parallelogram-3: "Parallelogram-3"
+    mask mask-parallelogram-4: "Parallelogram-4"
+    mask mask-star: "Star"
+    mask mask-star-2: "Star-2"
+    mask mask-triangle: "Triangle"
+    mask mask-triangle-2: "Triangle-2"
+    mask mask-triangle-3: "Triangle-3"
+    mask mask-triangle-4: "Triangle-4"
+  previewed_with:
+    - border
+    - bg-neutral-content
+    - my-3
+    - p-2
+
 ################################################################################
 # Colors.
 ################################################################################
