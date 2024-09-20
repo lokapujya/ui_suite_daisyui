@@ -21,20 +21,86 @@ slots:
 props:
   type: object
   properties:
-    container:
-      title: "Container"
-      description: "Utilities for conrtolling if container class is injected in the markup."
-      $ref: "ui-patterns://boolean"
+    container_type:
+      title: "Container type"
+      description: "Utilities for controlling if container class is injected in the markup."
+      $ref: "ui-patterns://enum"
+      enum:
+        - container mx-auto
+        - breakout
+      "meta:enum":
+        container mx-auto: "Container (default)"
+        breakout: "Breakout"
+    background_image:
+      title: Background image
+      description: "The background image URL. Optional."
+      $ref: "ui-patterns://url"
+    background_size:
+      title: "Background size"
+      description: "Utilities for controlling the background size of an element's background image."
+      $ref: "ui-patterns://enum"
+      enum:
+        - bg-auto
+        - bg-cover
+        - bg-contain
+      "meta:enum":
+        bg-auto: "Background auto"
+        bg-cover: "Background cover"
+        bg-contain: "Background contain"
+    background_position:
+      title: "Background position"
+      description: "Utilities for controlling the position of an element's background image."
+      $ref: "ui-patterns://enum"
+      enum:
+        - bg-bottom
+        - bg-center
+        - bg-left
+        - bg-left-bottom
+        - bg-left-top
+        - bg-right
+        - bg-right-bottom
+        - bg-right-top
+        - bg-top
+      "meta:enum":
+        bg-bottom: "Background bottom"
+        bg-center: "Background center"
+        bg-left: "Background left"
+        bg-left-bottom: "Background left bottom"
+        bg-left-top: "Background left top"
+        bg-right: "Background right"
+        bg-right-bottom: "Background right bottom"
+        bg-right-top: "Background right top"
+        bg-top: "Background top"
+    background_repeat:
+      title: "Background repeat"
+      description: "Utilities for controlling the repetition of an element's background image."
+      $ref: "ui-patterns://enum"
+      enum:
+        - bg-repeat
+        - bg-no-repeat
+        - bg-repeat-x
+        - bg-repeat-y
+        - bg-repeat-round
+        - bg-repeat-space
+      "meta:enum":
+        bg-repeat: "Background repeat"
+        bg-no-repeat: "Background no repeat"
+        bg-repeat-x: "Background repeat x"
+        bg-repeat-y: "Background repeat y"
+        bg-repeat-round: "Background repeat round"
+        bg-repeat-space: "Background repeat space"
     gap:
       title: "Gap"
       description: "Utilities for controlling gutters between grid and flexbox items, for 'xl' and every other breakpoints."
       $ref: "ui-patterns://enum"
       enum:
+        - gap-0
         - gap-2
         - gap-4
         - gap-8
         - gap-12
       "meta:enum":
+        gap-0: "0rem"
         gap-2: "0.5rem"
         gap-4: "1rem"
         gap-8: "2rem"
@@ -44,11 +110,13 @@ props:
       description: "Utilities for controlling gutters between grid and flexbox items, for 'lg' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
+        - lg:gap-0
         - lg:gap-2
         - lg:gap-4
         - lg:gap-8
         - lg:gap-12
       "meta:enum":
+        lg:gap-0: "0rem"
         lg:gap-2: "0.5rem"
         lg:gap-4: "1rem"
         lg:gap-8: "2rem"
@@ -58,11 +126,13 @@ props:
       description: "Utilities for controlling gutters between grid and flexbox items, for 'md' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
+        - md:gap-0
         - md:gap-2
         - md:gap-4
         - md:gap-8
         - md:gap-12
       "meta:enum":
+        md:gap-0: "0rem"
         md:gap-2: "0.5rem"
         md:gap-4: "1rem"
         md:gap-8: "2rem"
@@ -72,11 +142,13 @@ props:
       description: "Utilities for controlling gutters between grid and flexbox items, for 'sm' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
+        - sm:gap-0
         - sm:gap-2
         - sm:gap-4
         - sm:gap-8
         - sm:gap-12
       "meta:enum":
+        sm:gap-0: "0rem"
         sm:gap-2: "0.5rem"
         sm:gap-4: "1rem"
         sm:gap-8: "2rem"

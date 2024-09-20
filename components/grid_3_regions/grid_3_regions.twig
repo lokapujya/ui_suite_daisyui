@@ -1,12 +1,9 @@
-{% if container %}
-  {% set attributes = attributes.addClass(['container', 'mx-auto']) %}
-{% endif %}
-
-{% set attributes = attributes.addClass('grid') %}
+{% set container_type = container_type|default('container mx-auto') %}
 
 {% set grid_cols = grid_cols|default('grid-cols-12') %}
 {% set gap = gap|default('gap-4') %}
-{% set attributes = attributes.addClass(gap, gap_lg, gap_md, gap_sm, grid_cols, grid_cols_lg, grid_cols_md, grid_cols_sm) %}
+{% set grid_classes = ['grid', gap, gap_lg, gap_md, gap_sm, grid_cols, grid_cols_lg, grid_cols_md, grid_cols_sm] %}
+{% set grid_classes_attributes = create_attribute().addClass(grid_classes) %}
 
 {% set col_first_classes = [col_span_first, col_start_first, col_end_first, col_span_first_lg, col_start_first_lg, col_end_first_lg, col_span_first_md, col_start_first_md, col_end_first_md, col_span_first_sm, col_start_first_sm, col_end_first_sm] %}
 {% set col_first_attributes = create_attribute().addClass(col_first_classes) %}
@@ -15,8 +12,17 @@
 {% set col_third_classes = [col_span_third, col_start_third, col_end_third, col_span_third_lg, col_start_third_lg, col_end_third_lg, col_span_third_md, col_start_third_md, col_end_third_md, col_span_third_sm, col_start_third_sm, col_end_third_sm] %}
 {% set col_third_attributes = create_attribute().addClass(col_third_classes) %}
 
-<div {{ attributes }}>
-  <div  {{ col_first_attributes }}>
+{% set attributes = attributes.addClass(background_size, background_position, background_repeat) %}
+
+{% if background_image %}
+  {% set attributes = attributes.setAttribute('style', 'background-image: url(' ~ background_image ~ ')') %}
+{% endif %}
+
+<section {{ attributes.addClass(container_type != 'breakout' ? grid_classes, container_type) }} >
+{% if container_type == 'breakout' %}
+  <div {{ grid_classes_attributes.addClass('container', 'mx-auto') }} >
+{% endif %}
+  <div {{ col_first_attributes }}>
     {{ col_first }}
   </div>
   <div  {{ col_second_attributes }}>
@@ -25,4 +31,7 @@
   <div  {{ col_third_attributes }}>
     {{ col_third }}
   </div>
-</div>
+{% if container_type == 'breakout' %}
+  </div>
+{% endif %}
+</section>
