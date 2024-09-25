@@ -19,9 +19,11 @@ props:
       enum:
         - container mx-auto
         - breakout
+        - bg-breakout
       "meta:enum":
         container mx-auto: "Container (default)"
         breakout: "Breakout"
+        bg-breakout: "Bg breakout"
     background_image:
       title: Background image
       description: "The background image URL. Optional."
@@ -85,11 +87,13 @@ props:
       description: "Utilities for controlling gutters between grid and flexbox items, for 'xl' and every other breakpoints."
       $ref: "ui-patterns://enum"
       enum:
+        - gap-0
         - gap-2
         - gap-4
         - gap-8
         - gap-12
       "meta:enum":
+        gap-0: "0rem"
         gap-2: "0.5rem"
         gap-4: "1rem"
         gap-8: "2rem"
@@ -99,11 +103,13 @@ props:
       description: "Utilities for controlling gutters between grid and flexbox items, for 'lg' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
+        - lg:gap-0
         - lg:gap-2
         - lg:gap-4
         - lg:gap-8
         - lg:gap-12
       "meta:enum":
+        lg:gap-0: "0rem"
         lg:gap-2: "0.5rem"
         lg:gap-4: "1rem"
         lg:gap-8: "2rem"
@@ -113,11 +119,13 @@ props:
       description: "Utilities for controlling gutters between grid and flexbox items, for 'md' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
+        - md:gap-0
         - md:gap-2
         - md:gap-4
         - md:gap-8
         - md:gap-12
       "meta:enum":
+        md:gap-0: "0rem"
         md:gap-2: "0.5rem"
         md:gap-4: "1rem"
         md:gap-8: "2rem"
@@ -127,11 +135,13 @@ props:
       description: "Utilities for controlling gutters between grid and flexbox items, for 'sm' breakpoint."
       $ref: "ui-patterns://enum"
       enum:
+        - sm:gap-0
         - sm:gap-2
         - sm:gap-4
         - sm:gap-8
         - sm:gap-12
       "meta:enum":
+        sm:gap-0: "0rem"
         sm:gap-2: "0.5rem"
         sm:gap-4: "1rem"
         sm:gap-8: "2rem"

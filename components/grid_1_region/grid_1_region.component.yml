@@ -21,9 +21,11 @@ props:
       enum:
         - container mx-auto
         - breakout
+        - bg-breakout
       "meta:enum":
         container mx-auto: "Container (default)"
         breakout: "Breakout"
+        bg-breakout: "Bg breakout"
     background_image:
       title: Background image
       description: "The background image URL. Optional."
@@ -483,7 +485,5 @@ stories:
       grid_cols: "grid-cols-6"
       col_span: "col-span-4"
       col_start: "col-start-2"
-      background_image: "https://img.daisyui.com/images/stock/photo-1560717789-0ac7c58ac90a-blur.webp"
-      background_size: "bg-cover"
       attributes:
         class: p-16

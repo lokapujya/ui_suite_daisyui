@@ -28,9 +28,11 @@ props:
       enum:
         - container mx-auto
         - breakout
+        - bg-breakout
       "meta:enum":
         container mx-auto: "Container (default)"
         breakout: "Breakout"
+        bg-breakout: "Bg breakout"
     background_image:
       title: Background image
       description: "The background image URL. Optional."
