@@ -43,8 +43,7 @@ daisyui_mask:
     mask mask-triangle-3: "Triangle-3"
     mask mask-triangle-4: "Triangle-4"
   previewed_with:
-    - border
-    - bg-neutral-content
+    - bg-neutral
     - my-3
     - p-2
 
