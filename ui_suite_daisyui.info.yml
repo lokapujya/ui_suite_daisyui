@@ -7,6 +7,7 @@ logo: logo.png
 dependencies:
   - ui_patterns:ui_patterns (>=2.0)
   - ui_styles:ui_styles_block
+  - ui_icons:ui_icons
 libraries:
   - ui_suite_daisyui/daisy
   - ui_suite_daisyui/custom_css
