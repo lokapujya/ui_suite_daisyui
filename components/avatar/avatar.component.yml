@@ -19,7 +19,7 @@ props:
     size:
       title: Size
       description: "It is possible to set the size of avatars."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - w-8
         - w-10
@@ -41,7 +41,7 @@ props:
     rounded:
       title: Rounded
       description: "It is possible to set rounded size of avatars."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - rounded
         - rounded-xl
@@ -53,7 +53,7 @@ props:
     mask:
       title: Mask
       description: "It is possible to set mask display to avatars."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - mask-squircle
         - mask-heart
@@ -97,7 +97,7 @@ props:
     ring:
       title: Ring
       description: "Do you want to set ring around avatar?"
-      $ref: "ui-patterns://boolean"
+      type: boolean
 stories:
   preview:
     title: Preview

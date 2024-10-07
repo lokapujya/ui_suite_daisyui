@@ -35,15 +35,15 @@ props:
     active:
       title: "Active?"
       description: "It is possible to set button as active?"
-      $ref: "ui-patterns://boolean"
+      type: boolean
     outline:
       title: "Outlined?"
       description: "It is possible to outline any button?"
-      $ref: "ui-patterns://boolean"
+      type: boolean
     size:
       title: Size
       description: "It is possible to set the size of buttons."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - xs
         - sm
@@ -57,11 +57,11 @@ props:
     wide:
       title: "Wide?"
       description: "It is possible to display a wide button."
-      $ref: "ui-patterns://boolean"
+      type: boolean
     glass:
       title: "Glass?"
       description: "It is possible to display a glass button."
-      $ref: "ui-patterns://boolean"
+      type: boolean
     url:
       title: URL
       description: "The button URL. Optional."
@@ -69,24 +69,24 @@ props:
     modal_id:
       title: "Modal ID"
       description: "To use in combination with Modal component, with same modal ID."
-      $ref: "ui-patterns://string"
+      type: string
       pattern: "^[A-Za-z][A-Za-z0-9-_]*$"
     disabled:
       title: "Disable?"
       description: "It is possible to set button as disabled?"
-      $ref: "ui-patterns://boolean"
+      type: boolean
     square:
       title: "Square?"
       description: "It is possible to display button as squared?"
-      $ref: "ui-patterns://boolean"
+      type: boolean
     circle:
       title: "Circle?"
       description: "It is possible to display button as circled?"
-      $ref: "ui-patterns://boolean"
+      type: boolean
     _block:
       title: "Block?"
       description: "It is possible to display button as a block?"
-      $ref: "ui-patterns://boolean"
+      type: boolean
 stories:
   preview:
     title: Preview

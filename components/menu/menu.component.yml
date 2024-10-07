@@ -28,8 +28,8 @@ props:
       $ref: "ui-patterns://links"
     collapsible:
       title: "Collapsible"
-      $ref: "ui-patterns://enum"
       description: Menu items are not collapsible if this prop is missing or empty.
+      type: string
       enum:
         - open
         - closed

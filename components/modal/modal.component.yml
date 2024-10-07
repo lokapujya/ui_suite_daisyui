@@ -16,24 +16,24 @@ props:
     modal_id:
       title: "Modal ID"
       description: "To be used in combination with Button component. Randomly generated if missing"
-      $ref: "ui-patterns://string"
+      type: string
       pattern: "^[A-Za-z][A-Za-z0-9-_]*$"
     close_outside:
       title: "Clicked outside closes?"
       description: "Dialog modal, closes when clicked outside."
-      $ref: "ui-patterns://boolean"
+      type: boolean
     close_corner:
       title: "Clicked corner closes?"
       description: "Dialog modal with a close button at corner."
-      $ref: "ui-patterns://boolean"
+      type: boolean
     custom_width:
       title: "Set custom width?"
       description: "Dialog modal with custom width."
-      $ref: "ui-patterns://boolean"
+      type: boolean
     responsive:
       title: "Responsive modal?"
       description: "Modal goes bottom or top or middle on mobile screen and goes middle on desktop."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - bottom
         - middle

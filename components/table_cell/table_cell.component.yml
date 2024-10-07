@@ -12,7 +12,7 @@ props:
   properties:
     tag:
       title: "HTML tag"
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - th
         - td

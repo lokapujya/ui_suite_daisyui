@@ -20,8 +20,8 @@ props:
     reverse_order:
       title: Reverse order?
       description: "Switch order of title and value"
-      $ref: "ui-patterns://boolean"
+      type: boolean
     centered:
       title: Centered?
       description: "Center items inside stat component"
-      $ref: "ui-patterns://boolean"
+      type: boolean

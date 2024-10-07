@@ -21,7 +21,7 @@ props:
     size:
       title: Size
       description: "It is possible to set the size of buttons."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - xs
         - sm

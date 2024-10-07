@@ -35,7 +35,7 @@ props:
     underline_hover:
       title: "Underline on hover"
       description: "Show underline only on hover."
-      $ref: "ui-patterns://boolean"
+      type: boolean
 stories:
   preview:
     title: Preview

@@ -13,7 +13,7 @@ props:
     max_width:
       title: Max-width
       description: "Do you want to set max-width so that the list gets larger than the container and will scroll?"
-      $ref: "ui-patterns://boolean"
+      type: boolean
 stories:
   preview:
     title: Preview

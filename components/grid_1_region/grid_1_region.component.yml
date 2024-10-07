@@ -17,7 +17,7 @@ props:
     container_type:
       title: "Container type"
       description: "Utilities for controlling if container class is injected in the markup."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - container mx-auto
         - breakout
@@ -33,7 +33,7 @@ props:
     background_size:
       title: "Background size"
       description: "Utilities for controlling the background size of an element's background image."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - bg-auto
         - bg-cover
@@ -45,7 +45,7 @@ props:
     background_position:
       title: "Background position"
       description: "Utilities for controlling the position of an element's background image."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - bg-bottom
         - bg-center
@@ -69,7 +69,7 @@ props:
     background_repeat:
       title: "Background repeat"
       description: "Utilities for controlling the repetition of an element's background image."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - bg-repeat
         - bg-no-repeat
@@ -87,7 +87,7 @@ props:
     grid_cols:
       title: "Grid Template Columns"
       description: "Utilities for specifying the columns in a grid layout, for 'xl' and every other breakpoints."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - grid-cols-1
         - grid-cols-2
@@ -117,7 +117,7 @@ props:
     grid_cols_lg:
       title: "Grid Template Columns (lg)"
       description: "Utilities for specifying the columns in a grid layout, for 'lg' breakpoint."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - lg:grid-cols-1
         - lg:grid-cols-2
@@ -147,7 +147,7 @@ props:
     grid_cols_md:
       title: "Grid Template Columns (md)"
       description: "Utilities for specifying the columns in a grid layout, for 'md' breakpoint."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - md:grid-cols-1
         - md:grid-cols-2
@@ -177,7 +177,7 @@ props:
     grid_cols_sm:
       title: "Grid Template Columns (sm)"
       description: "Utilities for specifying the columns in a grid layout, for 'sm' breakpoint."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - sm:grid-cols-1
         - sm:grid-cols-2
@@ -207,7 +207,7 @@ props:
     col_span:
       title: "Grid Column Span"
       description: "Use the col-span-* utilities to make an element span n columns, for 'xl' and every other breakpoints."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - col-span-1
         - col-span-2
@@ -237,7 +237,7 @@ props:
     col_start:
       title: "Grid Column Start"
       description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'xl' and every other breakpoints."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - col-start-1
         - col-start-2
@@ -269,7 +269,7 @@ props:
     col_span_lg:
       title: "Grid Column Span (lg)"
       description: "Use the col-span-* utilities to make an element span n columns, for 'lg' breakpoint."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - lg:col-span-1
         - lg:col-span-2
@@ -299,7 +299,7 @@ props:
     col_start_lg:
       title: "Grid Column Start (lg)"
       description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'lg' breakpoint."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - lg:col-start-1
         - lg:col-start-2
@@ -331,7 +331,7 @@ props:
     col_span_md:
       title: "Grid Column Span (md)"
       description: "Use the col-span-* utilities to make an element span n columns, for 'md' breakpoint."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - md:col-span-1
         - md:col-span-2
@@ -361,7 +361,7 @@ props:
     col_start_md:
       title: "Grid Column Start (md)"
       description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'md' breakpoint."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - md:col-start-1
         - md:col-start-2
@@ -393,7 +393,7 @@ props:
     col_span_sm:
       title: "Grid Column Span (sm)"
       description: "Use the col-span-* utilities to make an element span n columns, for 'sm' breakpoint."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - sm:col-span-1
         - sm:col-span-2
@@ -423,7 +423,7 @@ props:
     col_start_sm:
       title: "Grid Column Start (sm)"
       description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'sm' breakpoint."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - sm:col-start-1
         - sm:col-start-2

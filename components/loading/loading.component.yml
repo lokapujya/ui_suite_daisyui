@@ -24,7 +24,7 @@ props:
     color:
       title: Color
       description: "Loading with colors?"
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - primary
         - secondary
@@ -46,7 +46,7 @@ props:
     size:
       title: Size
       description: "It is possible to set the size of loading."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - xs
         - sm

@@ -15,7 +15,7 @@ props:
     container_type:
       title: "Container type"
       description: "Utilities for controlling if container class is injected in the markup."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - container mx-auto
         - breakout
@@ -31,7 +31,7 @@ props:
     background_size:
       title: "Background size"
       description: "Utilities for controlling the background size of an element's background image."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - bg-auto
         - bg-cover
@@ -43,7 +43,7 @@ props:
     background_position:
       title: "Background position"
       description: "Utilities for controlling the position of an element's background image."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - bg-bottom
         - bg-center
@@ -67,7 +67,7 @@ props:
     background_repeat:
       title: "Background repeat"
       description: "Utilities for controlling the repetition of an element's background image."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - bg-repeat
         - bg-no-repeat
@@ -85,7 +85,7 @@ props:
     gap:
       title: "Gap"
       description: "Utilities for controlling gutters between grid and flexbox items, for 'xl' and every other breakpoints."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - gap-0
         - gap-2
@@ -101,7 +101,7 @@ props:
     gap_lg:
       title: "Gap (lg)"
       description: "Utilities for controlling gutters between grid and flexbox items, for 'lg' breakpoint."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - lg:gap-0
         - lg:gap-2
@@ -117,7 +117,7 @@ props:
     gap_md:
       title: "Gap (md)"
       description: "Utilities for controlling gutters between grid and flexbox items, for 'md' breakpoint."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - md:gap-0
         - md:gap-2
@@ -133,7 +133,7 @@ props:
     gap_sm:
       title: "Gap (sm)"
       description: "Utilities for controlling gutters between grid and flexbox items, for 'sm' breakpoint."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - sm:gap-0
         - sm:gap-2
@@ -149,7 +149,7 @@ props:
     grid_cols:
       title: "Grid Template Columns"
       description: "Utilities for specifying the columns in a grid layout, for 'xl' and every other breakpoints."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - grid-cols-1
         - grid-cols-2
@@ -179,7 +179,7 @@ props:
     grid_cols_lg:
       title: "Grid Template Columns (lg)"
       description: "Utilities for specifying the columns in a grid layout, for 'lg' breakpoint."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - lg:grid-cols-1
         - lg:grid-cols-2
@@ -209,7 +209,7 @@ props:
     grid_cols_md:
       title: "Grid Template Columns (md)"
       description: "Utilities for specifying the columns in a grid layout, for 'md' breakpoint."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - md:grid-cols-1
         - md:grid-cols-2
@@ -239,7 +239,7 @@ props:
     grid_cols_sm:
       title: "Grid Template Columns (sm)"
       description: "Utilities for specifying the columns in a grid layout, for 'sm' breakpoint."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - sm:grid-cols-1
         - sm:grid-cols-2

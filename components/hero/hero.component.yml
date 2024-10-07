@@ -20,7 +20,7 @@ props:
   properties:
     heading_level:
       title: "Heading level"
-      $ref: "ui-patterns://enum"
+      type: integer
       enum:
         - 1
         - 2
@@ -38,15 +38,15 @@ props:
     reverse:
       title: "Reverse order"
       description: "Do you want to display hero in reverse order ?"
-      $ref: "ui-patterns://boolean"
+      type: boolean
     centered:
       title: "Centered content"
       description: "Do you want centered hero?"
-      $ref: "ui-patterns://boolean"
+      type: boolean
     responsive_centered:
       title: "Centered responsive content"
       description: "Do you want centered responsive hero?"
-      $ref: "ui-patterns://boolean"
+      type: boolean
     overlay_image:
       title: "Overlay iamge"
       description: "The image overlay. Optional."

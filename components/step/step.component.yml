@@ -33,7 +33,7 @@ props:
     empty_data_content:
       title: "Empty data content?"
       description: "Show step empty data content."
-      $ref: "ui-patterns://boolean"
+      type: boolean
 stories:
   preview:
     title: Preview

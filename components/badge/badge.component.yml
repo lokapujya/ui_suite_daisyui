@@ -33,11 +33,11 @@ props:
     outline:
       title: "Outlined?"
       description: "It is possible to outline any badge?"
-      $ref: "ui-patterns://boolean"
+      type: boolean
     size:
       title: Size
       description: "It is possible to set the size of badges."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - xs
         - sm

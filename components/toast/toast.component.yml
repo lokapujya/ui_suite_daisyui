@@ -13,7 +13,7 @@ props:
     position_x:
       title: "Position x"
       description: "Position on horizontal axe."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - start
         - center
@@ -25,7 +25,7 @@ props:
     position_y:
       title: "Position y"
       description: "Position on vertical axe."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - top
         - middle

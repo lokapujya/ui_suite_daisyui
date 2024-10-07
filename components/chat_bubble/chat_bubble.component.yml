@@ -37,7 +37,7 @@ props:
     position:
       title: Position
       description: "Start or end position."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - start
         - end

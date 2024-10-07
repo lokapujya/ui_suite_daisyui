@@ -31,7 +31,7 @@ props:
     orientation:
       title: Orientation
       description: "Horizontal, vertical or responsive orientation."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - default
         - horizontal
@@ -43,7 +43,7 @@ props:
     position:
       title: Position
       description: "Start, default or end position."
-      $ref: "ui-patterns://enum"
+      type: string
       enum:
         - start
         - default

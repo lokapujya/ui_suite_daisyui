@@ -13,7 +13,7 @@ props:
     active:
       title: "Active link"
       description: "Css class for whether the link corresponds to the current url."
-      $ref: "ui-patterns://boolean"
+      type: boolean
 stories:
   preview:
     title: Preview

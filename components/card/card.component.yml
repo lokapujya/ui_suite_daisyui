@@ -29,7 +29,7 @@ props:
   properties:
     heading_level:
       title: "Heading level"
-      $ref: "ui-patterns://enum"
+      type: integer
       enum:
         - 2
         - 3
@@ -45,19 +45,19 @@ props:
     image_bottom:
       title: "Image bottom"
       description: "Do you want to display image at bottom of the card?"
-      $ref: "ui-patterns://boolean"
+      type: boolean
     centered:
       title: Centered
       description: "Do you want to display centered card body?"
-      $ref: "ui-patterns://boolean"
+      type: boolean
     image_full:
       title: "Image full"
       description: "Do you want to display image full?"
-      $ref: "ui-patterns://boolean"
+      type: boolean
     actions_top:
       title: "Actions top"
       description: "Do you want to display actions on top of the card body?"
-      $ref: "ui-patterns://boolean"
+      type: boolean
 stories:
   default:
     title: Default

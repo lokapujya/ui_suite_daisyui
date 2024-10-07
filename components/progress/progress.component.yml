@@ -26,14 +26,14 @@ props:
     value:
       title: Value
       description: "Value of progress"
-      $ref: "ui-patterns://number"
+      type: number
     max:
       title: Max
       description: "Max of progress, if missing component will display as indeterminate"
-      $ref: "ui-patterns://number"
+      type: number
 stories:
   preview:
     title: Preview
     props:
-      value: 10
+      value: 25
       max: 100

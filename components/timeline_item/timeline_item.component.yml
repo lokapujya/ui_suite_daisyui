@@ -14,11 +14,11 @@ props:
     timeline_box_start:
       title: "Boxed start?"
       description: "It is possible to box the timeline start?"
-      $ref: "ui-patterns://boolean"
+      type: boolean
     timeline_box_end:
       title: "Boxed end?"
       description: "It is possible to box the timeline end?"
-      $ref: "ui-patterns://boolean"
+      type: boolean
 stories:
   preview:
     title: Preview

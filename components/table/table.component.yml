@@ -28,15 +28,15 @@ props:
     zebra:
       title: Zebra
       description: "Table with Zebra display"
-      $ref: "ui-patterns://boolean"
+      type: boolean
     pinned_rows:
       title: "Pinned rows?"
       description: "Table with pinned-rows"
-      $ref: "ui-patterns://boolean"
+      type: boolean
     pinned_cols:
       title: "Pinned cols?"
       description: "Table with pinned-cols"
-      $ref: "ui-patterns://boolean"
+      type: boolean
 stories:
   preview:
     title: Preview
