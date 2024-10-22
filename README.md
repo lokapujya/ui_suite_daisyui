@@ -6,6 +6,7 @@ Use DaisyUI directly from Drupal backoffice (layout builder, manage display,
 views, blocks...).
 
 ## Requirements
+
 This theme requires the following modules:
 
 * UI Patterns 2
@@ -22,6 +23,7 @@ This theme also provides integration with Heroicons, icons needs to be placed in
 ## Install libraries with Composer
 
 ### Herocions with Asset Packagist
+
 If you are using the website Asset Packagist, the composer.json can be like:
 ```
 {
@@ -57,9 +59,11 @@ If you are using the website Asset Packagist, the composer.json can be like:
 ```
 
 ## Installation
+
 Install as you would normally install a contributed Drupal theme. For further information, see [Installing Drupal Themes](https://www.drupal.org/docs/extending-drupal/themes/installing-themes).
 
 ## Configuration
+
 The theme has no menu or modifiable settings on its own.
 
 Configuration is provided by the UI Suite ecosystem modules.
