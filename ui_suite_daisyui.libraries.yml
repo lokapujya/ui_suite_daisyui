@@ -6,7 +6,7 @@ daisyui:
     gpl-compatible: false
   css:
     theme:
-      https://cdn.jsdelivr.net/npm/daisyui@4.12.12/dist/full.min.css: {}
+      https://cdn.jsdelivr.net/npm/daisyui@4.12.13/dist/full.min.css: {}
   js:
     https://cdn.tailwindcss.com?plugins=typography: {}
 custom_css:
