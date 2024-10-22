@@ -5,7 +5,7 @@ A site-builder friendly DaisyUI theme for Drupal, using the UI Suite approach.
 Use DaisyUI directly from Drupal backoffice (layout builder, manage display,
 views, blocks...).
 
-## Requirements
+## Requirements
 
 This theme requires the following modules:
 
@@ -20,7 +20,7 @@ If you want to build your own DaisyUI / Tailwind CSS package, needs to be placed
 
 This theme also provides integration with Heroicons, icons needs to be placed in the libraries folder.
 
-## Install libraries with Composer
+## Install libraries with Composer
 
 ### Herocions with Asset Packagist
 
@@ -58,11 +58,11 @@ If you are using the website Asset Packagist, the composer.json can be like:
 }
 ```
 
-## Installation
+## Installation
 
 Install as you would normally install a contributed Drupal theme. For further information, see [Installing Drupal Themes](https://www.drupal.org/docs/extending-drupal/themes/installing-themes).
 
-## Configuration
+## Configuration
 
 The theme has no menu or modifiable settings on its own.
 
