@@ -35,6 +35,18 @@ stories:
         - type: component
           component: "ui_suite_daisyui:stat_item"
           slots:
+            figure:
+              - type: "html_tag"
+                tag: "div"
+                attributes:
+                  class: text-primary
+                icon:
+                  type: icon
+                  icon_pack: hero_outline_24
+                  icon: heart
+                  settings:
+                    size: 32
+                    stroke_width: 2
             title: Total Likes
             value:
               - type: "html_tag"
@@ -52,12 +64,12 @@ stories:
                 attributes:
                   class: text-secondary
                 icon:
-                  type: ui_icon
+                  type: icon
                   icon_pack: hero_outline_24
-                  icon: outline-bolt
+                  icon: bolt
                   settings:
-                    size: 100
-                    stroke_width: 1
+                    size: 32
+                    stroke_width: 2
             title: Page Views
             value:
               - type: "html_tag"
