@@ -16,5 +16,5 @@ regions:
   navbar_center: Navbar center
   navbar_end: Navbar end
   content: Content
-  side: Sidebar
+  sidebar: Sidebar
   footer: Footer
