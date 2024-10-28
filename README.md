@@ -14,11 +14,11 @@ This theme requires the following modules:
 * UI Skins
 * UI Icons
 
-This theme is using CDN hosted package of DaisyUI (version 4.12.13).
+This theme can be used with CDN hosted package of DaisyUI (version 4.12.13) or by building your own package.
 
-If you want to build your own DaisyUI / Tailwind CSS package, it needs to be placed in the libraries folder.
+If you want to build your own DaisyUI / Tailwind CSS package, please follow the "DaisyUI with NPM" section below.
 
-This theme also provides integration with Heroicons, icons needs to be installed / placed in the libraries folder.
+This theme also provides integration with Heroicons. Please follow the "Heroicons with Asset Packagist" section below.
 
 ## Install libraries
 
