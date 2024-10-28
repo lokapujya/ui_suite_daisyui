@@ -27,17 +27,17 @@ This theme also provides integration with Heroicons. Please follow the "Heroicon
 Inside /web/libraries/daisyui execute the following command : `npm init daisyui`
 
 3 options are then available (we recommend the _second one_):
-1. What it does if you choose _first choice_:
+1. What it does if you choose `No need. I already have Tailwind`:
     - Installs daisyUI
     - Adds daiysUI to your tailwind.config.js file.
-2. What it does if you choose _second choice_:
+2. What it does if you choose `Yes. Setup Tailwind first`:
     - Installs Tailwind CSS
     - Creates tailwind.config.js file (npx tailwindcss init) with default config
     - Creates tailwind.css file with @tailwind directives in it
     - Installs daisyUI
     - Adds daiysUI to your tailwind.config.js file.
-3. What it does if you choose _third choice_:
-    - nstalls Tailwind CSS
+3. What it does if you choose `Yes. Setup Tailwind first (with PostCSS)`:
+    - Installs Tailwind CSS
     - Creates tailwind.config.js file (npx tailwindcss init) with default config
     - Installs PostCSS and Autoprefixer
     - Creates postcss.config.js file
@@ -47,7 +47,7 @@ Inside /web/libraries/daisyui execute the following command : `npm init daisyui`
 
 (optional) As per DaisyUI documentation it is recommended to install the typography plugin: `npm install -D @tailwindcss/typography`
 
-Edit the `tailwind.config.js` file. Initially the file looks like this: 
+Then, edit the `tailwind.config.js` file. Initially the file looks like this: 
 ```
 /** @type {import('tailwindcss').Config} */
 module.exports = {
