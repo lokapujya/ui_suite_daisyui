@@ -20,7 +20,7 @@ If you want to build your own DaisyUI / Tailwind CSS package, it needs to be pla
 
 This theme also provides integration with Heroicons, icons needs to be installed / placed in the libraries folder.
 
-## Install libraries with Composer
+## Install libraries
 
 ### DaisyUI with NPM
 
@@ -44,6 +44,8 @@ Inside /web/libraries/daisyui execute the following command : `npm init daisyui`
     - Adds Tailwind CSS and Autoprefixer to postcss.config.js
     - Installs daisyUI
     - Adds daiysUI to your tailwind.config.js file.
+
+(optional) As per DaisyUI documentation it is recommended to install the typography plugin: `npm install -D @tailwindcss/typography`
 
 Edit the `tailwind.config.js` file. Initially the file looks like this: 
 ```
@@ -148,6 +150,8 @@ module.exports = {
   }
 };
 ```
+
+Then eventually, start the Tailwind CLI build process: `npx tailwindcss -i tailwind.css -o daisyui.css --minify`
 
 ### Herocions with Asset Packagist
 
