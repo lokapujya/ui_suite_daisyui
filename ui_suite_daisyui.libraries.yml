@@ -1,4 +1,4 @@
-daisyui:
+daisyui_cdn:
   remote: https://daisyui.com/
   license:
     name: MIT
@@ -9,6 +9,12 @@ daisyui:
       https://cdn.jsdelivr.net/npm/daisyui@4.12.13/dist/full.min.css: {}
   js:
     https://cdn.tailwindcss.com?plugins=typography: {}
+
+daisyui:
+  css:
+    theme:
+      /libraries/daisyui/daisyui.css: { minified: true }
+
 custom_css:
   css:
     theme:
