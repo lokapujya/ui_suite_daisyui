@@ -72,6 +72,7 @@ module.exports = {
   ],
   safelist: [
     'alert-info', 'alert-success', 'alert-warning', 'alert-error',
+    'artboard-horizontal', 'phone-1', 'phone-2', 'phone-3', 'phone-4', 'phone-5', 'phone-6',
     'badge-neutral', 'badge-primary', 'badge-secondary', 'badge-accent', 'badge-ghost', 'badge-info', 'badge-success', 'badge-warning', 'badge-error',
     'badge-xs', 'badge-sm', 'badge-md', 'badge-lg', 
     'btn-neutral', 'btn-primary', 'btn-secondary', 'btn-accent', 'btn-ghost', 'btn-link', 'btn-info', 'btn-success', 'btn-warning', 'btn-error',
