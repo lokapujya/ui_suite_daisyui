@@ -14,13 +14,20 @@ This theme requires the following modules:
 * UI Skins
 * UI Icons
 
-This theme can be used with CDN hosted package of DaisyUI (version 4.12.13) or by building your own package.
+This theme also requires the following libraries:
 
-If you want to build your own DaisyUI / Tailwind CSS package, please follow the "DaisyUI with NPM" section below.
+* Tailwind CSS
+* DaisyUI
+* Tailwind CSS Typography plugin
+* Heroicons
 
-This theme also provides integration with Heroicons. Please follow the "Heroicons with Asset Packagist" section below.
+This theme can be used with CDN hosted package of DaisyUI (version 4.12.14) or by building your own package.
 
-## Install libraries
+If you want to build your own DaisyUI / Tailwind CSS package, please follow the "Tailwind CSS, DaisyUI and Tailwind CSS Typography plugin with NPM" section below.
+
+This theme provides integration with Heroicons. Please follow the "Heroicons with Asset Packagist" section below.
+
+## Install required libraries
 
 ### Tailwind CSS, DaisyUI and Tailwind CSS Typography plugin with NPM
 
@@ -187,9 +194,9 @@ Configuration is provided by the UI Suite ecosystem modules.
 
 ## Maintainers
 
-Current maintainers:
-* Michael Fanini - [G4MBINI](https://www.drupal.org/u/g4mbini)
+Current maintainer:
+* Michael Fanini: [G4MBINI](https://www.drupal.org/u/g4mbini)
 
 
-Supporting organizations:
-* Dropteam - [official website](https://www.dropteam.fr/) - [d.org company page](https://www.drupal.org/dropteam)
+Supporting organization:
+* Dropteam: [official website](https://www.dropteam.fr/) - [d.org company page](https://www.drupal.org/dropteam)
