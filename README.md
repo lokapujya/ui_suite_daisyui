@@ -22,43 +22,27 @@ This theme also provides integration with Heroicons. Please follow the "Heroicon
 
 ## Install libraries
 
-### DaisyUI with NPM
+### Tailwind CSS, DaisyUI and Tailwind CSS Typography plugin with NPM
 
-Inside /web/libraries/daisyui execute the following command : `npm init daisyui`
+The following procedure requires NPM. To install NPM, please refer to the [official documentation](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm).
 
-3 options are then available (we recommend the _second one_):
-1. What it does if you choose `No need. I already have Tailwind`:
-    - Installs daisyUI
-    - Adds daiysUI to your tailwind.config.js file.
-2. What it does if you choose `Yes. Setup Tailwind first`:
-    - Installs Tailwind CSS
-    - Creates tailwind.config.js file (npx tailwindcss init) with default config
-    - Creates tailwind.css file with @tailwind directives in it
-    - Installs daisyUI
-    - Adds daiysUI to your tailwind.config.js file.
-3. What it does if you choose `Yes. Setup Tailwind first (with PostCSS)`:
-    - Installs Tailwind CSS
-    - Creates tailwind.config.js file (npx tailwindcss init) with default config
-    - Installs PostCSS and Autoprefixer
-    - Creates postcss.config.js file
-    - Adds Tailwind CSS and Autoprefixer to postcss.config.js
-    - Installs daisyUI
-    - Adds daiysUI to your tailwind.config.js file.
+Inside `/web/libraries/daisyui` folder, run these commands to install all needed packages: 
+1. `npm install -D tailwindcss`
+2. `npm i -D daisyui@latest`
+3. `npm install -D @tailwindcss/typography`
 
-(optional) As per DaisyUI documentation it is recommended to install the typography plugin: `npm install -D @tailwindcss/typography`
+Inside `/web/libraries/daisyui` folder, generate the `tailwind.config.js` file with this command: `npx tailwindcss init`.
 
-Then, edit the `tailwind.config.js` file. Initially the file looks like this: 
+Inside `/web/libraries/daisyui` folder, create the `tailwind.css` file with this command: `touch tailwind.css`.
+
+Edit the `tailwind.css` file like this: 
 ```
-/** @type {import('tailwindcss').Config} */
-module.exports = {
-  content: [],
-  theme: {
-    extend: {}
-  },
-  plugins: [require("daisyui")]
-};
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 ```
-Recommendation of `tailwind.config.js` file:
+
+Edit the `tailwind.config.js` file like this: 
 ```
 /** @type {import('tailwindcss').Config} */
 module.exports = {
@@ -72,9 +56,10 @@ module.exports = {
   ],
   safelist: [
     'alert-info', 'alert-success', 'alert-warning', 'alert-error',
-    'artboard-horizontal', 'phone-1', 'phone-2', 'phone-3', 'phone-4', 'phone-5', 'phone-6',
+    'artboard-horizontal',
+    'phone-1', 'phone-2', 'phone-3', 'phone-4', 'phone-5', 'phone-6',
     'badge-neutral', 'badge-primary', 'badge-secondary', 'badge-accent', 'badge-ghost', 'badge-info', 'badge-success', 'badge-warning', 'badge-error',
-    'badge-xs', 'badge-sm', 'badge-md', 'badge-lg', 
+    'badge-xs', 'badge-sm', 'badge-md', 'badge-lg',
     'btn-neutral', 'btn-primary', 'btn-secondary', 'btn-accent', 'btn-ghost', 'btn-link', 'btn-info', 'btn-success', 'btn-warning', 'btn-error',
     'btn-xs', 'btn-sm', 'btn-md', 'btn-lg',
     'card-compact', 'card-side',
@@ -89,7 +74,7 @@ module.exports = {
     'loading-xs', 'loading-sm', 'loading-md', 'loading-lg',
     'menu-vertical', 'menu-horizontal',
     'menu-xs', 'menu-sm', 'menu-md', 'menu-lg',
-    'progress-primary', 'progress-secondary', 'progress-accent', 'progress-info', 'progress-success', 'progress-warning', 'progress-error', 
+    'progress-primary', 'progress-secondary', 'progress-accent', 'progress-info', 'progress-success', 'progress-warning', 'progress-error',
     'stats-vertical',
     'step-neutral', 'step-primary', 'step-secondary', 'step-accent', 'step-info', 'step-success', 'step-warning',  'step-error',
     'steps-vertical',
@@ -97,7 +82,7 @@ module.exports = {
     'tabs-bordered', 'tabs-lifted', 'tabs-boxed',
     'tabs-xs', 'tabs-sm', 'tabs-lg',
     'timeline-vertical',
-    'toast-start', 'toast-center', 'toast-end', 'toast-top', 'toast-middle', 'toast-bottom', 
+    'toast-start', 'toast-center', 'toast-end', 'toast-top', 'toast-middle', 'toast-bottom',
   ],
   theme: {
     extend: {}
@@ -152,7 +137,7 @@ module.exports = {
 };
 ```
 
-Then eventually, start the Tailwind CLI build process: `npx tailwindcss -i tailwind.css -o daisyui.css --minify`
+Eventually, execute the Tailwind CLI build process with this command: `npx tailwindcss -i tailwind.css -o daisyui.css --minify`
 
 ### Herocions with Asset Packagist
 
@@ -207,4 +192,4 @@ Current maintainers:
 
 
 Supporting organizations:
-* Dropteam - [Link company](https://www.dropteam.fr/) - [Link d.org](https://www.drupal.org/dropteam)
+* Dropteam - [official website](https://www.dropteam.fr/) - [d.org company page](https://www.drupal.org/dropteam)
