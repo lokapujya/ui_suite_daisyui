@@ -1,0 +1,6 @@
+name: Default
+slots:
+  timeline_start: "1984"
+  timeline_end: "First Macintosh computer"
+props:
+  timeline_box_end: true

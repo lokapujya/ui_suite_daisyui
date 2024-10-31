@@ -36,11 +36,3 @@ props:
       title: "Underline on hover"
       description: "Show underline only on hover."
       type: boolean
-stories:
-  preview:
-    title: Preview
-    slots:
-      label: "Simple Link"
-    props:
-      url: /
-      underline_hover: true

@@ -1,0 +1,8 @@
+name: Default
+slots:
+  open_label: "open modal"
+  close_label: Close
+  title: Hello!
+  message: "Press ESC key or click to close me!"
+props:
+  modal_id: my_modal_1

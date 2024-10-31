@@ -52,8 +52,3 @@ props:
         start: Start
         default: Default
         end: End
-stories:
-  preview:
-    title: Preview
-    slots:
-      content: OR

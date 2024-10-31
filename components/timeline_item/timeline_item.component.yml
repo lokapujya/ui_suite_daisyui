@@ -19,11 +19,3 @@ props:
       title: "Boxed end?"
       description: "It is possible to box the timeline end?"
       type: boolean
-stories:
-  preview:
-    title: Preview
-    slots:
-      timeline_start: "1984"
-      timeline_end: "First Macintosh computer"
-    props:
-      timeline_box_end: true

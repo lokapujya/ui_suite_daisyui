@@ -14,18 +14,3 @@ props:
       title: Max-width
       description: "Do you want to set max-width so that the list gets larger than the container and will scroll?"
       type: boolean
-stories:
-  preview:
-    title: Preview
-    props:
-      items:
-        - title: Home
-          url: "#"
-        - title: Library
-          url: "#"
-        - title: Data
-        - title: Data
-        - title: Data
-        - title: Data
-        - title: Data
-      max_width: true

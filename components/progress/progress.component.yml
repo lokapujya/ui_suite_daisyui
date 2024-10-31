@@ -31,9 +31,3 @@ props:
       title: Max
       description: "Max of progress, if missing component will display as indeterminate"
       type: number
-stories:
-  preview:
-    title: Preview
-    props:
-      value: 25
-      max: 100

@@ -19,8 +19,3 @@ props:
       "meta:enum":
         th: "Head"
         td: "Data (default)"
-stories:
-  preview:
-    title: Preview
-    slots:
-      content: "Cell content"

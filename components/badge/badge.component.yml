@@ -48,11 +48,3 @@ props:
         sm: Small
         md: Medium
         lg: Large
-stories:
-  preview:
-    title: Preview
-    slots:
-      label: Label
-    props:
-      outline: true
-      size: lg

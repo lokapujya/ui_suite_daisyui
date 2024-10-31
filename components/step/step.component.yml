@@ -34,8 +34,3 @@ props:
       title: "Empty data content?"
       description: "Show step empty data content."
       type: boolean
-stories:
-  preview:
-    title: Preview
-    slots:
-      text: Register
