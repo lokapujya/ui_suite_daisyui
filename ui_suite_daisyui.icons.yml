@@ -1,182 +1,93 @@
 hero_solid_16:
   label: Hero solid 16
-  description: "..."
+  description: "Beautiful hand-crafted SVG icons, by the makers of Tailwind CSS."
   extractor: svg
   config:
     sources:
       - "/libraries/heroicons/16/solid/{icon_id}.svg"
   settings:
-    stroke_width:
-      title: Stroke width
-      type: "integer"
-      enum: [0, 1, 2, 3, 4, 5, 6]
-      default: 0
     size:
       title: Size
       type: "integer"
-      enum:
-        [
-          12,
-          16,
-          20,
-          24,
-          28,
-          32,
-          36,
-          40,
-          44,
-          48,
-          52,
-          56,
-          60,
-          64,
-          68,
-          72,
-          76,
-          80,
-          84,
-          88,
-          92,
-          96,
-          100,
-          104,
-          108,
-          112,
-          116,
-          120,
-          124,
-          128,
-        ]
+      minimum: 12
+      maximum: 128
+      multipleOf: 4
       default: 16
+    color:
+      title: Fill color
+      type: "string"
+      format: "color"
   template: >
     <svg xmlns="http://www.w3.org/2000/svg"
-    height="{{ size|default(16) }}" 
-    width="{{ size|default(16) }}" 
-    fill="currentColor" 
-    viewBox="0 0 16 16"
-    {{ content }} 
+      viewBox="0 0 16 16"
+      height="{{ size|default(16) }}"
+      width="{{ size|default(16) }}"
+      fill="{{ color|default('currentColor') }}"
+    >
+      {{ content }} 
     </svg>
+
 hero_solid_20:
   label: Hero solid 20
-  description: "..."
+  description: "Beautiful hand-crafted SVG icons, by the makers of Tailwind CSS."
   extractor: svg
   config:
     sources:
       - "/libraries/heroicons/20/solid/{icon_id}.svg"
   settings:
-    stroke_width:
-      title: Stroke width
-      type: "integer"
-      enum: [0, 1, 2, 3, 4, 5, 6]
-      default: 0
     size:
       title: Size
       type: "integer"
-      enum:
-        [
-          12,
-          16,
-          20,
-          24,
-          28,
-          32,
-          36,
-          40,
-          44,
-          48,
-          52,
-          56,
-          60,
-          64,
-          68,
-          72,
-          76,
-          80,
-          84,
-          88,
-          92,
-          96,
-          100,
-          104,
-          108,
-          112,
-          116,
-          120,
-          124,
-          128,
-        ]
+      minimum: 12
+      maximum: 128
+      multipleOf: 4
       default: 20
+    color:
+      title: Fill color
+      type: "string"
+      format: "color"
   template: >
     <svg xmlns="http://www.w3.org/2000/svg"
-    height="{{ size|default(20) }}" 
-    width="{{ size|default(20) }}" 
-    fill="currentColor" 
-    stroke-width="{{ stroke_width|default(1) }}"> 
-    viewBox="0 0 20 20"
-    {{ content }} 
+      viewBox="0 0 20 20"
+      height="{{ size|default(20) }}"
+      width="{{ size|default(20) }}"
+      fill="{{ color|default('currentColor') }}"
+    >
+      {{ content }} 
     </svg>
+
 hero_solid_24:
   label: Hero solid 24
-  description: "..."
+  description: "Beautiful hand-crafted SVG icons, by the makers of Tailwind CSS."
   extractor: svg
   config:
     sources:
       - "/libraries/heroicons/24/solid/{icon_id}.svg"
   settings:
-    stroke_width:
-      title: Stroke width
-      type: "integer"
-      enum: [0, 1, 2, 3, 4, 5, 6]
-      default: 0
     size:
       title: Size
       type: "integer"
-      enum:
-        [
-          12,
-          16,
-          20,
-          24,
-          28,
-          32,
-          36,
-          40,
-          44,
-          48,
-          52,
-          56,
-          60,
-          64,
-          68,
-          72,
-          76,
-          80,
-          84,
-          88,
-          92,
-          96,
-          100,
-          104,
-          108,
-          112,
-          116,
-          120,
-          124,
-          128,
-        ]
+      minimum: 12
+      maximum: 128
+      multipleOf: 4
       default: 24
+    color:
+      title: Fill color
+      type: "string"
+      format: "color"
   template: >
     <svg xmlns="http://www.w3.org/2000/svg"
-    height="{{ size|default(24) }}" 
-    width="{{ size|default(24) }}" 
-    fill="currentColor" 
-    stroke-width="{{ stroke_width|default(1) }}"> 
-    viewBox="0 0 24 24"
-    {{ content }} 
+      viewBox="0 0 24 24"
+      height="{{ size|default(24) }}"
+      width="{{ size|default(24) }}"
+      fill="{{ color|default('currentColor') }}"
+    >
+      {{ content }} 
     </svg>
+
 hero_outline_24:
   label: Hero outline 24
-  description: "..."
+  description: "Beautiful hand-crafted SVG icons, by the makers of Tailwind CSS."
   extractor: svg
   config:
     sources:
@@ -186,51 +97,26 @@ hero_outline_24:
       title: Stroke width
       type: "integer"
       enum: [0, 1, 2, 3, 4, 5, 6]
-      default: 1
+      default: 2
     size:
       title: Size
       type: "integer"
-      enum:
-        [
-          12,
-          16,
-          20,
-          24,
-          28,
-          32,
-          36,
-          40,
-          44,
-          48,
-          52,
-          56,
-          60,
-          64,
-          68,
-          72,
-          76,
-          80,
-          84,
-          88,
-          92,
-          96,
-          100,
-          104,
-          108,
-          112,
-          116,
-          120,
-          124,
-          128,
-        ]
+      minimum: 12
+      maximum: 128
+      multipleOf: 4
       default: 24
+    color:
+      title: Fill color
+      type: "string"
+      format: "color"
   template: >
     <svg xmlns="http://www.w3.org/2000/svg"
-    height="{{ size|default(24) }}" 
-    width="{{ size|default(24) }}" 
-    viewBox="0 0 24 24"
-    fill="none"
-    stroke="currentColor" 
-    stroke-width="{{ stroke_width|default(2) }}"> 
-    {{ content }} 
+      viewBox="0 0 24 24"
+      height="{{ size|default(24) }}"
+      width="{{ size|default(24) }}"
+      fill="none"
+      stroke="{{ color|default('currentColor') }}"
+      stroke-width="{{ stroke_width|default(2) }}"
+    >
+      {{ content }} 
     </svg>
