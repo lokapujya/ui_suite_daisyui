@@ -1,0 +1,5 @@
+name: Default
+slots:
+  content: npm i daisyui
+props:
+  prefix: $
