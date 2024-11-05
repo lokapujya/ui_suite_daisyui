@@ -31,7 +31,7 @@ This theme provides integration with Heroicons. Please follow the "Heroicons wit
 
 ### Default: use CDN hosted package of DaisyUI
 
-By default, the theme is configured to use CDN hosted package of DaisyUI (version 4.12.14) as follow : 
+By default, the theme is configured to use CDN hosted package of DaisyUI (version 4.12.14) as follows: 
 - inside `ui_suite_daisyui.libraries.yml` file:
 ```
 daisyui_cdn:
