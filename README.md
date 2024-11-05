@@ -27,29 +27,44 @@ If you want to build your own DaisyUI / Tailwind CSS package, please follow the 
 
 This theme provides integration with Heroicons. Please follow the "Heroicons with Asset Packagist" section below.
 
-## Install required libraries
+## Required libraries
 
-### Tailwind CSS, DaisyUI and Tailwind CSS Typography plugin with NPM
+### Default: use CDN hosted package of DaisyUI
+
+By default, the theme is configured to use CDN hosted package of DaisyUI (version 4.12.14) as follow : 
+- inside `ui_suite_daisyui.libraries.yml` file:
+```
+daisyui_cdn:
+  remote: https://daisyui.com/
+  license:
+    name: MIT
+    url: https://github.com/saadeghi/daisyui/blob/master/LICENSE
+    gpl-compatible: false
+  css:
+    theme:
+      https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css:
+        { minified: true }
+  js:
+    https://cdn.tailwindcss.com?plugins=typography: {}
+```
+- inside `ui_suite_daisyui.info.yml` file:
+```
+libraries:
+  - ui_suite_daisyui/daisyui_cdn
+```
+
+### Manually: install Tailwind CSS, DaisyUI and Tailwind CSS Typography plugin with NPM
 
 The following procedure requires NPM. To install NPM, please refer to the [official documentation](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm).
 
-Inside `/web/libraries/daisyui` folder, run these commands to install all needed packages: 
-1. `npm install -D tailwindcss`
-2. `npm i -D daisyui@latest`
-3. `npm install -D @tailwindcss/typography`
+1. Inside `/web/libraries/daisyui` folder, run these commands to install all needed packages: 
+- `npm install -D tailwindcss`
+- `npm install -D daisyui@latest`
+- `npm install -D @tailwindcss/typography`
 
-Inside `/web/libraries/daisyui` folder, generate the `tailwind.config.js` file with this command: `npx tailwindcss init`.
+2. Inside `/web/libraries/daisyui` folder, generate the `tailwind.config.js` file with this command: `npx tailwindcss init`.
 
-Inside `/web/libraries/daisyui` folder, create the `tailwind.css` file with this command: `touch tailwind.css`.
-
-Edit the `tailwind.css` file like this: 
-```
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-```
-
-Edit the `tailwind.config.js` file like this: 
+3. Edit your `tailwind.config.js` file like this: 
 ```
 /** @type {import('tailwindcss').Config} */
 module.exports = {
@@ -144,7 +159,30 @@ module.exports = {
 };
 ```
 
-Eventually, execute the Tailwind CLI build process with this command: `npx tailwindcss -i tailwind.css -o daisyui.css --minify`
+4. Inside `/web/libraries/daisyui` folder, create the `tailwind.css` file with this command: `touch tailwind.css`.
+
+5. Edit your `tailwind.css` file like this: 
+```
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+```
+
+6. Eventually, execute the Tailwind CLI build process with this command: `npx tailwindcss -i tailwind.css -o daisyui.css --minify`
+
+7. To root the theme to your custom build you should edit `ui_suite_daisyui.libraries.yml` and `ui_suite_daisyui.info.yml` files as follow:
+- inside `ui_suite_daisyui.libraries.yml` file:
+```
+daisyui:
+  css:
+    theme:
+      /libraries/daisyui/daisyui.css: { minified: true }
+```
+- inside `ui_suite_daisyui.info.yml` file:
+```
+libraries:
+  - ui_suite_daisyui/daisyui
+```
 
 ### Herocions with Asset Packagist
 
