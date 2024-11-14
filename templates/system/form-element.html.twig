@@ -67,7 +67,9 @@
   ]
 %}
 <div{{ attributes.addClass(classes) }}>
-  {% if label_display in ['before', 'invisible'] %}
+  {% if type in ['checkbox', 'radio'] %}
+    <label class="label cursor-pointer">
+  {% endif %}  {% if label_display in ['before', 'invisible'] %}
     {{ label }}
   {% endif %}
   {% if prefix is not empty %}
