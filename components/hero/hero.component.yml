@@ -48,6 +48,6 @@ props:
       description: "Do you want centered responsive hero?"
       type: boolean
     overlay_image:
-      title: "Overlay iamge"
+      title: "Overlay image"
       description: "The image overlay. Optional."
       $ref: "ui-patterns://url"
