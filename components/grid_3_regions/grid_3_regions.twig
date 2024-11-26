@@ -5,11 +5,11 @@
 {% set grid_classes = ['grid', gap, gap_lg, gap_md, gap_sm, grid_cols, grid_cols_lg, grid_cols_md, grid_cols_sm] %}
 {% set grid_classes_attributes = create_attribute().addClass(grid_classes) %}
 
-{% set col_first_classes = [col_span_first, col_start_first, col_end_first, col_span_first_lg, col_start_first_lg, col_end_first_lg, col_span_first_md, col_start_first_md, col_end_first_md, col_span_first_sm, col_start_first_sm, col_end_first_sm] %}
+{% set col_first_classes = [col_span[0], col_start[0], col_end[0], col_span_lg[0], col_start_lg[0], col_end_lg[0], col_span_md[0], col_start_md[0], col_end_md[0], col_span_sm[0], col_start_sm[0], col_end_sm[0]] %}
 {% set col_first_attributes = create_attribute().addClass(col_first_classes) %}
-{% set col_second_classes = [col_span_second, col_start_second, col_end_second, col_span_second_lg, col_start_second_lg, col_end_second_lg, col_span_second_md, col_start_second_md, col_end_second_md, col_span_second_sm, col_start_second_sm, col_end_second_sm] %}
+{% set col_second_classes = [col_span[1], col_start[1], col_end[1], col_span_lg[1], col_start_lg[1], col_end_lg[1], col_span_md[1], col_start_md[1], col_end_md[1], col_span_sm[1], col_start_sm[1], col_end_sm[1]] %}
 {% set col_second_attributes = create_attribute().addClass(col_second_classes) %}
-{% set col_third_classes = [col_span_third, col_start_third, col_end_third, col_span_third_lg, col_start_third_lg, col_end_third_lg, col_span_third_md, col_start_third_md, col_end_third_md, col_span_third_sm, col_start_third_sm, col_end_third_sm] %}
+{% set col_third_classes = [col_span[2], col_start[2], col_end[2], col_span_lg[2], col_start_lg[2], col_end_lg[2], col_span_md[2], col_start_md[2], col_end_md[2], col_span_sm[2], col_start_sm[2], col_end_sm[2]] %}
 {% set col_third_attributes = create_attribute().addClass(col_third_classes) %}
 
 {% set attributes = attributes.addClass(background_size, background_position, background_repeat) %}

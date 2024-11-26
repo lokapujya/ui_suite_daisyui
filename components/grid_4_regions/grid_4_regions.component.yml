@@ -275,1155 +275,399 @@ props:
         sm:grid-cols-10: "10 columns"
         sm:grid-cols-11: "11 columns"
         sm:grid-cols-12: "12 columns"
-    col_span_first:
-      title: "Grid Column Span first"
-      description: "Use the col-span-* utilities to make an element span n columns, for 'xl' and every other breakpoints."
-      type: string
-      enum:
-        - col-span-1
-        - col-span-2
-        - col-span-3
-        - col-span-4
-        - col-span-5
-        - col-span-6
-        - col-span-7
-        - col-span-8
-        - col-span-9
-      "meta:enum":
-        col-span-1: "span 1"
-        col-span-2: "span 2"
-        col-span-3: "span 3"
-        col-span-4: "span 4"
-        col-span-5: "span 5"
-        col-span-6: "span 6"
-        col-span-7: "span 7"
-        col-span-8: "span 8"
-        col-span-9: "span 9"
-    col_start_first:
-      title: "Grid Column Start first"
-      description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'xl' and every other breakpoints."
-      type: string
-      enum:
-        - col-start-1
-        - col-start-2
-        - col-start-3
-        - col-start-4
-        - col-start-5
-        - col-start-6
-        - col-start-7
-        - col-start-8
-        - col-start-9
-      "meta:enum":
-        col-start-1: "start 1"
-        col-start-2: "start 2"
-        col-start-3: "start 3"
-        col-start-4: "start 4"
-        col-start-5: "start 5"
-        col-start-6: "start 6"
-        col-start-7: "start 7"
-        col-start-8: "start 8"
-        col-start-9: "start 9"
-    col_end_first:
-      title: "Grid Column End first"
-      description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'xl' and every other breakpoints."
-      type: string
-      enum:
-        - col-end-2
-        - col-end-3
-        - col-end-4
-        - col-end-5
-        - col-end-6
-        - col-end-7
-        - col-end-8
-        - col-end-9
-        - col-end-10
-      "meta:enum":
-        col-end-2: "end 2"
-        col-end-3: "end 3"
-        col-end-4: "end 4"
-        col-end-5: "end 5"
-        col-end-6: "end 6"
-        col-end-7: "end 7"
-        col-end-8: "end 8"
-        col-end-9: "end 9"
-        col-end-10: "end 10"
-    col_span_second:
-      title: "Grid Column Span second"
-      description: "Use the col-span-* utilities to make an element span n columns, for 'xl' and every other breakpoints."
-      type: string
-      enum:
-        - col-span-1
-        - col-span-2
-        - col-span-3
-        - col-span-4
-        - col-span-5
-        - col-span-6
-        - col-span-7
-        - col-span-8
-        - col-span-9
-      "meta:enum":
-        col-span-1: "span 1"
-        col-span-2: "span 2"
-        col-span-3: "span 3"
-        col-span-4: "span 4"
-        col-span-5: "span 5"
-        col-span-6: "span 6"
-        col-span-7: "span 7"
-        col-span-8: "span 8"
-        col-span-9: "span 9"
-    col_start_second:
-      title: "Grid Column Start second"
-      description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'xl' and every other breakpoints."
-      type: string
-      enum:
-        - col-start-2
-        - col-start-3
-        - col-start-4
-        - col-start-5
-        - col-start-6
-        - col-start-7
-        - col-start-8
-        - col-start-9
-        - col-start-10
-      "meta:enum":
-        col-start-2: "start 2"
-        col-start-3: "start 3"
-        col-start-4: "start 4"
-        col-start-5: "start 5"
-        col-start-6: "start 6"
-        col-start-7: "start 7"
-        col-start-8: "start 8"
-        col-start-9: "start 9"
-        col-start-10: "start 10"
-    col_end_second:
-      title: "Grid Column End second"
-      description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'xl' and every other breakpoints."
-      type: string
-      enum:
-        - col-end-3
-        - col-end-4
-        - col-end-5
-        - col-end-6
-        - col-end-7
-        - col-end-8
-        - col-end-9
-        - col-end-10
-        - col-end-11
-      "meta:enum":
-        col-end-3: "end 3"
-        col-end-4: "end 4"
-        col-end-5: "end 5"
-        col-end-6: "end 6"
-        col-end-7: "end 7"
-        col-end-8: "end 8"
-        col-end-9: "end 9"
-        col-end-10: "end 10"
-        col-end-11: "end 11"
-    col_span_third:
-      title: "Grid Column Span third"
-      description: "Use the col-span-* utilities to make an element span n columns, for 'xl' and every other breakpoints."
-      type: string
-      enum:
-        - col-span-1
-        - col-span-2
-        - col-span-3
-        - col-span-4
-        - col-span-5
-        - col-span-6
-        - col-span-7
-        - col-span-8
-        - col-span-9
-      "meta:enum":
-        col-span-1: "span 1"
-        col-span-2: "span 2"
-        col-span-3: "span 3"
-        col-span-4: "span 4"
-        col-span-5: "span 5"
-        col-span-6: "span 6"
-        col-span-7: "span 7"
-        col-span-8: "span 8"
-        col-span-9: "span 9"
-    col_start_third:
-      title: "Grid Column Start third"
-      description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'xl' and every other breakpoints."
-      type: string
-      enum:
-        - col-start-3
-        - col-start-4
-        - col-start-5
-        - col-start-6
-        - col-start-7
-        - col-start-8
-        - col-start-9
-        - col-start-10
-        - col-start-11
-      "meta:enum":
-        col-start-3: "start 3"
-        col-start-4: "start 4"
-        col-start-5: "start 5"
-        col-start-6: "start 6"
-        col-start-7: "start 7"
-        col-start-8: "start 8"
-        col-start-9: "start 9"
-        col-start-10: "start 10"
-        col-start-11: "start 11"
-    col_end_third:
-      title: "Grid Column End third"
-      description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'xl' and every other breakpoints."
-      type: string
-      enum:
-        - col-end-4
-        - col-end-5
-        - col-end-6
-        - col-end-7
-        - col-end-8
-        - col-end-9
-        - col-end-10
-        - col-end-11
-        - col-end-12
-      "meta:enum":
-        col-end-4: "end 4"
-        col-end-5: "end 5"
-        col-end-6: "end 6"
-        col-end-7: "end 7"
-        col-end-8: "end 8"
-        col-end-9: "end 9"
-        col-end-10: "end 10"
-        col-end-11: "end 11"
-        col-end-12: "end 12"
-    col_span_fourth:
-      title: "Grid Column Span fourth"
-      description: "Use the col-span-* utilities to make an element span n columns, for 'xl' and every other breakpoints."
-      type: string
-      enum:
-        - col-span-1
-        - col-span-2
-        - col-span-3
-        - col-span-4
-        - col-span-5
-        - col-span-6
-        - col-span-7
-        - col-span-8
-        - col-span-9
-      "meta:enum":
-        col-span-1: "span 1"
-        col-span-2: "span 2"
-        col-span-3: "span 3"
-        col-span-4: "span 4"
-        col-span-5: "span 5"
-        col-span-6: "span 6"
-        col-span-7: "span 7"
-        col-span-8: "span 8"
-        col-span-9: "span 9"
-    col_start_fourth:
-      title: "Grid Column Start fourth"
-      description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'xl' and every other breakpoints."
-      type: string
-      enum:
-        - col-start-4
-        - col-start-5
-        - col-start-6
-        - col-start-7
-        - col-start-8
-        - col-start-9
-        - col-start-10
-        - col-start-11
-        - col-start-12
-      "meta:enum":
-        col-start-4: "start 4"
-        col-start-5: "start 5"
-        col-start-6: "start 6"
-        col-start-7: "start 7"
-        col-start-8: "start 8"
-        col-start-9: "start 9"
-        col-start-10: "start 10"
-        col-start-11: "start 11"
-        col-start-12: "start 12"
-    col_end_fourth:
-      title: "Grid Column End fourth"
-      description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'xl' and every other breakpoints."
-      type: string
-      enum:
-        - col-end-5
-        - col-end-6
-        - col-end-7
-        - col-end-8
-        - col-end-9
-        - col-end-10
-        - col-end-11
-        - col-end-12
-        - col-end-13
-      "meta:enum":
-        col-end-5: "end 5"
-        col-end-6: "end 6"
-        col-end-7: "end 7"
-        col-end-8: "end 8"
-        col-end-9: "end 9"
-        col-end-10: "end 10"
-        col-end-11: "end 11"
-        col-end-12: "end 12"
-        col-end-13: "end 13"
-    col_span_first_lg:
-      title: "Grid Column Span first (lg)"
-      description: "Use the col-span-* utilities to make an element span n columns, for 'lg' breakpoint."
-      type: string
-      enum:
-        - lg:col-span-1
-        - lg:col-span-2
-        - lg:col-span-3
-        - lg:col-span-4
-        - lg:col-span-5
-        - lg:col-span-6
-        - lg:col-span-7
-        - lg:col-span-8
-        - lg:col-span-9
-      "meta:enum":
-        lg:col-span-1: "span 1"
-        lg:col-span-2: "span 2"
-        lg:col-span-3: "span 3"
-        lg:col-span-4: "span 4"
-        lg:col-span-5: "span 5"
-        lg:col-span-6: "span 6"
-        lg:col-span-7: "span 7"
-        lg:col-span-8: "span 8"
-        lg:col-span-9: "span 9"
-    col_start_first_lg:
-      title: "Grid Column Start first (lg)"
-      description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'lg' breakpoint."
-      type: string
-      enum:
-        - lg:col-start-1
-        - lg:col-start-2
-        - lg:col-start-3
-        - lg:col-start-4
-        - lg:col-start-5
-        - lg:col-start-6
-        - lg:col-start-7
-        - lg:col-start-8
-        - lg:col-start-9
-      "meta:enum":
-        lg:col-start-1: "start 1"
-        lg:col-start-2: "start 2"
-        lg:col-start-3: "start 3"
-        lg:col-start-4: "start 4"
-        lg:col-start-5: "start 5"
-        lg:col-start-6: "start 6"
-        lg:col-start-7: "start 7"
-        lg:col-start-8: "start 8"
-        lg:col-start-9: "start 9"
-    col_end_first_lg:
-      title: "Grid Column End first (lg)"
-      description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'lg' breakpoint."
-      type: string
-      enum:
-        - lg:col-end-2
-        - lg:col-end-3
-        - lg:col-end-4
-        - lg:col-end-5
-        - lg:col-end-6
-        - lg:col-end-7
-        - lg:col-end-8
-        - lg:col-end-9
-        - lg:col-end-10
-      "meta:enum":
-        lg:col-end-2: "end 2"
-        lg:col-end-3: "end 3"
-        lg:col-end-4: "end 4"
-        lg:col-end-5: "end 5"
-        lg:col-end-6: "end 6"
-        lg:col-end-7: "end 7"
-        lg:col-end-8: "end 8"
-        lg:col-end-9: "end 9"
-        lg:col-end-10: "end 10"
-    col_span_second_lg:
-      title: "Grid Column Span second (lg)"
-      description: "Use the col-span-* utilities to make an element span n columns, for 'lg' breakpoint."
-      type: string
-      enum:
-        - lg:col-span-1
-        - lg:col-span-2
-        - lg:col-span-3
-        - lg:col-span-4
-        - lg:col-span-5
-        - lg:col-span-6
-        - lg:col-span-7
-        - lg:col-span-8
-        - lg:col-span-9
-      "meta:enum":
-        lg:col-span-1: "span 1"
-        lg:col-span-2: "span 2"
-        lg:col-span-3: "span 3"
-        lg:col-span-4: "span 4"
-        lg:col-span-5: "span 5"
-        lg:col-span-6: "span 6"
-        lg:col-span-7: "span 7"
-        lg:col-span-8: "span 8"
-        lg:col-span-9: "span 9"
-    col_start_second_lg:
-      title: "Grid Column Start second (lg)"
-      description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'lg' breakpoint."
-      type: string
-      enum:
-        - lg:col-start-2
-        - lg:col-start-3
-        - lg:col-start-4
-        - lg:col-start-5
-        - lg:col-start-6
-        - lg:col-start-7
-        - lg:col-start-8
-        - lg:col-start-9
-        - lg:col-start-10
-      "meta:enum":
-        lg:col-start-2: "start 2"
-        lg:col-start-3: "start 3"
-        lg:col-start-4: "start 4"
-        lg:col-start-5: "start 5"
-        lg:col-start-6: "start 6"
-        lg:col-start-7: "start 7"
-        lg:col-start-8: "start 8"
-        lg:col-start-9: "start 9"
-        lg:col-start-10: "start 10"
-    col_end_second_lg:
-      title: "Grid Column End second (lg)"
-      description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'lg' breakpoint."
-      type: string
-      enum:
-        - lg:col-end-3
-        - lg:col-end-4
-        - lg:col-end-5
-        - lg:col-end-6
-        - lg:col-end-7
-        - lg:col-end-8
-        - lg:col-end-9
-        - lg:col-end-10
-        - lg:col-end-11
-      "meta:enum":
-        lg:col-end-3: "end 3"
-        lg:col-end-4: "end 4"
-        lg:col-end-5: "end 5"
-        lg:col-end-6: "end 6"
-        lg:col-end-7: "end 7"
-        lg:col-end-8: "end 8"
-        lg:col-end-9: "end 9"
-        lg:col-end-10: "end 10"
-        lg:col-end-11: "end 11"
-    col_span_third_lg:
-      title: "Grid Column Span third (lg)"
-      description: "Use the col-span-* utilities to make an element span n columns, for 'lg' breakpoint."
-      type: string
-      enum:
-        - lg:col-span-1
-        - lg:col-span-2
-        - lg:col-span-3
-        - lg:col-span-4
-        - lg:col-span-5
-        - lg:col-span-6
-        - lg:col-span-7
-        - lg:col-span-8
-        - lg:col-span-9
-      "meta:enum":
-        lg:col-span-1: "span 1"
-        lg:col-span-2: "span 2"
-        lg:col-span-3: "span 3"
-        lg:col-span-4: "span 4"
-        lg:col-span-5: "span 5"
-        lg:col-span-6: "span 6"
-        lg:col-span-7: "span 7"
-        lg:col-span-8: "span 8"
-        lg:col-span-9: "span 9"
-    col_start_third_lg:
-      title: "Grid Column Start third (lg)"
-      description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'lg' breakpoint."
-      type: string
-      enum:
-        - lg:col-start-3
-        - lg:col-start-4
-        - lg:col-start-5
-        - lg:col-start-6
-        - lg:col-start-7
-        - lg:col-start-8
-        - lg:col-start-9
-        - lg:col-start-10
-        - lg:col-start-11
-      "meta:enum":
-        lg:col-start-3: "start 3"
-        lg:col-start-4: "start 4"
-        lg:col-start-5: "start 5"
-        lg:col-start-6: "start 6"
-        lg:col-start-7: "start 7"
-        lg:col-start-8: "start 8"
-        lg:col-start-9: "start 9"
-        lg:col-start-10: "start 10"
-        lg:col-start-11: "start 11"
-    col_end_third_lg:
-      title: "Grid Column End third (lg)"
-      description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'lg' breakpoint."
-      type: string
-      enum:
-        - lg:col-end-4
-        - lg:col-end-5
-        - lg:col-end-6
-        - lg:col-end-7
-        - lg:col-end-8
-        - lg:col-end-9
-        - lg:col-end-10
-        - lg:col-end-11
-        - lg:col-end-12
-      "meta:enum":
-        lg:col-end-4: "end 4"
-        lg:col-end-5: "end 5"
-        lg:col-end-6: "end 6"
-        lg:col-end-7: "end 7"
-        lg:col-end-8: "end 8"
-        lg:col-end-9: "end 9"
-        lg:col-end-10: "end 10"
-        lg:col-end-11: "end 11"
-        lg:col-end-12: "end 12"
-    col_span_fourth_lg:
-      title: "Grid Column Span fourth (lg)"
-      description: "Use the col-span-* utilities to make an element span n columns, for 'lg' breakpoint."
-      type: string
-      enum:
-        - lg:col-span-1
-        - lg:col-span-2
-        - lg:col-span-3
-        - lg:col-span-4
-        - lg:col-span-5
-        - lg:col-span-6
-        - lg:col-span-7
-        - lg:col-span-8
-        - lg:col-span-9
-      "meta:enum":
-        lg:col-span-1: "span 1"
-        lg:col-span-2: "span 2"
-        lg:col-span-3: "span 3"
-        lg:col-span-4: "span 4"
-        lg:col-span-5: "span 5"
-        lg:col-span-6: "span 6"
-        lg:col-span-7: "span 7"
-        lg:col-span-8: "span 8"
-        lg:col-span-9: "span 9"
-    col_start_fourth_lg:
-      title: "Grid Column Start fourth (lg)"
-      description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'lg' breakpoint."
-      type: string
-      enum:
-        - lg:col-start-4
-        - lg:col-start-5
-        - lg:col-start-6
-        - lg:col-start-7
-        - lg:col-start-8
-        - lg:col-start-9
-        - lg:col-start-10
-        - lg:col-start-11
-        - lg:col-start-12
-      "meta:enum":
-        lg:col-start-4: "start 4"
-        lg:col-start-5: "start 5"
-        lg:col-start-6: "start 6"
-        lg:col-start-7: "start 7"
-        lg:col-start-8: "start 8"
-        lg:col-start-9: "start 9"
-        lg:col-start-10: "start 10"
-        lg:col-start-11: "start 11"
-        lg:col-start-12: "start 12"
-    col_end_fourth_lg:
-      title: "Grid Column End fourth (lg)"
-      description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'lg' breakpoint."
-      type: string
-      enum:
-        - lg:col-end-5
-        - lg:col-end-6
-        - lg:col-end-7
-        - lg:col-end-8
-        - lg:col-end-9
-        - lg:col-end-10
-        - lg:col-end-11
-        - lg:col-end-12
-        - lg:col-end-13
-      "meta:enum":
-        lg:col-end-5: "end 5"
-        lg:col-end-6: "end 6"
-        lg:col-end-7: "end 7"
-        lg:col-end-8: "end 8"
-        lg:col-end-9: "end 9"
-        lg:col-end-10: "end 10"
-        lg:col-end-11: "end 11"
-        lg:col-end-12: "end 12"
-        lg:col-end-13: "end 13"
-    col_span_first_md:
-      title: "Grid Column Span first (md)"
-      description: "Use the col-span-* utilities to make an element span n columns, for 'md' breakpoint."
-      type: string
-      enum:
-        - md:col-span-1
-        - md:col-span-2
-        - md:col-span-3
-        - md:col-span-4
-        - md:col-span-5
-        - md:col-span-6
-        - md:col-span-7
-        - md:col-span-8
-        - md:col-span-9
-      "meta:enum":
-        md:col-span-1: "span 1"
-        md:col-span-2: "span 2"
-        md:col-span-3: "span 3"
-        md:col-span-4: "span 4"
-        md:col-span-5: "span 5"
-        md:col-span-6: "span 6"
-        md:col-span-7: "span 7"
-        md:col-span-8: "span 8"
-        md:col-span-9: "span 9"
-    col_start_first_md:
-      title: "Grid Column Start first (md)"
-      description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'md' breakpoint."
-      type: string
-      enum:
-        - md:col-start-1
-        - md:col-start-2
-        - md:col-start-3
-        - md:col-start-4
-        - md:col-start-5
-        - md:col-start-6
-        - md:col-start-7
-        - md:col-start-8
-        - md:col-start-9
-      "meta:enum":
-        md:col-start-1: "start 1"
-        md:col-start-2: "start 2"
-        md:col-start-3: "start 3"
-        md:col-start-4: "start 4"
-        md:col-start-5: "start 5"
-        md:col-start-6: "start 6"
-        md:col-start-7: "start 7"
-        md:col-start-8: "start 8"
-        md:col-start-9: "start 9"
-    col_end_first_md:
-      title: "Grid Column End first (md)"
-      description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'md' breakpoint."
-      type: string
-      enum:
-        - md:col-end-2
-        - md:col-end-3
-        - md:col-end-4
-        - md:col-end-5
-        - md:col-end-6
-        - md:col-end-7
-        - md:col-end-8
-        - md:col-end-9
-        - md:col-end-10
-      "meta:enum":
-        md:col-end-2: "end 2"
-        md:col-end-3: "end 3"
-        md:col-end-4: "end 4"
-        md:col-end-5: "end 5"
-        md:col-end-6: "end 6"
-        md:col-end-7: "end 7"
-        md:col-end-8: "end 8"
-        md:col-end-9: "end 9"
-        md:col-end-10: "end 10"
-    col_span_second_md:
-      title: "Grid Column Span second (md)"
-      description: "Use the col-span-* utilities to make an element span n columns, for 'md' breakpoint."
-      type: string
-      enum:
-        - md:col-span-1
-        - md:col-span-2
-        - md:col-span-3
-        - md:col-span-4
-        - md:col-span-5
-        - md:col-span-6
-        - md:col-span-7
-        - md:col-span-8
-        - md:col-span-9
-      "meta:enum":
-        md:col-span-1: "span 1"
-        md:col-span-2: "span 2"
-        md:col-span-3: "span 3"
-        md:col-span-4: "span 4"
-        md:col-span-5: "span 5"
-        md:col-span-6: "span 6"
-        md:col-span-7: "span 7"
-        md:col-span-8: "span 8"
-        md:col-span-9: "span 9"
-    col_start_second_md:
-      title: "Grid Column Start second (md)"
-      description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'md' breakpoint."
-      type: string
-      enum:
-        - md:col-start-2
-        - md:col-start-3
-        - md:col-start-4
-        - md:col-start-5
-        - md:col-start-6
-        - md:col-start-7
-        - md:col-start-8
-        - md:col-start-9
-        - md:col-start-10
-      "meta:enum":
-        md:col-start-2: "start 2"
-        md:col-start-3: "start 3"
-        md:col-start-4: "start 4"
-        md:col-start-5: "start 5"
-        md:col-start-6: "start 6"
-        md:col-start-7: "start 7"
-        md:col-start-8: "start 8"
-        md:col-start-9: "start 9"
-        md:col-start-10: "start 10"
-    col_end_second_md:
-      title: "Grid Column End second (md)"
-      description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'md' breakpoint."
-      type: string
-      enum:
-        - md:col-end-3
-        - md:col-end-4
-        - md:col-end-5
-        - md:col-end-6
-        - md:col-end-7
-        - md:col-end-8
-        - md:col-end-9
-        - md:col-end-10
-        - md:col-end-11
-      "meta:enum":
-        md:col-end-3: "end 3"
-        md:col-end-4: "end 4"
-        md:col-end-5: "end 5"
-        md:col-end-6: "end 6"
-        md:col-end-7: "end 7"
-        md:col-end-8: "end 8"
-        md:col-end-9: "end 9"
-        md:col-end-10: "end 10"
-        md:col-end-11: "end 11"
-    col_span_third_md:
-      title: "Grid Column Span third (md)"
-      description: "Use the col-span-* utilities to make an element span n columns, for 'md' breakpoint."
-      type: string
-      enum:
-        - md:col-span-1
-        - md:col-span-2
-        - md:col-span-3
-        - md:col-span-4
-        - md:col-span-5
-        - md:col-span-6
-        - md:col-span-7
-        - md:col-span-8
-        - md:col-span-9
-      "meta:enum":
-        md:col-span-1: "span 1"
-        md:col-span-2: "span 2"
-        md:col-span-3: "span 3"
-        md:col-span-4: "span 4"
-        md:col-span-5: "span 5"
-        md:col-span-6: "span 6"
-        md:col-span-7: "span 7"
-        md:col-span-8: "span 8"
-        md:col-span-9: "span 9"
-    col_start_third_md:
-      title: "Grid Column Start third (md)"
-      description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'md' breakpoint."
-      type: string
-      enum:
-        - md:col-start-3
-        - md:col-start-4
-        - md:col-start-5
-        - md:col-start-6
-        - md:col-start-7
-        - md:col-start-8
-        - md:col-start-9
-        - md:col-start-10
-        - md:col-start-11
-      "meta:enum":
-        md:col-start-3: "start 3"
-        md:col-start-4: "start 4"
-        md:col-start-5: "start 5"
-        md:col-start-6: "start 6"
-        md:col-start-7: "start 7"
-        md:col-start-8: "start 8"
-        md:col-start-9: "start 9"
-        md:col-start-10: "start 10"
-        md:col-start-11: "start 11"
-    col_end_third_md:
-      title: "Grid Column End third (md)"
-      description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'md' breakpoint."
-      type: string
-      enum:
-        - md:col-end-4
-        - md:col-end-5
-        - md:col-end-6
-        - md:col-end-7
-        - md:col-end-8
-        - md:col-end-9
-        - md:col-end-10
-        - md:col-end-11
-        - md:col-end-12
-      "meta:enum":
-        md:col-end-4: "end 4"
-        md:col-end-5: "end 5"
-        md:col-end-6: "end 6"
-        md:col-end-7: "end 7"
-        md:col-end-8: "end 8"
-        md:col-end-9: "end 9"
-        md:col-end-10: "end 10"
-        md:col-end-11: "end 11"
-        md:col-end-12: "end 12"
-    col_span_fourth_md:
-      title: "Grid Column Span fourth (md)"
-      description: "Use the col-span-* utilities to make an element span n columns, for 'md' breakpoint."
-      type: string
-      enum:
-        - md:col-span-1
-        - md:col-span-2
-        - md:col-span-3
-        - md:col-span-4
-        - md:col-span-5
-        - md:col-span-6
-        - md:col-span-7
-        - md:col-span-8
-        - md:col-span-9
-      "meta:enum":
-        md:col-span-1: "span 1"
-        md:col-span-2: "span 2"
-        md:col-span-3: "span 3"
-        md:col-span-4: "span 4"
-        md:col-span-5: "span 5"
-        md:col-span-6: "span 6"
-        md:col-span-7: "span 7"
-        md:col-span-8: "span 8"
-        md:col-span-9: "span 9"
-    col_start_fourth_md:
-      title: "Grid Column Start fourth (md)"
-      description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'md' breakpoint."
-      type: string
-      enum:
-        - md:col-start-4
-        - md:col-start-5
-        - md:col-start-6
-        - md:col-start-7
-        - md:col-start-8
-        - md:col-start-9
-        - md:col-start-10
-        - md:col-start-11
-        - md:col-start-12
-      "meta:enum":
-        md:col-start-4: "start 4"
-        md:col-start-5: "start 5"
-        md:col-start-6: "start 6"
-        md:col-start-7: "start 7"
-        md:col-start-8: "start 8"
-        md:col-start-9: "start 9"
-        md:col-start-10: "start 10"
-        md:col-start-11: "start 11"
-        md:col-start-12: "start 12"
-    col_end_fourth_md:
-      title: "Grid Column End fourth (md)"
-      description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'md' breakpoint."
-      type: string
-      enum:
-        - md:col-end-5
-        - md:col-end-6
-        - md:col-end-7
-        - md:col-end-8
-        - md:col-end-9
-        - md:col-end-10
-        - md:col-end-11
-        - md:col-end-12
-        - md:col-end-13
-      "meta:enum":
-        md:col-end-5: "end 5"
-        md:col-end-6: "end 6"
-        md:col-end-7: "end 7"
-        md:col-end-8: "end 8"
-        md:col-end-9: "end 9"
-        md:col-end-10: "end 10"
-        md:col-end-11: "end 11"
-        md:col-end-12: "end 12"
-        md:col-end-13: "end 13"
-    col_span_first_sm:
-      title: "Grid Column Span first (sm)"
-      description: "Use the col-span-* utilities to make an element span n columns, for 'sm' breakpoint."
-      type: string
-      enum:
-        - sm:col-span-1
-        - sm:col-span-2
-        - sm:col-span-3
-        - sm:col-span-4
-        - sm:col-span-5
-        - sm:col-span-6
-        - sm:col-span-7
-        - sm:col-span-8
-        - sm:col-span-9
-      "meta:enum":
-        sm:col-span-1: "span 1"
-        sm:col-span-2: "span 2"
-        sm:col-span-3: "span 3"
-        sm:col-span-4: "span 4"
-        sm:col-span-5: "span 5"
-        sm:col-span-6: "span 6"
-        sm:col-span-7: "span 7"
-        sm:col-span-8: "span 8"
-        sm:col-span-9: "span 9"
-    col_start_first_sm:
-      title: "Grid Column Start first (sm)"
-      description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'sm' breakpoint."
-      type: string
-      enum:
-        - sm:col-start-1
-        - sm:col-start-2
-        - sm:col-start-3
-        - sm:col-start-4
-        - sm:col-start-5
-        - sm:col-start-6
-        - sm:col-start-7
-        - sm:col-start-8
-        - sm:col-start-9
-      "meta:enum":
-        sm:col-start-1: "start 1"
-        sm:col-start-2: "start 2"
-        sm:col-start-3: "start 3"
-        sm:col-start-4: "start 4"
-        sm:col-start-5: "start 5"
-        sm:col-start-6: "start 6"
-        sm:col-start-7: "start 7"
-        sm:col-start-8: "start 8"
-        sm:col-start-9: "start 9"
-    col_end_first_sm:
-      title: "Grid Column End first (sm)"
-      description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'sm' breakpoint."
-      type: string
-      enum:
-        - sm:col-end-2
-        - sm:col-end-3
-        - sm:col-end-4
-        - sm:col-end-5
-        - sm:col-end-6
-        - sm:col-end-7
-        - sm:col-end-8
-        - sm:col-end-9
-        - sm:col-end-10
-      "meta:enum":
-        sm:col-end-2: "end 2"
-        sm:col-end-3: "end 3"
-        sm:col-end-4: "end 4"
-        sm:col-end-5: "end 5"
-        sm:col-end-6: "end 6"
-        sm:col-end-7: "end 7"
-        sm:col-end-8: "end 8"
-        sm:col-end-9: "end 9"
-        sm:col-end-10: "end 10"
-    col_span_second_sm:
-      title: "Grid Column Span second (sm)"
-      description: "Use the col-span-* utilities to make an element span n columns, for 'sm' breakpoint."
-      type: string
-      enum:
-        - sm:col-span-1
-        - sm:col-span-2
-        - sm:col-span-3
-        - sm:col-span-4
-        - sm:col-span-5
-        - sm:col-span-6
-        - sm:col-span-7
-        - sm:col-span-8
-        - sm:col-span-9
-      "meta:enum":
-        sm:col-span-1: "span 1"
-        sm:col-span-2: "span 2"
-        sm:col-span-3: "span 3"
-        sm:col-span-4: "span 4"
-        sm:col-span-5: "span 5"
-        sm:col-span-6: "span 6"
-        sm:col-span-7: "span 7"
-        sm:col-span-8: "span 8"
-        sm:col-span-9: "span 9"
-    col_start_second_sm:
-      title: "Grid Column Start second (sm)"
-      description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'sm' breakpoint."
-      type: string
-      enum:
-        - sm:col-start-2
-        - sm:col-start-3
-        - sm:col-start-4
-        - sm:col-start-5
-        - sm:col-start-6
-        - sm:col-start-7
-        - sm:col-start-8
-        - sm:col-start-9
-        - sm:col-start-10
-      "meta:enum":
-        sm:col-start-2: "start 2"
-        sm:col-start-3: "start 3"
-        sm:col-start-4: "start 4"
-        sm:col-start-5: "start 5"
-        sm:col-start-6: "start 6"
-        sm:col-start-7: "start 7"
-        sm:col-start-8: "start 8"
-        sm:col-start-9: "start 9"
-        sm:col-start-10: "start 10"
-    col_end_second_sm:
-      title: "Grid Column End second (sm)"
-      description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'sm' breakpoint."
-      type: string
-      enum:
-        - sm:col-end-3
-        - sm:col-end-4
-        - sm:col-end-5
-        - sm:col-end-6
-        - sm:col-end-7
-        - sm:col-end-8
-        - sm:col-end-9
-        - sm:col-end-10
-        - sm:col-end-11
-      "meta:enum":
-        sm:col-end-3: "end 3"
-        sm:col-end-4: "end 4"
-        sm:col-end-5: "end 5"
-        sm:col-end-6: "end 6"
-        sm:col-end-7: "end 7"
-        sm:col-end-8: "end 8"
-        sm:col-end-9: "end 9"
-        sm:col-end-10: "end 10"
-        sm:col-end-11: "end 11"
-    col_span_third_sm:
-      title: "Grid Column Span third (sm)"
-      description: "Use the col-span-* utilities to make an element span n columns, for 'sm' breakpoint."
-      type: string
-      enum:
-        - sm:col-span-1
-        - sm:col-span-2
-        - sm:col-span-3
-        - sm:col-span-4
-        - sm:col-span-5
-        - sm:col-span-6
-        - sm:col-span-7
-        - sm:col-span-8
-        - sm:col-span-9
-      "meta:enum":
-        sm:col-span-1: "span 1"
-        sm:col-span-2: "span 2"
-        sm:col-span-3: "span 3"
-        sm:col-span-4: "span 4"
-        sm:col-span-5: "span 5"
-        sm:col-span-6: "span 6"
-        sm:col-span-7: "span 7"
-        sm:col-span-8: "span 8"
-        sm:col-span-9: "span 9"
-    col_start_third_sm:
-      title: "Grid Column Start third (sm)"
-      description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'sm' breakpoint."
-      type: string
-      enum:
-        - sm:col-start-3
-        - sm:col-start-4
-        - sm:col-start-5
-        - sm:col-start-6
-        - sm:col-start-7
-        - sm:col-start-8
-        - sm:col-start-9
-        - sm:col-start-10
-        - sm:col-start-11
-      "meta:enum":
-        sm:col-start-3: "start 3"
-        sm:col-start-4: "start 4"
-        sm:col-start-5: "start 5"
-        sm:col-start-6: "start 6"
-        sm:col-start-7: "start 7"
-        sm:col-start-8: "start 8"
-        sm:col-start-9: "start 9"
-        sm:col-start-10: "start 10"
-        sm:col-start-11: "start 11"
-    col_end_third_sm:
-      title: "Grid Column End third (sm)"
-      description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'sm' breakpoint."
-      type: string
-      enum:
-        - sm:col-end-4
-        - sm:col-end-5
-        - sm:col-end-6
-        - sm:col-end-7
-        - sm:col-end-8
-        - sm:col-end-9
-        - sm:col-end-10
-        - sm:col-end-11
-        - sm:col-end-12
-      "meta:enum":
-        sm:col-end-4: "end 4"
-        sm:col-end-5: "end 5"
-        sm:col-end-6: "end 6"
-        sm:col-end-7: "end 7"
-        sm:col-end-8: "end 8"
-        sm:col-end-9: "end 9"
-        sm:col-end-10: "end 10"
-        sm:col-end-11: "end 11"
-        sm:col-end-12: "end 12"
-    col_span_fourth_sm:
-      title: "Grid Column Span fourth (sm)"
-      description: "Use the col-span-* utilities to make an element span n columns, for 'sm' breakpoint."
-      type: string
-      enum:
-        - sm:col-span-1
-        - sm:col-span-2
-        - sm:col-span-3
-        - sm:col-span-4
-        - sm:col-span-5
-        - sm:col-span-6
-        - sm:col-span-7
-        - sm:col-span-8
-        - sm:col-span-9
-      "meta:enum":
-        sm:col-span-1: "span 1"
-        sm:col-span-2: "span 2"
-        sm:col-span-3: "span 3"
-        sm:col-span-4: "span 4"
-        sm:col-span-5: "span 5"
-        sm:col-span-6: "span 6"
-        sm:col-span-7: "span 7"
-        sm:col-span-8: "span 8"
-        sm:col-span-9: "span 9"
-    col_start_fourth_sm:
-      title: "Grid Column Start fourth (sm)"
-      description: "Use the col-start-* utilities to make an element start at the nth grid line, for 'sm' breakpoint."
-      type: string
-      enum:
-        - sm:col-start-4
-        - sm:col-start-5
-        - sm:col-start-6
-        - sm:col-start-7
-        - sm:col-start-8
-        - sm:col-start-9
-        - sm:col-start-10
-        - sm:col-start-11
-        - sm:col-start-12
-      "meta:enum":
-        sm:col-start-4: "start 4"
-        sm:col-start-5: "start 5"
-        sm:col-start-6: "start 6"
-        sm:col-start-7: "start 7"
-        sm:col-start-8: "start 8"
-        sm:col-start-9: "start 9"
-        sm:col-start-10: "start 10"
-        sm:col-start-11: "start 11"
-        sm:col-start-12: "start 12"
-    col_end_fourth_sm:
-      title: "Grid Column End fourth (sm)"
-      description: "Use the col-end-* utilities to make an element end at the nth grid line, for 'sm' breakpoint."
-      type: string
-      enum:
-        - sm:col-end-5
-        - sm:col-end-6
-        - sm:col-end-7
-        - sm:col-end-8
-        - sm:col-end-9
-        - sm:col-end-10
-        - sm:col-end-11
-        - sm:col-end-12
-        - sm:col-end-13
-      "meta:enum":
-        sm:col-end-5: "end 5"
-        sm:col-end-6: "end 6"
-        sm:col-end-7: "end 7"
-        sm:col-end-8: "end 8"
-        sm:col-end-9: "end 9"
-        sm:col-end-10: "end 10"
-        sm:col-end-11: "end 11"
-        sm:col-end-12: "end 12"
-        sm:col-end-13: "end 13"
+    col_span:
+      title: "Grid Columns Span"
+      description: "Use the col-span-* utilities to make elements span n columns, for 'xl' and every other breakpoints."
+      type: array
+      maxItems: 4
+      items:
+        type: string
+        enum:
+          - col-span-1
+          - col-span-2
+          - col-span-3
+          - col-span-4
+          - col-span-5
+          - col-span-6
+          - col-span-7
+          - col-span-8
+          - col-span-9
+          - col-span-10
+          - col-span-11
+          - col-span-12
+        "meta:enum":
+          col-span-1: "span 1"
+          col-span-2: "span 2"
+          col-span-3: "span 3"
+          col-span-4: "span 4"
+          col-span-5: "span 5"
+          col-span-6: "span 6"
+          col-span-7: "span 7"
+          col-span-8: "span 8"
+          col-span-9: "span 9"
+          col-span-10: "span 10"
+          col-span-11: "span 11"
+          col-span-12: "span 12"
+    col_start:
+      title: "Grid Columns Start"
+      description: "Use the col-start-* utilities to make elements start at the nth grid line, for 'xl' and every other breakpoints."
+      type: array
+      maxItems: 4
+      items:
+        type: string
+        enum:
+          - col-start-1
+          - col-start-2
+          - col-start-3
+          - col-start-4
+          - col-start-5
+          - col-start-6
+          - col-start-7
+          - col-start-8
+          - col-start-9
+          - col-start-10
+          - col-start-11
+          - col-start-12
+        "meta:enum":
+          col-start-1: "start 1"
+          col-start-2: "start 2"
+          col-start-3: "start 3"
+          col-start-4: "start 4"
+          col-start-5: "start 5"
+          col-start-6: "start 6"
+          col-start-7: "start 7"
+          col-start-8: "start 8"
+          col-start-9: "start 9"
+          col-start-10: "start 10"
+          col-start-11: "start 11"
+          col-start-12: "start 12"
+    col_end:
+      title: "Grid Column End"
+      description: "Use the col-end-* utilities to make elements end at the nth grid line, for 'xl' and every other breakpoints."
+      type: array
+      maxItems: 4
+      items:
+        type: string
+        enum:
+          - col-end-2
+          - col-end-3
+          - col-end-4
+          - col-end-5
+          - col-end-6
+          - col-end-7
+          - col-end-8
+          - col-end-9
+          - col-end-10
+          - col-end-11
+          - col-end-12
+          - col-end-13
+        "meta:enum":
+          col-end-2: "end 2"
+          col-end-3: "end 3"
+          col-end-4: "end 4"
+          col-end-5: "end 5"
+          col-end-6: "end 6"
+          col-end-7: "end 7"
+          col-end-8: "end 8"
+          col-end-9: "end 9"
+          col-end-10: "end 10"
+          col-end-11: "end 11"
+          col-end-12: "end 12"
+          col-end-13: "end 13"
+    col_span_lg:
+      title: "Grid Column Span (lg)"
+      description: "Use the col-span-* utilities to make elements span n columns, for 'lg' breakpoint."
+      type: array
+      maxItems: 4
+      items:
+        type: string
+        enum:
+          - lg:col-span-1
+          - lg:col-span-2
+          - lg:col-span-3
+          - lg:col-span-4
+          - lg:col-span-5
+          - lg:col-span-6
+          - lg:col-span-7
+          - lg:col-span-8
+          - lg:col-span-9
+          - lg:col-span-10
+          - lg:col-span-11
+          - lg:col-span-12
+        "meta:enum":
+          lg:col-span-1: "span 1"
+          lg:col-span-2: "span 2"
+          lg:col-span-3: "span 3"
+          lg:col-span-4: "span 4"
+          lg:col-span-5: "span 5"
+          lg:col-span-6: "span 6"
+          lg:col-span-7: "span 7"
+          lg:col-span-8: "span 8"
+          lg:col-span-9: "span 9"
+          lg:col-span-10: "span 10"
+          lg:col-span-11: "span 11"
+          lg:col-span-12: "span 12"
+    col_start_lg:
+      title: "Grid Column Start (lg)"
+      description: "Use the col-start-* utilities to make elements start at the nth grid line, for 'lg' breakpoint."
+      type: array
+      maxItems: 4
+      items:
+        type: string
+        enum:
+          - lg:col-start-1
+          - lg:col-start-2
+          - lg:col-start-3
+          - lg:col-start-4
+          - lg:col-start-5
+          - lg:col-start-6
+          - lg:col-start-7
+          - lg:col-start-8
+          - lg:col-start-9
+          - lg:col-start-10
+          - lg:col-start-11
+          - lg:col-start-12
+        "meta:enum":
+          lg:col-start-1: "start 1"
+          lg:col-start-2: "start 2"
+          lg:col-start-3: "start 3"
+          lg:col-start-4: "start 4"
+          lg:col-start-5: "start 5"
+          lg:col-start-6: "start 6"
+          lg:col-start-7: "start 7"
+          lg:col-start-8: "start 8"
+          lg:col-start-9: "start 9"
+          lg:col-start-10: "start 10"
+          lg:col-start-11: "start 11"
+          lg:col-start-12: "start 12"
+    col_end_lg:
+      title: "Grid Column End (lg)"
+      description: "Use the col-end-* utilities to make elements end at the nth grid line, for 'lg' breakpoint."
+      type: array
+      maxItems: 4
+      items:
+        type: string
+        enum:
+          - lg:col-end-2
+          - lg:col-end-3
+          - lg:col-end-4
+          - lg:col-end-5
+          - lg:col-end-6
+          - lg:col-end-7
+          - lg:col-end-8
+          - lg:col-end-9
+          - lg:col-end-10
+          - lg:col-end-11
+          - lg:col-end-12
+          - lg:col-end-13
+        "meta:enum":
+          lg:col-end-2: "end 2"
+          lg:col-end-3: "end 3"
+          lg:col-end-4: "end 4"
+          lg:col-end-5: "end 5"
+          lg:col-end-6: "end 6"
+          lg:col-end-7: "end 7"
+          lg:col-end-8: "end 8"
+          lg:col-end-9: "end 9"
+          lg:col-end-10: "end 10"
+          lg:col-end-11: "end 11"
+          lg:col-end-12: "end 12"
+          lg:col-end-13: "end 13"
+    col_span_md:
+      title: "Grid Column Span (md)"
+      description: "Use the col-span-* utilities to make elements span n columns, for 'md' breakpoint."
+      type: array
+      maxItems: 4
+      items:
+        type: string
+        enum:
+          - md:col-span-1
+          - md:col-span-2
+          - md:col-span-3
+          - md:col-span-4
+          - md:col-span-5
+          - md:col-span-6
+          - md:col-span-7
+          - md:col-span-8
+          - md:col-span-9
+          - md:col-span-10
+          - md:col-span-11
+          - md:col-span-12
+        "meta:enum":
+          md:col-span-1: "span 1"
+          md:col-span-2: "span 2"
+          md:col-span-3: "span 3"
+          md:col-span-4: "span 4"
+          md:col-span-5: "span 5"
+          md:col-span-6: "span 6"
+          md:col-span-7: "span 7"
+          md:col-span-8: "span 8"
+          md:col-span-9: "span 9"
+          md:col-span-10: "span 10"
+          md:col-span-11: "span 11"
+          md:col-span-12: "span 12"
+    col_start_md:
+      title: "Grid Column Start (md)"
+      description: "Use the col-start-* utilities to make elements start at the nth grid line, for 'md' breakpoint."
+      type: array
+      maxItems: 4
+      items:
+        type: string
+        enum:
+          - md:col-start-1
+          - md:col-start-2
+          - md:col-start-3
+          - md:col-start-4
+          - md:col-start-5
+          - md:col-start-6
+          - md:col-start-7
+          - md:col-start-8
+          - md:col-start-9
+          - md:col-start-10
+          - md:col-start-11
+          - md:col-start-12
+        "meta:enum":
+          md:col-start-1: "start 1"
+          md:col-start-2: "start 2"
+          md:col-start-3: "start 3"
+          md:col-start-4: "start 4"
+          md:col-start-5: "start 5"
+          md:col-start-6: "start 6"
+          md:col-start-7: "start 7"
+          md:col-start-8: "start 8"
+          md:col-start-9: "start 9"
+          md:col-start-10: "start 10"
+          md:col-start-11: "start 11"
+          md:col-start-12: "start 12"
+    col_end_md:
+      title: "Grid Column End (md)"
+      description: "Use the col-end-* utilities to make elements end at the nth grid line, for 'md' breakpoint."
+      type: array
+      maxItems: 4
+      items:
+        type: string
+        enum:
+          - md:col-end-2
+          - md:col-end-3
+          - md:col-end-4
+          - md:col-end-5
+          - md:col-end-6
+          - md:col-end-7
+          - md:col-end-8
+          - md:col-end-9
+          - md:col-end-10
+          - md:col-end-11
+          - md:col-end-12
+          - md:col-end-13
+        "meta:enum":
+          md:col-end-2: "end 2"
+          md:col-end-3: "end 3"
+          md:col-end-4: "end 4"
+          md:col-end-5: "end 5"
+          md:col-end-6: "end 6"
+          md:col-end-7: "end 7"
+          md:col-end-8: "end 8"
+          md:col-end-9: "end 9"
+          md:col-end-10: "end 10"
+          md:col-end-11: "end 11"
+          md:col-end-12: "end 12"
+          md:col-end-13: "end 13"
+    col_span_sm:
+      title: "Grid Column Span (sm)"
+      description: "Use the col-span-* utilities to make elements span n columns, for 'sm' breakpoint."
+      type: array
+      maxItems: 4
+      items:
+        type: string
+        enum:
+          - sm:col-span-1
+          - sm:col-span-2
+          - sm:col-span-3
+          - sm:col-span-4
+          - sm:col-span-5
+          - sm:col-span-6
+          - sm:col-span-7
+          - sm:col-span-8
+          - sm:col-span-9
+          - sm:col-span-10
+          - sm:col-span-11
+          - sm:col-span-12
+        "meta:enum":
+          sm:col-span-1: "span 1"
+          sm:col-span-2: "span 2"
+          sm:col-span-3: "span 3"
+          sm:col-span-4: "span 4"
+          sm:col-span-5: "span 5"
+          sm:col-span-6: "span 6"
+          sm:col-span-7: "span 7"
+          sm:col-span-8: "span 8"
+          sm:col-span-9: "span 9"
+          sm:col-span-10: "span 10"
+          sm:col-span-11: "span 11"
+          sm:col-span-12: "span 12"
+    col_start_sm:
+      title: "Grid Column Start (sm)"
+      description: "Use the col-start-* utilities to make elements start at the nth grid line, for 'sm' breakpoint."
+      type: array
+      maxItems: 4
+      items:
+        type: string
+        enum:
+          - sm:col-start-1
+          - sm:col-start-2
+          - sm:col-start-3
+          - sm:col-start-4
+          - sm:col-start-5
+          - sm:col-start-6
+          - sm:col-start-7
+          - sm:col-start-8
+          - sm:col-start-9
+          - sm:col-start-10
+          - sm:col-start-11
+          - sm:col-start-12
+        "meta:enum":
+          sm:col-start-1: "start 1"
+          sm:col-start-2: "start 2"
+          sm:col-start-3: "start 3"
+          sm:col-start-4: "start 4"
+          sm:col-start-5: "start 5"
+          sm:col-start-6: "start 6"
+          sm:col-start-7: "start 7"
+          sm:col-start-8: "start 8"
+          sm:col-start-9: "start 9"
+          sm:col-start-10: "start 10"
+          sm:col-start-11: "start 11"
+          sm:col-start-12: "start 12"
+    col_end_sm:
+      title: "Grid Column End (sm)"
+      description: "Use the col-end-* utilities to make elements end at the nth grid line, for 'sm' breakpoint."
+      type: array
+      maxItems: 4
+      items:
+        type: string
+        enum:
+          - sm:col-end-2
+          - sm:col-end-3
+          - sm:col-end-4
+          - sm:col-end-5
+          - sm:col-end-6
+          - sm:col-end-7
+          - sm:col-end-8
+          - sm:col-end-9
+          - sm:col-end-10
+          - sm:col-end-11
+          - sm:col-end-12
+          - sm:col-end-13
+        "meta:enum":
+          sm:col-end-2: "end 2"
+          sm:col-end-3: "end 3"
+          sm:col-end-4: "end 4"
+          sm:col-end-5: "end 5"
+          sm:col-end-6: "end 6"
+          sm:col-end-7: "end 7"
+          sm:col-end-8: "end 8"
+          sm:col-end-9: "end 9"
+          sm:col-end-10: "end 10"
+          sm:col-end-11: "end 11"
+          sm:col-end-12: "end 12"
+          sm:col-end-13: "end 13"
