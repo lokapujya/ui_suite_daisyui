@@ -97,7 +97,4 @@ slots:
       attributes:
         class: ["bg-base-100", "shadow-xl"]
 props:
-  col_span_first: "col-span-3"
-  col_span_second: "col-span-3"
-  col_span_third: "col-span-3"
-  col_span_fourth: "col-span-3"
+  col_span: ["col-span-3", "col-span-3", "col-span-3", "col-span-3"]
