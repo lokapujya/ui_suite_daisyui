@@ -10,5 +10,7 @@
  */
 #}
 {% if breadcrumb %}
-  {{ component('ui_suite_daisyui:breadcrumbs', {}, {items: breadcrumb}) }}
+  {{ include('ui_suite_daisyui:breadcrumbs', {
+  items: breadcrumb
+  }, with_context = false) }}  
 {% endif %}

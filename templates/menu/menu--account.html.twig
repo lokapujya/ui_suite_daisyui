@@ -22,13 +22,8 @@
 #}
 
 {% for item in items %}
-  {{ component(
-    'ui_suite_daisyui:button',
-    {
-      label: item.title,
-    },
-    {
-      url: item.url.toString()
-    },
-  ) }}
+  {{ include('ui_suite_daisyui:button', {
+  url: item.url.toString(),
+  label: item.title,
+  }, with_context = false) }}
 {% endfor %}

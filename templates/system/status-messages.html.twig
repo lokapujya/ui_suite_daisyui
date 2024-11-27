@@ -35,7 +35,10 @@
         For example: we have 1st status message then the 2nd error message,
         so we will have the css classes from 1st in the 2nd.
       #}
-      {{ component('ui_suite_daisyui:alert', {message: message}, {variant: variant}) }}
+      {{ include('ui_suite_daisyui:alert', {
+      variant: variant,
+      message: message
+      }, with_context = false) }} 
     {% endfor %}
   {% endfor %}
 </div>

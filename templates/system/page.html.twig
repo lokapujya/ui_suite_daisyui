@@ -47,16 +47,11 @@
 #}
 <div class="!container mx-auto prose pb-5">
 
-  {{
-    component(
-      'ui_suite_daisyui:navbar',
-      {
-        start: page.navbar_start,
-        center: page.navbar_center,
-        end: page.navbar_end,
-      }
-    )
-  }}
+  {{ include('ui_suite_daisyui:navbar', {
+  start: page.navbar_start,
+  center: page.navbar_center,
+  end: page.navbar_end
+  }, with_context = false) }}  
 
   <a id="main-content" tabindex="-1"></a>{# link is in html.html.twig #}
   <main role="main" class="grid grid-cols-12">

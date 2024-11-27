@@ -22,13 +22,9 @@
 #}
 
 {% if items %}
-  {{ component(
-    'ui_suite_daisyui:menu',
-    {},
-    {
-      items: items,
-      variant: 'horizontal__md',
-      collapsible: 'closed'
-    }
-  ) }}
+  {{ include('ui_suite_daisyui:menu', {
+  items: items,
+  variant: 'horizontal__md',
+  collapsible: 'closed'
+  }, with_context = false) }}  
 {% endif %}

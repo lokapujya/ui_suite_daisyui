@@ -14,5 +14,7 @@
  */
 #}
 {% if items %}
-  {{ component('ui_suite_daisyui:pagination', {}, {items: items}) }}
+  {{ include('ui_suite_daisyui:pagination', {
+  items: items
+  }, with_context = false) }} 
 {% endif %}
