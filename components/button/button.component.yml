@@ -69,8 +69,7 @@ props:
     modal_id:
       title: "Modal ID"
       description: "To use in combination with Modal component, with same modal ID."
-      type: string
-      pattern: "^[A-Za-z][A-Za-z0-9-_]*$"
+      $ref: "ui-patterns://identifier"
     disabled:
       title: "Disable?"
       description: "It is possible to set button as disabled?"

@@ -16,8 +16,7 @@ props:
     modal_id:
       title: "Modal ID"
       description: "To be used in combination with Button component. Randomly generated if missing"
-      type: string
-      pattern: "^[A-Za-z][A-Za-z0-9-_]*$"
+      $ref: "ui-patterns://identifier"
     close_outside:
       title: "Clicked outside closes?"
       description: "Dialog modal, closes when clicked outside."

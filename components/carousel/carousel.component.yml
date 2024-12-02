@@ -19,8 +19,7 @@ props:
     carousel_id:
       title: "HTML ID"
       description: "Will be automatically generated if empty."
-      type: string
-      pattern: "^[A-Za-z][A-Za-z0-9-_]*$"
+      $ref: "ui-patterns://identifier"
     full_width:
       title: "Full width items?"
       description: "Carousel with full width items"
