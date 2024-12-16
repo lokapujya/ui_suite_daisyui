@@ -11,8 +11,8 @@ slots:
               class: text-primary
             icon:
               type: icon
-              icon_pack: hero_outline_24
-              icon: heart
+              pack_id: hero_outline_24
+              icon_id: heart
               settings:
                 size: 32
                 stroke_width: 2
@@ -34,8 +34,8 @@ slots:
               class: text-secondary
             icon:
               type: icon
-              icon_pack: hero_outline_24
-              icon: bolt
+              pack_id: hero_outline_24
+              icon_id: bolt
               settings:
                 size: 32
                 stroke_width: 2
