@@ -206,7 +206,7 @@ If you use the website Asset Packagist, the composer.json can be like:
     },
     "extra": {
         "installer-paths": {
-            "app/libraries/{$name}": [
+            "web/libraries/{$name}": [
                 "type:drupal-library",
                 "type:bower-asset",
                 "type:npm-asset"
