@@ -192,7 +192,7 @@ If you use the website Asset Packagist, the composer.json can be like:
     "require": {
         "composer/installers": "2.*",
         "oomphinc/composer-installers-extender": "2.*",
-        "npm-asset/heroicons": "2.1.5"
+        "npm-asset/heroicons": "2.2.0"
     },
     "repositories": {
         "asset-packagist": {
