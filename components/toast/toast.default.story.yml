@@ -15,4 +15,8 @@ slots:
         variant: success
 props:
   attributes:
-    class: relative
+    class: absolute
+library_wrapper: >
+  <div class="w-full h-64 relative">
+  {{ _story }}
+  </div>

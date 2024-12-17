@@ -4,3 +4,10 @@ slots:
   timeline_end: "First Macintosh computer"
 props:
   timeline_box_end: true
+library_wrapper: >
+  <ul class="timeline">
+  <li>
+  {{ _story }}
+  </li>
+  </ul>
+  
