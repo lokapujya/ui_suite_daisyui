@@ -17,9 +17,10 @@
  * @ingroup themeable
  */
 #}
-<details{{ attributes.addClass('m-4') }}>
+<details{{ attributes.addClass('collapse') }}>
   {%
     set summary_classes = [
+      'collapse-title',
       required ? 'js-form-required',
       required ? 'form-required',
     ]
@@ -34,7 +35,9 @@
     </div>
   {% endif %}
 
-  {{ description }}
-  {{ children }}
-  {{ value }}
+  <div class="collapse-content">
+    {{ description }}
+    {{ children }}
+    {{ value }}
+  </div>
 </details>
