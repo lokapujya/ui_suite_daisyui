@@ -11,6 +11,10 @@ dependencies:
 libraries:
   - ui_suite_daisyui/daisyui_cdn
   - ui_suite_daisyui/custom_css
+libraries-override:
+  core/drupal.vertical-tabs:
+    js:
+      misc/vertical-tabs.js: js/vertical-tabs.js
 regions:
   navbar_start: Navbar start
   navbar_center: Navbar center

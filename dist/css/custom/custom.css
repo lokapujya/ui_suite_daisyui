@@ -3,3 +3,5 @@
   position: relative;
   left: calc(-1 * (100vw - 100%) / 2);
 }
+
+.vertical-tabs__menu-item{--tw-bg-opacity:1;background-color:var(--fallback-b1,oklch(var(--b1)/var(--tw-bg-opacity,1)));&.is-selected{--tw-bg-opacity:1;background-color:var(--fallback-p,oklch(var(--p)/var(--tw-bg-opacity,1)))}}
