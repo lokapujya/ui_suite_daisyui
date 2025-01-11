@@ -4,6 +4,14 @@
   left: calc(-1 * (100vw - 100%) / 2);
 }
 
+.form-control.js-form-type-checkbox {
+  flex-flow: row wrap;
+  gap: 8px;
+  .description {
+    flex-basis: 100%;
+  }
+}
+
 /* Override vertical tabs colors. See #3498975. */
 .vertical-tabs__menu-item{--tw-bg-opacity:1;background-color:var(--fallback-b1,oklch(var(--b1)/var(--tw-bg-opacity,1)));&.is-selected{--tw-bg-opacity:1;background-color:var(--fallback-p,oklch(var(--p)/var(--tw-bg-opacity,1)))}}
 /* Hide details summary in vertical collapse */
@@ -18,3 +26,4 @@ details.collapse.vertical-tabs__pane > summary {
 /*    @apply bg-primary;*/
 /*  }*/
 /*}*/
+

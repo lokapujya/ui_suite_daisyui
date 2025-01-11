@@ -1,0 +1,23 @@
+{#
+/**
+ * @file
+ * Default theme implementation for an 'input' #type form element.
+ *
+ * Available variables:
+ * - attributes: A list of HTML attributes for the input element.
+ * - children: Optional additional rendered elements.
+ *
+ * @see template_preprocess_input()
+ *
+ * @ingroup themeable
+ */
+#}
+{# <input{{ attributes }} />{{ children }} #}
+
+{# <input{{ attributes.addClass('appearance-none checkbox') }} type="checkbox" />{{ children }}
+<input class="appearance-none checkbox" type="checkbox" />{{ children }} #}
+
+{% set customAttributes = attributes.addClass('checkbox') %}
+{% set customAttributes = customAttributes.removeClass('input') %}
+<input{{ customAttributes }} />{{ children }}
+
