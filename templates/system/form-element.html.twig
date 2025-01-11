@@ -67,9 +67,6 @@
   ]
 %}
 <div{{ attributes.addClass(classes) }}>
-  {% if type in ['checkbox', 'radio'] %}
-    <label class="label cursor-pointer">
-  {% endif %}
   {% if label_display in ['before', 'invisible'] %}
     {{ label }}
   {% endif %}
@@ -86,10 +83,7 @@
     <span class="field-suffix">{{ suffix }}</span>
   {% endif %}
   {% if label_display == 'after' %}
-    {{ label }}
-  {% endif %}
-  {% if type in ['checkbox', 'radio'] %}
-    </label>
+    {{ label|add_class(['cursor-pointer') }}
   {% endif %}
   {% if errors %}
     <div class="form-item--error-message">
