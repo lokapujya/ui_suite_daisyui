@@ -3,3 +3,8 @@
   position: relative;
   left: calc(-1 * (100vw - 100%) / 2);
 }
+
+/* Adjust autocomplete loader position to match select. */
+.js input.form-autocomplete {
+  background-position: calc(100% - .75rem) center;
+}
