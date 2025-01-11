@@ -27,3 +27,8 @@ details.collapse.vertical-tabs__pane > summary {
 /*  }*/
 /*}*/
 
+/* Adjust autocomplete loader position to match select. */
+.js input.form-autocomplete {
+  background-position: calc(100% - .75rem) center;
+}
+
