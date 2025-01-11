@@ -4,4 +4,17 @@
   left: calc(-1 * (100vw - 100%) / 2);
 }
 
+/* Override vertical tabs colors. See #3498975. */
 .vertical-tabs__menu-item{--tw-bg-opacity:1;background-color:var(--fallback-b1,oklch(var(--b1)/var(--tw-bg-opacity,1)));&.is-selected{--tw-bg-opacity:1;background-color:var(--fallback-p,oklch(var(--p)/var(--tw-bg-opacity,1)))}}
+/* Hide details summary in vertical collapse */
+details.collapse.vertical-tabs__pane > summary {
+  display: none;
+}
+/* TODO: Use @apply in theme css. */
+/*.vertical-tabs__menu-item {*/
+/*  @apply bg-base-100;*/
+
+/*  &.is-selected {*/
+/*    @apply bg-primary;*/
+/*  }*/
+/*}*/
