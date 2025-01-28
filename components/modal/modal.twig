@@ -22,7 +22,8 @@
       <button class="btn btn-sm btn-circle btn-ghost absolute right-2 top-2">✕</button>
     </form>
   {% endif %}
-  <h3 class="font-bold text-lg">{{ title }}</h3>
+  {% set heading_level = heading_level|default(3) %}
+  <h{{ heading_level }} class="font-bold text-lg">{{ title }}</h{{ heading_level }}>
   <p class="py-4">{{ message }}</p>
 
   {% if not close_corner and not close_outside %}

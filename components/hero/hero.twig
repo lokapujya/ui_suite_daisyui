@@ -33,7 +33,7 @@
   <div {{ content_attributes }}>
     {{ aside|add_class(['max-w-sm', 'rounded-lg', 'shadow-2xl']) }}
     <div {{ text_attributes }}>
-      <h{{ heading_level }} class="text-5xl font-bold">{{ title }}</h1>
+      <h{{ heading_level }} class="text-5xl font-bold">{{ title }}</h{{ heading_level }}>
       {{ text|add_class('py-6') }}
       {{ button }}
     </div>

@@ -16,7 +16,8 @@
   {% endif %}
   {% if title %}
    <div>
-    <h3 class="font-bold">{{ title }}</h3>
+    {% set heading_level = heading_level|default(3) %}
+    <h{{ heading_level }} class="font-bold">{{ title }}</h{{ heading_level }}>
     {% if message %}<div class="text-xs">{{ message }}</div>{% endif %}
   </div>
   {{ buttons }}
