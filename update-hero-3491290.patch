@@ -1,0 +1,26 @@
+diff --git a/components/hero/hero.twig b/components/hero/hero.twig
+index 9ebef84..ca77410 100644
+--- a/components/hero/hero.twig
++++ b/components/hero/hero.twig
+@@ -33,7 +33,7 @@
+   <div {{ content_attributes }}>
+     {{ aside|add_class(['max-w-sm', 'rounded-lg', 'shadow-2xl']) }}
+     <div {{ text_attributes }}>
+-      <h{{ heading_level }} class="text-5xl font-bold">{{ title }}</h1>
++      <h{{ heading_level }} class="text-5xl font-bold">{{ title }}</h{{ heading_level }}>
+       {{ text|add_class('py-6') }}
+       {{ button }}
+     </div>
+diff --git a/ui_suite_daisyui.libraries.yml b/ui_suite_daisyui.libraries.yml
+index c2bbabc..d91236b 100644
+--- a/ui_suite_daisyui.libraries.yml
++++ b/ui_suite_daisyui.libraries.yml
+@@ -6,7 +6,7 @@ daisyui_cdn:
+     gpl-compatible: false
+   css:
+     theme:
+-      https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css: { minified: true }
++      https://cdn.jsdelivr.net/npm/daisyui@4.12.22/dist/full.min.css: { minified: true }
+   js:
+     https://cdn.tailwindcss.com?plugins=typography: {}
+ 

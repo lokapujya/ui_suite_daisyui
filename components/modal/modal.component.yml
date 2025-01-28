@@ -13,6 +13,21 @@ slots:
 props:
   type: object
   properties:
+    heading_level:
+      title: "Heading level"
+      type: integer
+      enum:
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+      "meta:enum":
+        2: h2
+        3: "h3 (Default)"
+        4: h4
+        5: h5
+        6: h6
     modal_id:
       title: "Modal ID"
       description: "To be used in combination with Button component. Randomly generated if missing"
