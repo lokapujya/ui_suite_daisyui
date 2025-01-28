@@ -8,6 +8,12 @@ slots:
         timeline_end: "First Macintosh computer"
       props:
         timeline_box_end: true
+        icon:
+          pack_id: hero_solid_20
+          icon_id: check-circle
+          settings:
+            size: 20
+            stroke_width: 2
     - type: component
       component: "ui_suite_daisyui:timeline_item"
       slots:
@@ -15,6 +21,12 @@ slots:
         timeline_end: iMac
       props:
         timeline_box_end: true
+        icon:
+          pack_id: hero_solid_20
+          icon_id: check-circle
+          settings:
+            size: 20
+            stroke_width: 2
     - type: component
       component: "ui_suite_daisyui:timeline_item"
       slots:
@@ -22,6 +34,12 @@ slots:
         timeline_end: iPod
       props:
         timeline_box_end: true
+        icon:
+          pack_id: hero_solid_20
+          icon_id: check-circle
+          settings:
+            size: 20
+            stroke_width: 2
     - type: component
       component: "ui_suite_daisyui:timeline_item"
       slots:
@@ -29,6 +47,12 @@ slots:
         timeline_end: iPhone
       props:
         timeline_box_end: true
+        icon:
+          pack_id: hero_solid_20
+          icon_id: check-circle
+          settings:
+            size: 20
+            stroke_width: 2
     - type: component
       component: "ui_suite_daisyui:timeline_item"
       slots:
@@ -36,3 +60,9 @@ slots:
         timeline_end: "Apple Watch"
       props:
         timeline_box_end: true
+        icon:
+          pack_id: hero_solid_20
+          icon_id: check-circle
+          settings:
+            size: 20
+            stroke_width: 2

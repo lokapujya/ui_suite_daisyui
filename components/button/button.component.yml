@@ -86,3 +86,17 @@ props:
       title: "Block?"
       description: "It is possible to display button as a block?"
       type: boolean
+    icon:
+      title: Icon
+      description: "Available button icons."
+      $ref: ui-patterns://icon
+    icon_position:
+      title: "Icon position"
+      type: string
+      default: right
+      enum:
+        - left
+        - right
+      "meta:enum":
+        left: Left
+        right: Right

@@ -19,3 +19,7 @@ props:
       title: "Boxed end?"
       description: "It is possible to box the timeline end?"
       type: boolean
+    icon:
+      title: Icon
+      description: "Available timeline item icons."
+      $ref: ui-patterns://icon
