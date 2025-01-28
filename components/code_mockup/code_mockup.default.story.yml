@@ -1,6 +1,6 @@
 name: Default
 slots:
-  lines: 
+  lines:
     - type: component
       component: "ui_suite_daisyui:code"
       slots:

@@ -1,6 +1,6 @@
 name: Default
 slots:
-  content: 
+  content:
     type: component
     component: "ui_suite_daisyui:artboard"
     slots:

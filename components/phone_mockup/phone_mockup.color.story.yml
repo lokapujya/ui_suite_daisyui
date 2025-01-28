@@ -1,6 +1,6 @@
 name: With color
 slots:
-  content: 
+  content:
     type: component
     component: "ui_suite_daisyui:artboard"
     slots:
@@ -11,4 +11,4 @@ slots:
       size: 1
 props:
   attributes:
-    class: 'border-primary'
+    class: "border-primary"
