@@ -15,13 +15,13 @@ variants:
 slots:
   header:
     title: Header
-    description: "A sequence of cell components."
+    description: "A sequence of row components."
   body:
     title: Header
-    description: "A sequence of cell components."
+    description: "A sequence of row components."
   footer:
     title: Footer
-    description: "A sequence of cell components."
+    description: "A sequence of row components."
 props:
   type: object
   properties:

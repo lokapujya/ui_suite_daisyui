@@ -7,25 +7,19 @@
 <table{{ attributes.addClass('table', 'not-prose') }}>
 {% if header %}
   <thead>
-    <tr>
-      {{ header }}
-    </tr>
+    {{ header }}
   </thead>
 {% endif %}
 {% if body %}
   <tbody>
   {% for row in body %}
-    <tr>
-      {{ row }}
-    </tr>
+    {{ row }}
   {% endfor %}
   </tbody>
 {% endif %}
 {% if footer %}
   <tfoot>
-    <tr>
-      {{ footer }}
-    </tr>
+    {{ footer }}
   </tfoot>
 {% endif %}
 </table>

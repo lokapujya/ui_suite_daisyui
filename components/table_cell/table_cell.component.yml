@@ -1,5 +1,5 @@
 name: "(Table Cell)"
-description: "Internal: to be used in the 'Table' and 'Table Row' components."
+description: "Internal: to be used in the 'Table Row' components."
 group: "Data display"
 links:
   - "https://daisyui.com/components/table/"
