@@ -26,7 +26,7 @@
         </tr>
       {% endfor %}
       {% for prop_id, prop in component.props.properties %}
-        {% if prop_id != 'attributes' %}
+        {% if prop_id != 'attributes' and prop_id != 'variant' %}
           <tr class="ui_patterns_component_table__prop">
             <td>
               <code>{{ prop_id }}</code>
