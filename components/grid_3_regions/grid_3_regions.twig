@@ -1,10 +1,20 @@
 {% set container_type = container_type|default('container mx-auto') %}
 
 {% set grid_cols = grid_cols|default('grid-cols-12') %}
+{% set grid_cols_lg = grid_cols_lg|default('lg:grid-cols-12') %}
+{% set grid_cols_md = grid_cols_md|default('md:grid-cols-12') %}
+{% set grid_cols_sm = grid_cols_sm|default('sm:grid-cols-12') %}
 {% set gap = gap|default('gap-4') %}
+{% set gap_lg = gap_lg|default('lg:gap-3') %}
+{% set gap_md = gap_md|default('md:gap-2') %}
+{% set gap_sm = gap_sm|default('sm:gap-1') %}
 {% set grid_classes = ['grid', gap, gap_lg, gap_md, gap_sm, grid_cols, grid_cols_lg, grid_cols_md, grid_cols_sm] %}
 {% set grid_classes_attributes = create_attribute().addClass(grid_classes) %}
 
+{% set col_span = col_span|default(['col-span-4', 'col-span-4', 'col-span-4']) %}
+{% set col_span_lg = col_span_lg|default(['col-span-4', 'col-span-4', 'col-span-4']) %}
+{% set col_span_md = col_span_md|default(['col-span-4', 'col-span-4', 'col-span-4']) %}
+{% set col_span_sm = col_span_sm|default(['col-span-12', 'col-span-12', 'col-span-12']) %}
 {% set col_first_classes = [col_span[0], col_start[0], col_end[0], col_span_lg[0], col_start_lg[0], col_end_lg[0], col_span_md[0], col_start_md[0], col_end_md[0], col_span_sm[0], col_start_sm[0], col_end_sm[0]] %}
 {% set col_first_attributes = create_attribute().addClass(col_first_classes) %}
 {% set col_second_classes = [col_span[1], col_start[1], col_end[1], col_span_lg[1], col_start_lg[1], col_end_lg[1], col_span_md[1], col_start_md[1], col_end_md[1], col_span_sm[1], col_start_sm[1], col_end_sm[1]] %}

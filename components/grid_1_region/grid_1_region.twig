@@ -1,9 +1,16 @@
 {% set container_type = container_type|default('container mx-auto') %}
 
 {% set grid_cols = grid_cols|default('grid-cols-12') %}
+{% set grid_cols_lg = grid_cols_lg|default('lg:grid-cols-12') %}
+{% set grid_cols_md = grid_cols_md|default('md:grid-cols-12') %}
+{% set grid_cols_sm = grid_cols_sm|default('sm:grid-cols-12') %}
 {% set grid_classes = ['grid', grid_cols, grid_cols_lg, grid_cols_md, grid_cols_sm] %}
 {% set grid_classes_attributes = create_attribute().addClass(grid_classes) %}
 
+{% set col_span = col_span|default('col-span-12') %}
+{% set col_span_lg = col_span_lg|default('lg:col-span-12') %}
+{% set col_span_md = col_span_md|default('md:col-span-12') %}
+{% set col_span_sm = col_span_sm|default('sm:col-span-12') %}
 {% set col_first_classes = [col_span, col_start, col_span_lg, col_start_lg, col_span_md, col_start_md, col_span_sm, col_start_sm] %}
 {% set col_first_attributes = create_attribute().addClass(col_first_classes) %}
 
