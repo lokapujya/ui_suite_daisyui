@@ -110,6 +110,6 @@ function ui_suite_daisyui_preprocess_field(array &$variables): void {
   ];
   if (in_array($variables["field_type"], $types_with_formatting)) {
     // For Taiwlind prose. To keep the look of WYSIWYG elements.
-    $variables["attributes"]["class"][] = "prose";
+    $variables["attributes"]["class"][] = "prose !container";
   }
 }
