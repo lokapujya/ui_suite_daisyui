@@ -54,20 +54,22 @@
   }, with_context = false) }}  
 
   <a id="main-content" tabindex="-1"></a>{# link is in html.html.twig #}
-  <main role="main" class="grid grid-cols-12">
-
+  <main role="main">
     {% if page.sidebar %}
-    <aside class="col-span-3" role="complementary">
-      {{ page.sidebar }}
-    </aside>
-    <div class="col-span-9">
-      {{ page.content }}
-    </div>
-  
+      {{ include('ui_suite_daisyui:grid_2_regions', {
+      col_first: page.sidebar,
+      col_second: page.content,
+      col_span: ["col-span-3", "col-span-9"],
+      col_span_lg: ["lg:col-span-3", "lg:col-span-9"],
+      col_span_md: ["md:col-span-4", "md:col-span-8"],
+      col_span_sm: ["sm:col-span-12", "sm:col-span-12"],
+      }, with_context = false) }}  
     {% else %}
-    <div class="col-span-12">
-      {{ page.content }}
-    </div>
+      {{ include('ui_suite_daisyui:grid_1_region', {
+      col_first: page.content,
+      grid_cols: "grid-cols-12",
+      col_span: "col-span-12",
+      }, with_context = false) }}  
     {% endif %}
   </main>
 
