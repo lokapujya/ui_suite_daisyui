@@ -5,7 +5,7 @@
  */
 #}
 {% if groups is not empty %}
-  <div class="grid grid-cols-12">
+  <div class="grid grid-cols-12 prose !container">
   <div class="col-span-3">
   {{ include('ui-patterns-overview-quicklinks.html.twig', {groups: groups}, with_context = false) }}
   </div>
@@ -20,7 +20,9 @@
         {{ include('ui-patterns-component-metadata.html.twig', {component: component}, with_context = false) }}
         {{ include('ui-patterns-component-table.html.twig', {component: component}, with_context = false) }}
         {% if component.stories %}
+          <div class="not-prose">
           {{ include('ui-patterns-stories-compact.html.twig', {component: component}, with_context = false) }}
+          </div>
         {% endif %}
       {% endfor %}
     {% endfor %}

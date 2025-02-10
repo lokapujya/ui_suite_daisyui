@@ -1,4 +1,4 @@
-{% set attributes = attributes.addClass('card', 'not-prose') %}
+{% set attributes = attributes.addClass('card') %}
 
 {% if variant and variant != 'responsive' %}
   {% set attributes = (variant != 'default') ? attributes.addClass('card-' ~ variant) : attributes %}

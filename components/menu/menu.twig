@@ -3,7 +3,7 @@
   {% set attributes = attributes.addClass(variants) %}
 {% endif %}
 
-<ul {{ attributes.addClass('menu').addClass('not-prose') }}>
+<ul {{ attributes.addClass('menu') }}>
   {{ collapsible ? _self.menu_links_collapsible(items, collapsible) : _self.menu_links(items) }}
 </ul>
 

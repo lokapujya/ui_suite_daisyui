@@ -1,4 +1,4 @@
-{% set attributes = attributes.addClass('steps', 'not-prose') %}
+{% set attributes = attributes.addClass('steps') %}
 
 {% if variant and variant != 'vertical_responsive' %}
   {% set attributes = (variant != 'default') ? attributes.addClass('steps-' ~ variant) : attributes %}
