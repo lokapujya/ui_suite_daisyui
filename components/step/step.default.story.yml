@@ -2,6 +2,6 @@ name: Default
 slots:
   text: Register
 library_wrapper: >
-  <ul class="steps not-prose">
+  <ul class="steps">
   {{ _story }}
   </ul>

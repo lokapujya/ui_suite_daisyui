@@ -4,6 +4,6 @@ slots:
 props:
   prefix: $
 library_wrapper: >
-  <div class="mockup-code not-prose">
+  <div class="mockup-code">
   {{ _story }}
   </div>
