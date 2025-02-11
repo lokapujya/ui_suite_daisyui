@@ -1,4 +1,4 @@
-# UI Suite DaisyUI
+# UI Suite DaisyUI 4.0.x
 
 A site-builder friendly DaisyUI theme for Drupal, using the UI Suite approach.
 
@@ -16,10 +16,10 @@ This theme requires the following modules:
 
 This theme also requires the following libraries:
 
-* Tailwind CSS
-* DaisyUI
+* Tailwind CSS 3
+* DaisyUI 4
 * Tailwind CSS Typography plugin
-* Heroicons
+* Heroicons 2
 
 This theme can be used with CDN hosted package of DaisyUI (version 4.12.14) or by building your own package.
 
@@ -42,7 +42,7 @@ daisyui_cdn:
     gpl-compatible: false
   css:
     theme:
-      https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css:
+      https://cdn.jsdelivr.net/npm/daisyui@4.12.23/dist/full.min.css:
         { minified: true }
   js:
     https://cdn.tailwindcss.com?plugins=typography: {}
@@ -58,7 +58,7 @@ libraries:
 The following procedure requires NPM. To install NPM, please refer to the [official documentation](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm).
 
 1. Inside `/web/libraries/daisyui` folder, run these commands to install all needed packages: 
-- `npm install -D tailwindcss`
+- `npm install -D tailwindcss@3`
 - `npm install -D daisyui@latest`
 - `npm install -D @tailwindcss/typography`
 
