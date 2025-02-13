@@ -1,6 +1,9 @@
 {% set carousel_id = carousel_id|default('carousel-' ~ random()) %}
 
+{% if variant %}
 {% set attributes = (variant != 'default') ? attributes.addClass('carousel-' ~ variant) : attributes %}
+{% endif %}
+
 {% set item_attributes = create_attribute().addClass('carousel-item') %}
 {% if full_width %}
   {% set item_attributes = item_attributes.addClass('w-full') %}
@@ -22,6 +25,7 @@
 
 {% if items %}
   <div {{ attributes.addClass('carousel') }}>
+  {% set items = items and items is not sequence ? [items] : items %}
   {% for item in items %}
     {% set item_id = carousel_id ~ '-item-' ~ loop.index %}
     <div {{ item_attributes.setAttribute('id', item_id) }}>
