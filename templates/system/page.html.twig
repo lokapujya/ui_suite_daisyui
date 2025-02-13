@@ -50,8 +50,8 @@
   {{ include('ui_suite_daisyui:navbar', {
   start: page.navbar_start,
   center: page.navbar_center,
-  end: page.navbar_end
-  }, with_context = false) }}  
+  end: page.navbar_end,
+  }, with_context: false) }}
 
   <a id="main-content" tabindex="-1"></a>{# link is in html.html.twig #}
   <main role="main">
@@ -59,17 +59,17 @@
       {{ include('ui_suite_daisyui:grid_2_regions', {
       col_first: page.sidebar,
       col_second: page.content,
-      col_span: ["col-span-3", "col-span-9"],
-      col_span_lg: ["lg:col-span-3", "lg:col-span-9"],
-      col_span_md: ["md:col-span-4", "md:col-span-8"],
-      col_span_sm: ["sm:col-span-12", "sm:col-span-12"],
-      }, with_context = false) }}  
+      col_span: ['col-span-3', 'col-span-9'],
+      col_span_lg: ['lg:col-span-3', 'lg:col-span-9'],
+      col_span_md: ['md:col-span-4', 'md:col-span-8'],
+      col_span_sm: ['sm:col-span-12', 'sm:col-span-12'],
+      }, with_context: false) }}
     {% else %}
       {{ include('ui_suite_daisyui:grid_1_region', {
       col_first: page.content,
-      grid_cols: "grid-cols-12",
-      col_span: "col-span-12",
-      }, with_context = false) }}  
+      grid_cols: 'grid-cols-12',
+      col_span: 'col-span-12',
+      }, with_context: false) }}
     {% endif %}
   </main>
 
