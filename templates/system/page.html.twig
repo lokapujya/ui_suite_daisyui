@@ -28,16 +28,12 @@
  *   comment/reply/12345).
  *
  * Regions:
- * - page.header: Items for the header region.
- * - page.primary_menu: Items for the primary menu region.
- * - page.secondary_menu: Items for the secondary menu region.
- * - page.highlighted: Items for the highlighted content region.
- * - page.help: Dynamic help text, mostly for admin pages.
+ * - page.navbar_start: Items for the navbar start region.
+ * - page.navbar_center: Items for the navbar center region.
+ * - page.navbar_end: Items for the navbar end region.
  * - page.content: The main content of the current page.
- * - page.sidebar_first: Items for the first sidebar.
- * - page.sidebar_second: Items for the second sidebar.
+ * - page.sidebar: Items for the sidebar.
  * - page.footer: Items for the footer region.
- * - page.breadcrumb: Items for the breadcrumb region.
  *
  * @see template_preprocess_page()
  * @see html.html.twig
@@ -59,7 +55,7 @@
       {{ include('ui_suite_daisyui:grid_2_regions', {
       col_first: page.sidebar,
       col_second: page.content,
-      col_span: ['col-span-3', 'col-span-9'],
+      col_span: ['col-span-12', 'col-span-12'],
       col_span_lg: ['lg:col-span-3', 'lg:col-span-9'],
       col_span_md: ['md:col-span-4', 'md:col-span-8'],
       col_span_sm: ['sm:col-span-12', 'sm:col-span-12'],
@@ -67,16 +63,15 @@
     {% else %}
       {{ include('ui_suite_daisyui:grid_1_region', {
       col_first: page.content,
-      grid_cols: 'grid-cols-12',
-      col_span: 'col-span-12',
       }, with_context: false) }}
     {% endif %}
   </main>
 
   {% if page.footer %}
-    <footer role="contentinfo">
-      {{ page.footer }}
-    </footer>
+    {{ include('ui_suite_daisyui:grid_1_region', {
+    col_first: page.footer,
+    container_type: "breakout",
+    }, with_context: false) }}
   {% endif %}
 
 </div>{# /.container #}
