@@ -185,5 +185,3 @@ slots:
       props:
       attributes:
         class: ["bg-base-100", "shadow-xl"]
-props:
-  gap: "gap-4"

@@ -26,8 +26,5 @@ slots:
         class: ["bg-base-100", "shadow-xl"]
 props:
   container_type: "container mx-auto"
-  grid_cols: "grid-cols-6"
-  col_span: "col-span-4"
-  col_start: "col-start-2"
   attributes:
     class: p-16

@@ -72,5 +72,3 @@ slots:
     props:
       attributes:
         class: ["bg-base-100", "shadow-xl"]
-props:
-  col_span: ["col-span-4", "col-span-4", "col-span-4"]
