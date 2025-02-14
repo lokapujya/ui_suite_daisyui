@@ -241,4 +241,4 @@ silk:
   label: "Silk"
   label_context: "color"
   key: "data-theme"
-  target: html  
+  target: html
