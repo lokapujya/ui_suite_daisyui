@@ -39,3 +39,21 @@ props:
         4: h4
         5: h5
         6: h6
+    soft:
+      title: "Soft?"
+      description: "It is possible to display a soft alert."
+      type: boolean
+    outline:
+      title: "Outlined?"
+      description: "It is possible to outline any alert."
+      type: string
+      enum:
+        - outline
+        - dash
+      "meta:enum":
+        outline: "Default"
+        dash: "Dash"
+    responsive:
+      title: "Responsive?"
+      description: "It is possible to display responsive alert?"
+      type: boolean
