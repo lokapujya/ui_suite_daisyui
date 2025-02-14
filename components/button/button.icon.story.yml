@@ -1,12 +1,11 @@
-name: Default
+name: Icon
 slots:
   label: Label
 props:
-  size: md
   icon:
     pack_id: hero_outline_24
-    icon_id: arrow-small-right
+    icon_id: heart
     settings:
-      size: 24
+      size: 20
       stroke_width: 2
   icon_position: right

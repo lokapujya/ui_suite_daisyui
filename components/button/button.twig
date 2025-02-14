@@ -2,14 +2,13 @@
   set classes = [
     'btn',
     variant and variant != 'default' ? 'btn-' ~ variant,
-    active ? 'btn-active',
-    outline ? 'btn-outline',
+    status and status == 'active' ? 'btn-active',
+    outline ? 'btn-' ~ outline,
     size ? 'btn-' ~ size,
-    wide ? 'btn-wide',
-    glass ? 'glass',
-    square ? 'btn-square',
-    circle ? 'btn-circle',
-    _block ? 'btn-block',
+    responsive ? 'btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl',
+    soft ? 'btn-soft',
+    display ? 'btn-' ~ display,
+    shape ? 'btn-' ~ shape,
   ]
 %}
 
@@ -24,7 +23,7 @@
 {% if url or attributes.href %}
   {% set url = url|default(attributes.href) %}
   {% set attributes = attributes.setAttribute('href', url) %}
-  {% if disabled %}
+  {% if status and status == 'disabled' %}
     {% set attributes = attributes.setAttribute('href', false).setAttribute('tabindex', '-1').setAttribute('aria-disabled', 'true').addClass('btn-disabled') %}
   {% endif %}
   <a{{ attributes.setAttribute('role', 'button') }}>
@@ -37,7 +36,7 @@
   {% endif %}
   </a>
 {% else %}
-  {% if disabled %}
+  {% if status and status == 'disabled' %}
     {% set attributes = attributes.setAttribute('disabled', 'disabled') %}
   {% endif %}
   <button{{ attributes }}>
