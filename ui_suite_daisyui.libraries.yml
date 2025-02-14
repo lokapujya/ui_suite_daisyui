@@ -1,20 +1,21 @@
 daisyui_cdn:
-  remote: https://daisyui.com/
+  remote: https://v5.daisyui.com/
   license:
     name: MIT
-    url: https://github.com/saadeghi/daisyui/blob/master/LICENSE
+    url: https://github.com/saadeghi/daisyui/blob/v5/packages/daisyui/LICENSE
     gpl-compatible: false
   css:
     theme:
-      https://cdn.jsdelivr.net/npm/daisyui@4.12.23/dist/full.min.css:
+      https://cdn.jsdelivr.net/npm/daisyui@5.0.0-beta.8/daisyui.css:
         { minified: true }
   js:
-    https://cdn.tailwindcss.com?plugins=typography: {}
+    https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4: {}
 
-daisyui:
+daisyui_themes_cdn:
   css:
     theme:
-      /libraries/daisyui/daisyui.css: { minified: true }
+      https://cdn.jsdelivr.net/npm/daisyui@5.0.0-beta.8/themes.css:
+        { minified: true }
 
 custom_css:
   css:
