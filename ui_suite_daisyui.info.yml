@@ -11,7 +11,6 @@ dependencies:
   - ui_icons:ui_icons_patterns
 libraries:
   - ui_suite_daisyui/daisyui_cdn
-  - ui_suite_daisyui/daisyui_themes_cdn
   - ui_suite_daisyui/custom_css
 regions:
   navbar_start: Navbar start
