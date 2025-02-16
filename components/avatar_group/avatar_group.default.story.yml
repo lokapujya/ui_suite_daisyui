@@ -8,7 +8,7 @@ slots:
           theme: image
           uri: "https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp"
       props:
-        size: w-12
+        size: 12
     - type: component
       component: "ui_suite_daisyui:avatar"
       slots:
@@ -16,7 +16,7 @@ slots:
           theme: image
           uri: "https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp"
       props:
-        size: w-12
+        size: 12
     - type: component
       component: "ui_suite_daisyui:avatar"
       slots:
@@ -24,7 +24,7 @@ slots:
           theme: image
           uri: "https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp"
       props:
-        size: w-12
+        size: 12
     - type: component
       component: "ui_suite_daisyui:avatar"
       slots:
@@ -32,4 +32,4 @@ slots:
           theme: image
           uri: "https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp"
       props:
-        size: w-12
+        size: 12
