@@ -1,14 +1,14 @@
-{% set attributes = attributes.addClass('mockup-browser') %}
+{%
+  set classes = [
+    'mockup-browser',
+  ]
+%}
 
-{% set toolbar_attributes = create_attribute().addClass('input') %}
-
-{% if border %}
-  {% set toolbar_attributes = toolbar_attributes.addClass(['border-base-300', 'border']) %}
-{% endif %}
+{% set attributes = attributes.addClass(classes) %}
 
 <div {{ attributes }}>
   <div class="mockup-browser-toolbar">
-    <div {{ toolbar_attributes }}>{{ toolbar }}</div>
+    <div class="input">{{ toolbar }}</div>
   </div>
   {{ content }}
 </div>
