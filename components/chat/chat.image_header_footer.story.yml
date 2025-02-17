@@ -1,11 +1,11 @@
-name: Default
+name: Image, header and footer
 slots:
   avatar:
     type: component
     component: "ui_suite_daisyui:avatar"
     props:
       rounded: rounded-full
-      size: "w-10"
+      size: 10
     slots:
       image:
         theme: image
@@ -13,5 +13,5 @@ slots:
         alt: "Tailwind CSS chat bubble component"
   header: "Obi-Wan Kenobi"
   time: "12:45"
-  text: "You were the Chosen One!"
+  bubble: "You were the Chosen One!"
   footer: Delivered
