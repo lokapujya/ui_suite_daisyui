@@ -4,11 +4,11 @@ slots:
     theme: image
     uri: "https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
     alt: Shoes
-  title: Shoes!
+  title: "Card title"
   text:
     type: html_tag
     tag: p
-    value: "If a dog chews shoes whose shoes does he choose?"
+    value: "A card component has a figure, a body part, and inside body there are title and actions parts"
   actions:
     type: component
     component: "ui_suite_daisyui:button"
@@ -20,4 +20,4 @@ props:
   variant: default
   heading_level: 2
   attributes:
-    class: ["bg-base-100", "w-96", "shadow-xl"]
+    class: ["bg-base-100", "w-96", "shadow-sm"]

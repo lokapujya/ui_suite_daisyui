@@ -6,8 +6,6 @@ links:
 variants:
   default:
     title: Default
-  compact:
-    title: Compact
   side:
     title: Side
   responsive:
@@ -58,3 +56,29 @@ props:
       title: "Actions top"
       description: "Do you want to display actions on top of the card body?"
       type: boolean
+    size:
+      title: Size
+      description: "It is possible to set the size of cards."
+      type: string
+      enum:
+        - xs
+        - sm
+        - md
+        - lg
+        - xl
+      "meta:enum":
+        xs: "Extra small"
+        sm: Small
+        md: Medium
+        lg: Large
+        xl: Xlarge
+    border:
+      title: "Bordered?"
+      description: "It is possible to set border of any card."
+      type: string
+      enum:
+        - border
+        - dash
+      "meta:enum":
+        border: "Default"
+        dash: "Dash"
