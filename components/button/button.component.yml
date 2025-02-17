@@ -14,10 +14,6 @@ variants:
     title: Secondary
   accent:
     title: Accent
-  ghost:
-    title: Ghost
-  link:
-    title: Link
   info:
     title: Info
   success:
@@ -94,6 +90,14 @@ props:
       "meta:enum":
         active: "Active"
         disabled: "Disabled"
+    ghost:
+      title: Ghost
+      description: "It is possible to display a ghost button."
+      type: boolean
+    link:
+      title: Link
+      description: "It is possible to display a link button."
+      type: boolean
     url:
       title: URL
       description: "The button URL. Optional."
