@@ -7,4 +7,3 @@ props:
     settings:
       size: 20
       stroke_width: 2
-  icon_position: right
