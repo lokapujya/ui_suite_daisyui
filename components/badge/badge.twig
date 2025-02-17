@@ -1,16 +1,15 @@
-{% set attributes = attributes.addClass('badge') %}
+{%
+  set classes = [
+    'badge',
+    variant and variant != 'default' ? 'badge-' ~ variant,
+    outline ? 'badge-' ~ outline,
+    size ? 'badge-' ~ size,
+    soft ? 'badge-soft',
+    ghost ? 'badge-ghost',
+  ]
+%}
 
-{% if variant %}
-{% set attributes = (variant != 'default') ? attributes.addClass('badge-' ~ variant) : attributes %}
-{% endif %}
-
-{% if size %}
-    {% set attributes = attributes.addClass('badge-' ~ size) %}
-{% endif %}
-
-{% if outline %}
-    {% set attributes = attributes.addClass('badge-outline') %}
-{% endif %}
+{% set attributes = attributes.addClass(classes) %}
 
 <div{{ attributes }}>
 {{ label }}

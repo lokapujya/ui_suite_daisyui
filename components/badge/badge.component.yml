@@ -6,16 +6,14 @@ links:
 variants:
   default:
     title: Default
-  neutral:
-    title: Neutral
   primary:
     title: Primary
   secondary:
     title: Secondary
   accent:
     title: Accent
-  ghost:
-    title: Ghost
+  neutral:
+    title: Neutral
   info:
     title: Info
   success:
@@ -32,8 +30,14 @@ props:
   properties:
     outline:
       title: "Outlined?"
-      description: "It is possible to outline any badge?"
-      type: boolean
+      description: "It is possible to outline any badge."
+      type: string
+      enum:
+        - outline
+        - dash
+      "meta:enum":
+        outline: "Default"
+        dash: "Dash"
     size:
       title: Size
       description: "It is possible to set the size of badges."
@@ -43,8 +47,18 @@ props:
         - sm
         - md
         - lg
+        - xl
       "meta:enum":
         xs: "Extra small"
         sm: Small
         md: Medium
         lg: Large
+        xl: Xlarge
+    soft:
+      title: "Soft?"
+      description: "It is possible to display a soft badge."
+      type: boolean
+    ghost:
+      title: Ghost
+      description: "It is possible to display a ghost badge."
+      type: boolean
