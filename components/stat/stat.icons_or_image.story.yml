@@ -59,7 +59,7 @@ slots:
               uri: "https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp"
           props:
             variant: online
-            size: w-12
+            size: 12
             rounded: rounded-full
         title: Tasks done
         value: 86%

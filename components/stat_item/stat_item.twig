@@ -1,7 +1,11 @@
-{% set attributes = attributes.addClass('stat') %}
-{% if centered %}
-{% set attributes = attributes.addClass('place-items-center') %}
-{% endif %}
+{%
+  set classes = [
+    'stat',
+    centered ? 'place-items-center',
+  ]
+%}
+
+{% set attributes = attributes.addClass(classes) %}
 
 <div {{ attributes }}>
   {% if figure %}
