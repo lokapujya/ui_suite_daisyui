@@ -6,14 +6,14 @@ links:
 variants:
   default:
     title: Default
-  neutral:
-    title: Neutral
   primary:
     title: Primary
   secondary:
     title: Secondary
   accent:
     title: Accent
+  neutral:
+    title: Neutral
   success:
     title: Success
   warning:
@@ -46,9 +46,7 @@ props:
       type: string
       enum:
         - start
-        - default
         - end
       "meta:enum":
         start: Start
-        default: Default
         end: End
