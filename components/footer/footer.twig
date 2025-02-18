@@ -1,12 +1,13 @@
-{% set attributes = attributes.addClass('footer') %}
+{%
+  set classes = [
+    'footer',
+    'sm:footer-horizontal',
+    variant and variant != 'default' ? 'footer-' ~ variant,
+    links_break and variant != 'center' ? 'grid-rows-' ~ links_break,
+  ]
+%}
 
-{% if variant %}
-{% set attributes = (variant != 'default') ? attributes.addClass('footer-' ~ variant) : attributes %}
-{% endif %}
-
-{% if links_break and variant != 'center' %}
-  {% set attributes = attributes.addClass('grid-rows-' ~ links_break) %}
-{% endif %}
+{% set attributes = attributes.addClass(classes) %}
 
 {% set heading_level = heading_level|default(6) %}
 
