@@ -17,6 +17,6 @@ props:
   attributes:
     class: absolute
 library_wrapper: >
-  <div class="w-full h-64 relative">
+  <div class="w-full h-64 relative bg-base-200">
   {{ _story }}
   </div>

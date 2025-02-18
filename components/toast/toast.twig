@@ -1,12 +1,12 @@
-{% set attributes = attributes.addClass('toast') %}
+{%
+  set classes = [
+    'toast',
+    position_x ? 'toast-' ~ position_x,
+    position_y ? 'toast-' ~ position_y,
+  ]
+%}
 
-{% if position_x %}
-  {% set attributes = attributes.addClass('toast-' ~ position_x) %}
-{% endif %}
-
-{% if position_y %}
-  {% set attributes = attributes.addClass('toast-' ~ position_y) %}
-{% endif %}
+{% set attributes = attributes.addClass(classes) %}
 
 {% if items %}
 <div {{ attributes }}>{{ items }}</div>
