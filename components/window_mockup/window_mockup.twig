@@ -1,4 +1,10 @@
-{% set attributes = attributes.addClass('mockup-window') %}
+{%
+  set classes = [
+    'mockup-window',
+  ]
+%}
+
+{% set attributes = attributes.addClass(classes) %}
 
 <div {{ attributes }}>
   {{ content }}

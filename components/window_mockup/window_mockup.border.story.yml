@@ -7,13 +7,12 @@ slots:
     attributes:
       class:
         [
-          "border-base-300",
-          "flex",
-          "justify-center",
+          "grid",
+          "place-content-center",
           "border-t",
-          "px-4",
-          "py-16",
+          "border-base-300",
+          "h-80",
         ]
 props:
   attributes:
-    class: ["border-base-300", "border"]
+    class: ["border-base-300", "border", "w-full"]
