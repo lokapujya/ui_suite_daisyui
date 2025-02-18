@@ -2,6 +2,7 @@ name: Default
 slots:
   content: "Cell content"
 library_wrapper: >
+  <div class="overflow-x-auto">
   <table>
   <tbody>
   <tr>
@@ -9,3 +10,4 @@ library_wrapper: >
   </tr>
   </tbody>
   </table>
+  </div>

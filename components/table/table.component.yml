@@ -4,6 +4,8 @@ group: "Data display"
 links:
   - "https://daisyui.com/components/table/"
 variants:
+  default:
+    title: Default
   xs:
     title: "Extra small"
   sm:
@@ -12,6 +14,8 @@ variants:
     title: Medium
   lg:
     title: Large
+  xl:
+    title: Xlarge
 slots:
   header:
     title: Header

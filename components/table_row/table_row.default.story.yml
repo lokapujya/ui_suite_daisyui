@@ -38,8 +38,10 @@ slots:
       props:
         tag: th
 library_wrapper: >
+  <div class="overflow-x-auto">
   <table>
   <tbody>
   {{ _story }}
   </tbody>
   </table>
+  </div>
