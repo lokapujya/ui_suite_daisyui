@@ -1,6 +1,0 @@
-name: With color
-slots:
-  content: Phone content
-props:
-  attributes:
-    class: "border-primary"
