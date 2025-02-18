@@ -1,4 +1,4 @@
-name: Default
+name: "Size: xs"
 slots:
   items:
     - type: component
@@ -7,18 +7,18 @@ slots:
         link:
           type: html_tag
           tag: a
-          value: "Tab 1"
+          value: "Xsmall"
           attributes:
-            href: "https://example.com"
+            href: "#"
     - type: component
       component: "ui_suite_daisyui:tab"
       slots:
         link:
           type: html_tag
           tag: a
-          value: "Tab 2"
+          value: "Xsmall"
           attributes:
-            href: "https://example.com"
+            href: "#"
       props:
         active: true
     - type: component
@@ -27,8 +27,8 @@ slots:
         link:
           type: html_tag
           tag: a
-          value: "Tab 3"
+          value: "Xsmall"
           attributes:
-            href: "https://example.com"
+            href: "#"
 props:
-  size: md
+  size: xs
