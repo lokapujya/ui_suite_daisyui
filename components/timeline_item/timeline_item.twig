@@ -10,6 +10,8 @@
     {% set end_attributes = end_attributes.addClass('timeline-box') %}
 {% endif %}
 
+{% if hr_before %}<hr>{% endif %}
+
 {% if timeline_start %}
 <div{{ start_attributes }}>{{ timeline_start }}</div>
 {% endif %}
@@ -23,3 +25,5 @@
 {% if timeline_end %}
 <div{{ end_attributes }}>{{ timeline_end }}</div>
 {% endif %}
+
+{% if hr_after %}<hr>{% endif %}

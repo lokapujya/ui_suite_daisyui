@@ -4,13 +4,7 @@
 <ul {{ attributes.addClass('timeline') }}>
 {% for item in items %}
   <li>
-  {% if not loop.first %}
-    <hr/>
-  {% endif %}
   {{ item }}
-  {% if not loop.last %}
-    <hr/>
-  {% endif %}
   </li>
 {% endfor %}
 </ul>

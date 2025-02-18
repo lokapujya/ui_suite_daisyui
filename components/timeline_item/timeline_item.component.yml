@@ -23,3 +23,11 @@ props:
       title: Icon
       description: "Available timeline item icons."
       $ref: ui-patterns://icon
+    hr_before:
+      title: "<hr/> before"
+      description: "It is possible to set hr element before timeline item"
+      type: boolean
+    hr_after:
+      title: "<hr/> after"
+      description: "It is possible to set hr element after timeline item"
+      type: boolean
