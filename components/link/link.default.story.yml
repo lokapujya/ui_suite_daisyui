@@ -1,6 +1,5 @@
 name: Default
 slots:
-  label: "Simple Link"
+  label: "Click me"
 props:
-  url: /
-  underline_hover: true
+  url: '#'
