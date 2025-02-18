@@ -23,8 +23,6 @@ variants:
   error:
     title: Error
 slots:
-  data_content:
-    title: "Data content"
   text:
     title: Text
 props:
@@ -34,3 +32,11 @@ props:
       title: "Empty data content?"
       description: "Show step empty data content."
       type: boolean
+    icon:
+      title: Icon
+      description: "Available step icons."
+      $ref: ui-patterns://icon
+    data_content:
+      title: "Data content"
+      description: "Set data-content attribute."
+      type: string
