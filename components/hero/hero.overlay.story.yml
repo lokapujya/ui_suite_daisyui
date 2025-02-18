@@ -1,9 +1,5 @@
-name: Default
+name: Hero with overlay image
 slots:
-  aside:
-    theme: image
-    uri: "https://img.daisyui.com/images/stock/photo-1635805737707-575885ab0820.webp"
-    alt: Shoes
   title: "Hello there"
   text:
     type: html_tag
@@ -18,7 +14,7 @@ slots:
       variant: primary
 props:
   heading_level: 1
-  reverse: true
-  responsive_centered: true
+  centered: true
+  overlay_image: https://img.daisyui.com/images/stock/photo-1507358522600-9f71e620c44e.webp
   attributes:
-    class: ["bg-base-200", "rounded", "min-h-[30rem]"]
+    class: ["rounded", "min-h-[30rem]"]
