@@ -1,6 +1,6 @@
-name: Default
+name: "Size: sm"
 props:
-  size: md
+  size: sm
   items:
     - url: "#"
       title: "« First"
