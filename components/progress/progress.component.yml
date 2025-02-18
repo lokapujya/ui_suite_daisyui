@@ -12,6 +12,8 @@ variants:
     title: Secondary
   accent:
     title: Accent
+  neutral:
+    title: Neutral
   info:
     title: Info
   success:
