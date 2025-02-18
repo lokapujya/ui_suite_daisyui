@@ -12,6 +12,8 @@ variants:
     title: "Vertical MD (Default)"
   vertical__lg:
     title: "Vertical LG"
+  vertical__xl:
+    title: "Vertical XL"
   horizontal__xs:
     title: "Horizontal XS"
   horizontal__sm:
@@ -20,6 +22,8 @@ variants:
     title: "Horizontal MD (Default)"
   horizontal__lg:
     title: "Horizontal LG"
+  horizontal__xl:
+    title: "Horizontal XL"
 props:
   type: object
   properties:
