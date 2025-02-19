@@ -22,6 +22,44 @@ This theme also requires the following libraries:
 
 This theme can be used with CDN hosted package of DaisyUI (version 5.0.0-beta.xxx) or by building your own package.
 
+## Required libraries
+
+### Herocions with Asset Packagist
+
+If you use the website Asset Packagist, the composer.json can be like:
+```
+{
+    "require": {
+        "composer/installers": "2.*",
+        "oomphinc/composer-installers-extender": "2.*",
+        "npm-asset/heroicons": "2.2.0"
+    },
+    "repositories": {
+        "asset-packagist": {
+            "type": "composer",
+            "url": "https://asset-packagist.org"
+        },
+        "drupal": {
+            "type": "composer",
+            "url": "https://packages.drupal.org/8"
+        }
+    },
+    "extra": {
+        "installer-paths": {
+            "web/libraries/{$name}": [
+                "type:drupal-library",
+                "type:bower-asset",
+                "type:npm-asset"
+            ]
+        },
+        "installer-types": [
+            "bower-asset",
+            "npm-asset"
+        ]
+    }
+}
+```
+
 ## Installation
 
 Install as you would normally install a contributed Drupal theme. For further information, see [Installing Drupal Themes](https://www.drupal.org/docs/extending-drupal/themes/installing-themes).
