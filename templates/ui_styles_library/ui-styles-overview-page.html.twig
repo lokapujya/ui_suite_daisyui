@@ -54,13 +54,13 @@
           <p class="my-4">{{ label }} ({{ id }})</p>
           <div{{ option_attributes }}>{{ 'Example'|t }}</div>
         {% elseif previewed_as == 'hidden' %}
-          <p class="my-4>{{ label }} ({{ id }})</p>
+          <p class="my-4">{{ label }} ({{ id }})</p>
         {% else %}
           <p{{ option_attributes }}>{{ label }} ({{ id }})</p>
         {% endif %}
 
         {% if option.description is not empty %}
-          <p class="my-4>{{ option.description }}</p>
+          <p class="my-4">{{ option.description }}</p>
         {% endif %}
       {% endfor %}
       <hr>
