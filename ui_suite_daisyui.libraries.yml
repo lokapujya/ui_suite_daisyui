@@ -21,3 +21,8 @@ custom_css:
   css:
     theme:
       dist/css/custom/custom.css: {}
+
+daisyui:
+  css:
+    theme:
+      dist/css/daisyui/output.css: { minified: true }
