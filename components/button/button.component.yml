@@ -106,6 +106,10 @@ props:
       title: "Modal ID"
       description: "To use in combination with Modal component, with same modal ID."
       $ref: "ui-patterns://identifier"
+    drawer_id:
+      title: "Drawer ID"
+      description: "To use in combination with Drawer component, with same drawers ID."
+      $ref: "ui-patterns://identifier"
     icon:
       title: Icon
       description: "Available button icons."
