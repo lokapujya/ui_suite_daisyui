@@ -68,3 +68,5 @@ tabs-border tabs-lift tabs-box
 tabs-xs tabs-sm tabs-md tabs-lg tabs-xl
 timeline-vertical timeline-horizontal
 toast-start toast-center toast-end toast-top toast-middle toast-bottom
+tooltip-primary tooltip-neutral tooltip-secondary tooltip-accent tooltip-info tooltip-success tooltip-warning tooltip-error
+tooltip-top tooltip-bottom tooltip-left tooltip-right
