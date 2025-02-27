@@ -1,26 +1,34 @@
 /**
- * Import Tailwind CSS 4.
- * Import DaisyUI excluding DaisyUI reset as Tailwind already provide one (preflight mechanism). 
- * We exclude DaisyUI reset as it prevents style from base layer to be applied.
- * Import each files for layers base, components, utilities and themes.
- * Declare all source files to take into account all utility classes used in the theme for the build process.
- * 
- * To run the build process you should execute the following command from the src/css directory:
- * > npx @tailwindcss/cli -i input.css -o ../../dist/css/daisyui/output.css --minify
- */
+* To run the build process you should execute the following command from the src/css directory:
+* > npx @tailwindcss/cli -i input.css -o ../../dist/css/daisyui/output.css --minify
+*/
 
 @layer theme, base, components, utilities;
+
+/**
+ * Import Tailwind CSS 4.
+ */
 @import "tailwindcss";
 
+/**
+ * Import DaisyUI excluding DaisyUI reset.css as Tailwind already provide same mechanism (Preflight). 
+ * We exclude DaisyUI reset.css as it prevents style from base layer to be applied.
+ */
 @plugin "daisyui"{
-    exclude: reset.css;
+    exclude: reset;
 }
 
+/**
+* Import each files for layers base, components, utilities and themes.
+*/
 @import "./base/base.css" layer(base);
 @import "./components/components.css" layer(components);
 @import "./utilities/utilities.css" layer(utilities);
 @import "./themes/themes.css" layer(themes);
 
+/**
+ * Declare all source files to take into account all utility classes used in the theme for the build process.
+ */
 @source "../../dist/css/custom/*.css";
 @source "../../templates/*.{twig,js}";
 @source "../../templates/**/*.{twig,js}";
