@@ -26,4 +26,3 @@ slots:
 props:
   variant: default
   drawer_id: my-drawer-1
-

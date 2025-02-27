@@ -22,11 +22,10 @@
   {% set attributes = attributes.setAttribute('onclick', modal_id ~ '.showModal()') %}
 {% endif %}
 
-
 {% if drawer_id %}
   {% set attributes = attributes.setAttribute('for', drawer_id) %}
   {% set attributes = attributes.addClass('drawer-button') %}
-  <label {{ attributes}}>{{ label }}</label>
+  <label {{ attributes }}>{{ label }}</label>
 {% elseif url or attributes.href %}
   {% set url = url|default(attributes.href) %}
   {% set attributes = attributes.setAttribute('href', url) %}

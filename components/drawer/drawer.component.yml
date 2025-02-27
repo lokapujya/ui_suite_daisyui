@@ -22,7 +22,7 @@ props:
       title: "Drawer ID"
       description: "To use in combination with Button component, with same drawers ID."
       $ref: "ui-patterns://identifier"
-    open: 
+    open:
       title: "Open?"
       description: "If true drawer will be opened by default."
       type: boolean
