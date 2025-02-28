@@ -26,7 +26,7 @@ This theme can be used with CDN hosted package of DaisyUI (version 5.0.0-beta.xx
 
 ### Default: use CDN hosted package of DaisyUI5
 
-By default, the theme is configured to use CDN hosted package of DaisyUI (version 4.12.14) as follows: 
+By default, the theme is configured to use CDN hosted package of DaisyUI (version 5.0.0-beta.9) as follows: 
 - inside `ui_suite_daisyui.libraries.yml` file:
 ```
 daisyui_cdn:
@@ -37,22 +37,22 @@ daisyui_cdn:
     gpl-compatible: false
   css:
     theme:
-      https://cdn.jsdelivr.net/npm/daisyui@5.0.0-beta.8/daisyui.css:
+      https://cdn.jsdelivr.net/npm/daisyui@5.0.0-beta.9/daisyui.css:
+        { minified: true }
+      https://cdn.jsdelivr.net/npm/daisyui@5.0.0-beta.9/themes.css:
         { minified: true }
   js:
     https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4: {}
 
-daisyui_themes_cdn:
+custom_css:
   css:
     theme:
-      https://cdn.jsdelivr.net/npm/daisyui@5.0.0-beta.8/themes.css:
-        { minified: true }
-```
-- inside `ui_suite_daisyui.info.yml` file:
-```
-libraries:
-  - ui_suite_daisyui/daisyui_cdn
-  - ui_suite_daisyui/daisyui_themes_cdn
+      dist/css/custom/custom.css: {}
+
+daisyui:
+  css:
+    theme:
+      dist/css/daisyui/output.css: { minified: true }
 ```
 
 ### Manually: install Tailwind CSS, DaisyUI with NPM
