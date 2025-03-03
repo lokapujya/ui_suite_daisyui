@@ -34,5 +34,6 @@
 @source "../../templates/**/*.{twig,js}";
 @source "../../components/**/*.{twig,js,yml}";
 @source "../../*.ui_styles.yml";
+@source "../../*.icons.yml";
 @source "../../ui_examples/*.yml";
 @source "./safelist.txt";

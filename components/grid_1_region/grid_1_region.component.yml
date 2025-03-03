@@ -3,7 +3,7 @@ description: "The grid system of tailwind CSS uses a series of utility classes f
 group: "Grid"
 links:
   - "https://daisyui.com/docs/layout-and-typography/"
-  - "https://tailwindcss.com/docs/container"
+  - "https://tailwindcss.com/docs/max-width"
   - "https://tailwindcss.com/docs/grid-template-columns"
   - "https://tailwindcss.com/docs/grid-column"
 icon_map:

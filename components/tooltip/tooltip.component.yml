@@ -2,7 +2,7 @@ name: "Tooltip"
 description: "Tooltip can be used to show a message when hovering over an element."
 group: "Feedback"
 links:
-  - "https://v5.daisyui.com/components/tooltip/"
+  - "https://daisyui.com/components/tooltip/"
 variants:
   default:
     title: Default
