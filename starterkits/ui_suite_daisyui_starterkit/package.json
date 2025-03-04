@@ -1,0 +1,13 @@
+{
+  "name": "ui_suite_daisyui",
+  "private": true,
+  "dependencies": {
+    "@tailwindcss/cli": "^4.0",
+    "daisyui": "^5.0",
+    "tailwindcss": "^4.0"
+  },
+  "scripts": {
+    "dev": "tailwindcss -i src/css/input.css -o dist/css/output.css --minify --watch",
+    "build": "tailwindcss -i src/css/input.css -o dist/css/output.css --minify"
+  }
+}
