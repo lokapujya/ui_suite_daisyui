@@ -3,3 +3,16 @@
   position: relative;
   left: calc(-1 * (100vw - 100%) / 2);
 }
+.form-control.js-form-type-checkbox {
+  flex-flow: row wrap;
+  gap: 8px;
+}
+.form-control.js-form-type-checkbox .description {
+  flex-basis: 100%;
+}
+
+.form-control.js-form-type-radio {
+  flex-flow: row wrap;
+  gap: 8px;
+}
+
