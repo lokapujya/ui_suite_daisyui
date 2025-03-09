@@ -5,17 +5,14 @@ slots:
       component: "ui_suite_daisyui:stat_item"
       slots:
         figure:
-          - type: "html_tag"
-            tag: "div"
-            attributes:
-              class: text-secondary
-            icon:
-              type: icon
-              pack_id: hero_outline_24
-              icon_id: information-circle
-              settings:
-                size: 32
-                stroke_width: 2
+          icon:
+            type: icon
+            pack_id: hero_outline_24
+            icon_id: information-circle
+            settings:
+              size: 32
+              stroke_width: 2
+              stroke_color: stroke-secondary
         title: Downloads
         value:
           - type: "html_tag"
@@ -26,17 +23,14 @@ slots:
       component: "ui_suite_daisyui:stat_item"
       slots:
         figure:
-          - type: "html_tag"
-            tag: "div"
-            attributes:
-              class: text-secondary
-            icon:
-              type: icon
-              pack_id: hero_outline_24
-              icon_id: adjustments-vertical
-              settings:
-                size: 32
-                stroke_width: 2
+          icon:
+            type: icon
+            pack_id: hero_outline_24
+            icon_id: adjustments-vertical
+            settings:
+              size: 32
+              stroke_width: 2
+              stroke_color: stroke-secondary
         title: New Users
         value:
           - type: "html_tag"
@@ -47,17 +41,14 @@ slots:
       component: "ui_suite_daisyui:stat_item"
       slots:
         figure:
-          - type: "html_tag"
-            tag: "div"
-            attributes:
-              class: text-secondary
-            icon:
-              type: icon
-              pack_id: hero_outline_24
-              icon_id: archive-box
-              settings:
-                size: 32
-                stroke_width: 2
+          icon:
+            type: icon
+            pack_id: hero_outline_24
+            icon_id: archive-box
+            settings:
+              size: 32
+              stroke_width: 2
+              stroke_color: stroke-secondary
         title: New Registers
         value: 1,200
         desc:

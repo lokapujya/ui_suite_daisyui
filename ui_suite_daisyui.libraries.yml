@@ -6,9 +6,9 @@ daisyui_cdn:
     gpl-compatible: false
   css:
     theme:
-      https://cdn.jsdelivr.net/npm/daisyui@5:
-        { minified: true }
-      https://cdn.jsdelivr.net/npm/daisyui@5.0.0/themes.css:
+      https://cdn.jsdelivr.net/npm/daisyui@5: { minified: true }
+      https://cdn.jsdelivr.net/npm/daisyui@5.0.0/themes.css: { minified: true }
+      https://cdn.jsdelivr.net/npm/daisyui@5/colors/properties-extended.css:
         { minified: true }
   js:
     https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4: {}
