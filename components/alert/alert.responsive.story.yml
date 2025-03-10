@@ -19,3 +19,9 @@ slots:
 props:
   variant: default
   responsive: true
+  icon:
+    pack_id: hero_outline_24
+    icon_id: information-circle
+    settings:
+      stroke_width: 2
+      stroke_color: stroke-info

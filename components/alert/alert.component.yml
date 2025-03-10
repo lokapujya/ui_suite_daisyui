@@ -57,3 +57,7 @@ props:
       title: "Responsive?"
       description: "It is possible to display responsive alert?"
       type: boolean
+    icon:
+      title: Icon
+      description: "Available alert icons."
+      $ref: ui-patterns://icon
