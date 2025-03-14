@@ -1,115 +1,83 @@
 import { defineConfig } from 'vite';
-import fs from 'fs';
-import path from 'path';
 import { resolve } from 'path';
+import { promises as fs } from 'fs';
+import { join } from 'path';
+import { fileURLToPath } from 'url';
 import { globSync } from 'glob';
-import postcss from 'postcss';
-import tailwindcss from '@tailwindcss/postcss';
-import autoprefixer from 'autoprefixer';
 
-// Find all component subfolders
-const getComponentDirs = () => {
-  const componentsDir = path.resolve(__dirname, 'components');
-  if (!fs.existsSync(componentsDir)) {
-    console.warn('Components directory not found. Creating it...');
-    fs.mkdirSync(componentsDir, { recursive: true });
-    return [];
+/**
+ * Lists all subfolders in the components directory
+ * @param {string} componentsPath - Path to the components directory (default: './components')
+ * @returns {Promise<string[]>} - Promise resolving to an array of subfolder names
+ */
+async function listComponentFolders(componentsPath = './components') {
+  try {
+    // Step 1: Check if the components directory exists
+    try {
+      await fs.access(componentsPath);
+    } catch (error) {
+      throw new Error(`Components directory not found: ${componentsPath}`);
+    }
+
+    // Step 2: Read the directory contents
+    const files = await fs.readdir(componentsPath);
+
+    // Step 3: Filter for directories only
+    const folderPaths = await Promise.all(
+      files.map(async (file) => {
+        const fullPath = join(componentsPath, file);
+        const stats = await fs.stat(fullPath);
+        const isDirectory = stats.isDirectory();
+        return { name: file, isDirectory, path: fullPath };
+      })
+    );
+
+    // Filter only directories and return their names
+    const folders = folderPaths
+      .filter(item => item.isDirectory)
+      .map(folder => folder.name);
+    
+    return folders;
+  } catch (error) {
+    console.error('Error listing component folders:', error.message);
+    throw error;
   }
-  
-  return fs.readdirSync(componentsDir, { withFileTypes: true })
-    .filter(dirent => dirent.isDirectory())
-    .map(dirent => ({
-      name: dirent.name,
-      path: path.join(componentsDir, dirent.name)
-    }));
-};
+}
 
-// Configure PostCSS processing function
-const processComponentStyles = async () => {
-  const componentDirs = getComponentDirs();
-  
-  for (const dir of componentDirs) {
-    const cssFiles = fs.readdirSync(dir.path)
-      .filter(file => file.endsWith('.pcss.css'));
+// https://vitejs.dev/config/
+export default defineConfig(async () => {
+  try {
+    // Get component folders
+    const components = await listComponentFolders('./components');
     
-    if (cssFiles.length === 0) continue;
-    
-    // Create output directory if it doesn't exist
-    const outputDir = path.join(dir.path, 'dist');
-    if (!fs.existsSync(outputDir)) {
-      fs.mkdirSync(outputDir, { recursive: true });
+    if (components.length === 0) {
+      console.error('No subfolders found in the components directory.');
     }
     
-    // Combine all CSS files in the component directory
-    let combinedCSS = '';
-    for (const file of cssFiles) {
-      const filePath = path.join(dir.path, file);
-      const css = fs.readFileSync(filePath, 'utf8');
-      combinedCSS += css + '\n';
-    }
-    
-    // Process with PostCSS and TailwindCSS
-    const result = await postcss([
-      tailwindcss,
-      autoprefixer
-    ]).process(combinedCSS, {
-      from: undefined,
-      to: path.join(outputDir, `${dir.name}.css`)
+    // Create entries object
+    const entries = {};
+    components.forEach(component => {
+      const files = globSync(`components/${component}/**/*.pcss.css`);
+      files.forEach(file => {
+        const key = file.replace('.pcss.css', '');
+        entries[key] = resolve(__dirname, file);
+      });
     });
-    
-    // Write the processed CSS to the output file
-    fs.writeFileSync(path.join(outputDir, `${dir.name}.css`), result.css);
-    console.log(`Processed CSS for ${dir.name} component`);
-  }
-};
-
-export default defineConfig({
-  plugins: [
-    {
-      name: 'component-css-processor',
-      buildStart() {
-        // Process CSS files during build start
-        processComponentStyles().catch(error => {
-          console.error('Error processing component styles:', error);
-        });
-      },
-      // For development server
-      configureServer(server) {
-        server.watcher.on('change', async (file) => {
-          if (file.endsWith('.pcss.css') && file.includes('/components/')) {
-            console.log(`CSS file changed: ${file}`);
-            await processComponentStyles();
-          }
-        });
-      }
-    }
-  ],
-  css: {
-    postcss: {
-      plugins: [
-        tailwindcss,
-        autoprefixer
-      ]
-    }
-  },
-  build: {
-    write: false,
-    rollupOptions: {
-
-      input: Object.fromEntries(
-                globSync('components/**/*.pcss.css').map(file => [
-                        // Generate a key based on the file path without extension
-                        file.replace('.pcss.css', ''),
-                        // Create a proper path to the file
-                        resolve(__dirname, file)
-                ])
-        ),
+    return {
+    base: '',
+    build: {
+      rollupOptions: {
+        input: { ...entries },
         output: {
-        	// Ensure the CSS files are generated during build
-	        manualChunks: () => 'components',
+          assetFileNames: '[name].[ext]',
+          manualChunks: undefined,
         },
-
-    }
+      },
+    },
+    clean: true,
+  };
+  } catch (error) {
+    console.error('Failed to build configuration:', error.message);
+    process.exit(1);
   }
 });
-
