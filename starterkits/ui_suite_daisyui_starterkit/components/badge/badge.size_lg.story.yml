@@ -1,5 +1,0 @@
-name: "Size: lg"
-slots:
-  label: Label
-props:
-  size: lg

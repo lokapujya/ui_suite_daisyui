@@ -1,5 +1,0 @@
-name: "Outline: dash"
-slots:
-  message: "12 unread messages. Tap to see."
-props:
-  outline: dash

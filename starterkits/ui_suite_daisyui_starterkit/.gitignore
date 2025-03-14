@@ -1,4 +1,5 @@
 node_modules/*
+dist/*
+*.css
+!*.pcss.css
 package-lock.json
-dist/css/output.css
-dist/css/output.css.map

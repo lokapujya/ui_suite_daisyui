@@ -1,5 +1,0 @@
-name: Default
-slots:
-  label: Label
-props:
-  url: "https://example.com"

@@ -4,6 +4,5 @@
  * Reproduce style from Bootstrap.
  */
 .alert a {
-  color: var(--bs-alert-link-color);
   font-weight: 700;
 }

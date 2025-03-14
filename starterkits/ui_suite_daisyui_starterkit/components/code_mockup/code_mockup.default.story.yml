@@ -1,9 +1,0 @@
-name: Default
-slots:
-  lines:
-    - type: component
-      component: "ui_suite_daisyui:code"
-      slots:
-        content: npm i daisyui
-      props:
-        prefix: $
