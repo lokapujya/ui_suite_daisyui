@@ -1,19 +1,12 @@
 {
-  "name": "ui_suite_daisyui_postcss",
+  "name": "ui_suite_daisyui_vite",
   "private": true,
   "type": "module",
-  "dependencies": {
-    "chokidar-cli": "^3.0.0",
-    "pino": "^9.6.0",
-    "pino-pretty": "^13.0.0",
-    "postcss-reporter": "^7.1.0"
-  },
   "scripts": {
-    "build:css": "NODE_ENV=production ./build.mjs",
+    "build:css": "vite build",
     "watch:css": "NODE_ENV=development ./watch.mjs"
   },
-  "devDependencies": {
-    "prettier": "^3.5.3",
-    "stylelint-prettier": "^5.0.3"
+  "dependencies": {
+    "vite": "^6.2.2"
   }
 }
