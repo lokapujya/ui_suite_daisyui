@@ -29,18 +29,38 @@ props:
       title: "Set custom width?"
       description: "Dialog modal with custom width."
       type: boolean
-    responsive:
-      title: "Responsive modal?"
-      description: "Modal goes bottom or top or middle on mobile screen and goes middle on desktop."
+    responsive_position:
+      title: "Responsive position"
+      description: "Set position for mobile screen."
       type: string
       enum:
         - bottom
         - middle
         - top
+        - start
+        - end
       "meta:enum":
         bottom: Bottom
         middle: Middle
         top: Top
+        start: Start
+        end: End
+    position:
+      title: "Position"
+      description: "Set position from md screen."
+      type: string
+      enum:
+        - bottom
+        - middle
+        - top
+        - start
+        - end
+      "meta:enum":
+        bottom: Bottom
+        middle: Middle
+        top: Top
+        start: Start
+        end: End
     heading_level:
       title: "Heading level"
       type: integer

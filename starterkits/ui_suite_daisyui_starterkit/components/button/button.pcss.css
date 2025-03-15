@@ -1,0 +1,19 @@
+/*
+ * Not possible to add alert-link class correctly in alert content.
+ *
+ * Reproduce style from Bootstrap.
+ */
+/* @import "tailwindcss"; */
+@reference '../../css/app.pcss'
+
+.select2-dropdown {
+  @apply rounded-sm;
+}
+
+.select2-search {
+  @apply rounded-md;
+}
+
+.select2-results__group {
+  @apply rounded-xl text-lg;
+}

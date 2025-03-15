@@ -221,3 +221,24 @@ sunset:
   label_context: "color"
   key: "data-theme"
   target: html
+
+# No value because same as plugin ID.
+caramellatte:
+  label: "Caramellatte"
+  label_context: "color"
+  key: "data-theme"
+  target: html
+
+# No value because same as plugin ID.
+abyss:
+  label: "Abyss"
+  label_context: "color"
+  key: "data-theme"
+  target: html
+
+# No value because same as plugin ID.
+silk:
+  label: "Silk"
+  label_context: "color"
+  key: "data-theme"
+  target: html

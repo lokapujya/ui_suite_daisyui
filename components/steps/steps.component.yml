@@ -9,11 +9,11 @@ variants:
   vertical:
     title: Vertical
   vertical_responsive:
-    title: "Vertical responsive"
+    title: Vertical responsive
 slots:
   items:
     title: Items
-    description: "Expect a list of steps"
+    description: Expect a list of steps
 props:
   type: object
   properties:

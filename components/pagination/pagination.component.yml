@@ -15,11 +15,13 @@ props:
         - sm
         - md
         - lg
+        - xl
       "meta:enum":
         xs: "Extra small"
         sm: Small
         md: Medium
         lg: Large
+        xl: Xlarge
     items:
       title: "Pagination items"
       $ref: "ui-patterns://links"

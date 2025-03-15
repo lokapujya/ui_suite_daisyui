@@ -6,11 +6,11 @@ links:
 variants:
   default:
     title: Default
-  bordered:
+  border:
     title: Bordered
-  lifted:
+  lift:
     title: Lifted
-  boxed:
+  box:
     title: Boxed
 slots:
   items:
@@ -27,8 +27,10 @@ props:
         - sm
         - md
         - lg
+        - xl
       "meta:enum":
         xs: "Extra small"
         sm: Small
         md: Medium
         lg: Large
+        xl: Xlarge

@@ -6,12 +6,10 @@ links:
 props:
   type: object
   properties:
-    border:
-      title: "With border?"
-      description: "Display browser mockup with border."
-      type: boolean
+    toolbar:
+      title: Toolbar
+      description: "It is possible to set text of the toolbar."
+      type: string
 slots:
-  toolbar:
-    title: Toolbar
   content:
     title: Content

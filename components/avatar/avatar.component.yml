@@ -19,25 +19,25 @@ props:
     size:
       title: Size
       description: "It is possible to set the size of avatars."
-      type: string
+      type: integer
       enum:
-        - w-8
-        - w-10
-        - w-12
-        - w-16
-        - w-20
-        - w-24
-        - w-28
-        - w-32
+        - 8
+        - 10
+        - 12
+        - 16
+        - 20
+        - 24
+        - 28
+        - 32
       "meta:enum":
-        w-8: "8"
-        w-10: "10"
-        w-12: "12"
-        w-16: "16"
-        w-20: "20"
-        w-24: "24"
-        w-28: "28"
-        w-32: "32"
+        8: "Size 8"
+        10: "Size 10"
+        12: "Size 12"
+        16: "Size 16"
+        20: "Size 20"
+        24: "Size 24 (default)"
+        28: "Size 28"
+        32: "Size 32"
     rounded:
       title: Rounded
       description: "It is possible to set rounded size of avatars."
@@ -98,3 +98,7 @@ props:
       title: Ring
       description: "Do you want to set ring around avatar?"
       type: boolean
+    placeholder:
+      title: Placeholder
+      description: "Do you want to set placeholder string instead of inage"
+      type: string

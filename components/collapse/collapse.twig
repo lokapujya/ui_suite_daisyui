@@ -1,33 +1,22 @@
-{% if focus and not details %}
+{%
+  set classes = [
+    'collapse',
+    collapse_icon ? 'collapse-' ~ collapse_icon,
+    open and collapse_type != 'details' ? 'collapse-open',
+    close and collapse_type != 'details' ? 'collapse-close',
+  ]
+%}
+
+{% set attributes = attributes.addClass(classes) %}
+
+{% if collapse_type == 'focus' %}
   {% set attributes = attributes.setAttribute('tabindex', '0') %}
 {% endif %}
 
-{% if border %}
-  {% set attributes = attributes.addClass('border') %}
-{% endif %}
-
-{% if arrow %}
-  {% set attributes = attributes.addClass('collapse-arrow') %}
-{% endif %}
-
-{% if plus %}
-  {% set attributes = attributes.addClass('collapse-plus') %}
-{% endif %}
-
-{% if open and not details %}
-  {% set attributes = attributes.addClass('collapse-open') %}
-{% endif %}
-
-{% if close and not details %}
-  {% set attributes = attributes.addClass('collapse-close') %}
-{% endif %}
-
-{% set attributes = attributes.addClass('collapse') %}
-
-{% if details %}
+{% if collapse_type == 'details' %}
   <details {{ attributes }}>
   {% if title %}
-    <summary class="collapse-title text-xl font-medium">
+    <summary class="collapse-title font-semibold">
       {{ title }}
     </summary>
   {% endif %}
@@ -40,19 +29,19 @@
       {% endif %}
       <input {{ accordion_item_attributes }}/>
   {% else %}
-    {% if checkbox %}
+    {% if collapse_type == 'checkbox' %}
       <input type="checkbox" />
     {% endif %}
   {% endif %}
   {% if title %}
-    <div class="collapse-title text-xl font-medium">
+    <div class="collapse-title font-semibold">
       {{ title }}
     </div>
   {% endif %}
 {% endif %}
 
 {% if content %}
-  <div class="collapse-content">
+  <div class="collapse-content text-sm">
     {{ content }}
   </div>
 {% endif %}

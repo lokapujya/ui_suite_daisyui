@@ -1,0 +1,12 @@
+{
+  "name": "ui_suite_daisyui_vite",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:css": "vite build",
+    "watch:css": "NODE_ENV=development ./watch.mjs"
+  },
+  "dependencies": {
+    "vite": "^6.2.2"
+  }
+}

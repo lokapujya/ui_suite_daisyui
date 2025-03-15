@@ -19,3 +19,5 @@ slots:
         label: Button
       props:
         url: "http://example.com"
+props:
+  variant: default

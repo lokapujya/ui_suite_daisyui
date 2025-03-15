@@ -1,12 +1,12 @@
 name: Background
 slots:
-  toolbar: https://daisyui.com
   content:
     type: html_tag
     tag: div
     value: "Hello!"
     attributes:
-      class: ["bg-base-200", "flex", "justify-center", "px-4", "py-16"]
+      class: ["grid", "place-content-center", "h-80"]
 props:
+  toolbar: https://daisyui.com
   attributes:
-    class: ["bg-base-300", "border"]
+    class: ["bg-base-100", "border-base-300", "border", "w-full"]

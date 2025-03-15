@@ -6,3 +6,10 @@ links:
 slots:
   content:
     title: Content
+props:
+  type: object
+  properties:
+    camera:
+      title: "Camera?"
+      description: "Is is possible to display the camera?"
+      type: boolean

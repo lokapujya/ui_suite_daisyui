@@ -5,17 +5,14 @@ slots:
       component: "ui_suite_daisyui:stat_item"
       slots:
         figure:
-          - type: "html_tag"
-            tag: "div"
-            attributes:
-              class: text-primary
-            icon:
-              type: icon
-              pack_id: hero_outline_24
-              icon_id: heart
-              settings:
-                size: 32
-                stroke_width: 2
+          icon:
+            type: icon
+            pack_id: hero_outline_24
+            icon_id: heart
+            settings:
+              size: 32
+              stroke_width: 2
+              stroke_color: stroke-primary
         title: Total Likes
         value:
           - type: "html_tag"
@@ -28,17 +25,14 @@ slots:
       component: "ui_suite_daisyui:stat_item"
       slots:
         figure:
-          - type: "html_tag"
-            tag: "div"
-            attributes:
-              class: text-secondary
-            icon:
-              type: icon
-              pack_id: hero_outline_24
-              icon_id: bolt
-              settings:
-                size: 32
-                stroke_width: 2
+          icon:
+            type: icon
+            pack_id: hero_outline_24
+            icon_id: bolt
+            settings:
+              size: 32
+              stroke_width: 2
+              stroke_color: stroke-secondary
         title: Page Views
         value:
           - type: "html_tag"
@@ -59,7 +53,7 @@ slots:
               uri: "https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp"
           props:
             variant: online
-            size: w-12
+            size: 12
             rounded: rounded-full
         title: Tasks done
         value: 86%

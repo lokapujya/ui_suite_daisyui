@@ -1,17 +1,13 @@
-{% set attributes = attributes.addClass('divider') %}
+{%
+  set classes = [
+    'divider',
+    variant and variant != 'default' ? 'divider-' ~ variant,
+    orientation == 'horizontal' ? 'divider-horizontal',
+    orientation == 'responsive' ? 'lg:divider-horizontal',
+    position ? 'divider-' ~ position,
+  ]
+%}
 
-{% if variant %}
-{% set attributes = (variant != 'default') ? attributes.addClass('divider-' ~ variant) : attributes %}
-{% endif %}
-
-{% if orientation and orientation != 'responsive' %}
-    {% set attributes = (orientation != 'default') ? attributes.addClass('divider-' ~ orientation) : attributes %}
-{% elseif orientation == 'responsive' %}
-  {% set attributes = attributes.addClass('lg:divider-horizontal') %}
-{% endif %}
-
-{% if position %}
-    {% set attributes = (position != 'default') ? attributes.addClass('divider-' ~ position) : attributes %}
-{% endif %}
+{% set attributes = attributes.addClass(classes) %}
 
 <div {{ attributes }}>{{ content }}</div>

@@ -1,12 +1,12 @@
-{% set attributes = attributes.addClass('link') %}
+{%
+  set classes = [
+    'link',
+    variant and variant != 'default' ? 'link-' ~ variant,
+    underline_hover ? 'link-hover',
+  ]
+%}
 
-{% if variant %}
-{% set attributes = (variant != 'default') ? attributes.addClass('link-' ~ variant) : attributes %}
-{% endif %}
-
-{% if underline_hover %}
-    {% set attributes = attributes.addClass('link-hover') %}
-{% endif %}
+{% set attributes = attributes.addClass(classes) %}
 
 {% if url or attributes.href %}
     {% set attributes = attributes.setAttribute('href', url) %}

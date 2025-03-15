@@ -1,8 +1,11 @@
-{% set attributes = attributes.addClass('progress') %}
+{%
+  set classes = [
+    'progress',
+    variant and variant != 'default' ? 'progress-' ~ variant,
+  ]
+%}
 
-{% if variant %}
-{% set attributes = (variant != 'default') ? attributes.addClass('progress-' ~ variant) : attributes %}
-{% endif %}
+{% set attributes = attributes.addClass(classes) %}
 
 {% if value or (not value and max) %}
 {% set attributes = attributes.setAttribute('value', value|default(0)) %}

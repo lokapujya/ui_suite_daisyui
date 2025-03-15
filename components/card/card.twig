@@ -1,27 +1,47 @@
-{% set attributes = attributes.addClass('card') %}
+{%
+  set classes = [
+    'card',
+    variant and variant == 'side' ? 'card-' ~ variant,
+    variant and variant == 'responsive' ? 'lg:card-side',
+    border ? 'card-' ~ border,
+    size ? 'card-' ~ size,
+    image_full ? 'image-full',
+  ]
+%}
 
-{% if variant and variant != 'responsive' %}
-  {% set attributes = (variant != 'default') ? attributes.addClass('card-' ~ variant) : attributes %}
-{% elseif variant == 'responsive' %}
-  {% set attributes = attributes.addClass('lg:card-side') %}
-{% endif %}
+{% set attributes = attributes.addClass(classes) %}
 
-{% if image_full %}
-  {% set attributes = attributes.addClass('image-full') %}
-{% endif %}
+{%
+  set body_classes = [
+    'card-body',
+    centered ? 'items-center text-center',
+  ]
+%}
+
+{% set body_attributes = create_attribute() %}
+{% set body_attributes = body_attributes.addClass(body_classes) %}
+
+{%
+  set figure_classes = [
+    centered ? 'px-10',
+    centered and image_bottom ? 'pb-10',
+    centered and not image_bottom ? 'pt-10',
+  ]
+%}
+
+{% set figure_attributes = create_attribute() %}
+{% set figure_attributes = figure_attributes.addClass(figure_classes) %}
 
 {% set heading_level = heading_level|default(2) %}
 
-{% set body_attributes = create_attribute().addClass('card-body') %}
-
-{% if centered %}
-  {% set body_attributes = body_attributes.addClass(['items-center', 'text-center']) %}
-{% endif %}
-
 <div {{ attributes }}>
   {% if image and not image_bottom %}
-    <figure>
+    <figure {{ figure_attributes }}>
+    {% if centered %}
+      {{ image|add_class('rounded-xl') }}
+    {% else %}
       {{ image }}
+    {% endif %}
     </figure>
   {% endif %}
   {% if title or text or actions %}
@@ -45,8 +65,12 @@
   </div>
   {% endif %}
   {% if image and image_bottom %}
-    <figure>
+    <figure {{ figure_attributes }}>
+    {% if centered %}
+      {{ image|add_class('rounded-xl') }}
+    {% else %}
       {{ image }}
+    {% endif %}
     </figure>
   {% endif %}
 </div>

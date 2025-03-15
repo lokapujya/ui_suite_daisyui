@@ -1,21 +1,13 @@
 name: Border
 slots:
-  toolbar: https://daisyui.com
   content:
     type: html_tag
     tag: div
     value: "Hello!"
     attributes:
       class:
-        [
-          "border-base-300",
-          "flex",
-          "justify-center",
-          "border-t",
-          "px-4",
-          "py-16",
-        ]
+        ["grid", "place-content-center", "border-t", "border-base-300", "h-80"]
 props:
-  border: true
+  toolbar: https://daisyui.com
   attributes:
-    class: ["border-base-300", "border"]
+    class: ["border-base-300", "border", "w-full"]

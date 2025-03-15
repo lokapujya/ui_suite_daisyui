@@ -1,23 +1,26 @@
 {% if items %}
-{% set attributes = attributes.addClass('text-sm', 'breadcrumbs') %}
+{%
+  set classes = [
+    'text-sm', 'breadcrumbs',
+    max_width ? 'max-w-xs',
+  ]
+%}
 
-{% if max_width %}
-    {% set attributes = attributes.addClass('max-w-xs') %}
-{% endif %}
+{% set attributes = attributes.addClass(classes) %}
 
-    <div{{ attributes }}>
-    <ul>
-    {% for item in items %}
-        {% if item.url %}
-            <li>
-                <a href="{{ item.url }}">{{ item.title }}</a>
-            </li>
-        {% else %}
-            <li>
-                {{ item.title }}
-            </li>
-        {% endif %}
-    {% endfor %}
-    </ul>
-    </div>
+<div{{ attributes }}>
+<ul>
+{% for item in items %}
+    {% if item.url %}
+        <li>
+            <a href="{{ item.url }}">{{ item.title }}</a>
+        </li>
+    {% else %}
+        <li>
+            {{ item.title }}
+        </li>
+    {% endif %}
+{% endfor %}
+</ul>
+</div>
 {% endif %}

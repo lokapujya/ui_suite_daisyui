@@ -1,11 +1,10 @@
 name: Default
 slots:
   content:
-    type: component
-    component: "ui_suite_daisyui:artboard"
-    slots:
-      content: 320×568
-    props:
-      variant: default
-      demo: true
-      size: 1
+    - type: "html_tag"
+      tag: "div"
+      value: It's Glowtime.
+      attributes:
+        class: text-base-100
+props:
+  camera: true

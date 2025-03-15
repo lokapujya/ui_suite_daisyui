@@ -1,8 +1,11 @@
-{% set attributes = attributes.addClass('step') %}
+{%
+  set classes = [
+    'step',
+    variant and variant != 'default' ? 'step-' ~ variant,
+  ]
+%}
 
-{% if variant %}
-{% set attributes = (variant != 'default') ? attributes.addClass('step-' ~ variant) : attributes %}
-{% endif %}
+{% set attributes = attributes.addClass(classes) %}
 
 {% if empty_data_content %}
     {% set attributes = attributes.setAttribute('data-content', '') %}
@@ -12,6 +15,9 @@
 
 <li {{ attributes }}>
 {% if text %}
+    {% if icon %}
+    <span class="step-icon">{{ icon(icon.pack_id, icon.icon_id, icon.settings) }}</span>
+    {% endif %}
     {{ text }}
 {% endif %}
 </li>

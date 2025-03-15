@@ -1,8 +1,16 @@
-{% set attributes = attributes.addClass('mockup-phone') %}
+{%
+  set classes = [
+    'mockup-phone',
+  ]
+%}
+
+{% set attributes = attributes.addClass(classes) %}
 
 <div {{ attributes }}>
-  <div class="camera"></div>
-  <div class="display">
+  {% if camera %}
+  <div class="mockup-phone-camera"></div>
+  {% endif %}
+  <div class="mockup-phone-display grid place-content-center">
     {{ content }}
   </div>
 </div>

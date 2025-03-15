@@ -1,10 +1,16 @@
-{% set attributes = zebra ? attributes.addClass('table-zebra') : attributes %}
-{% set attributes = pinned_rows ? attributes.addClass('table-pin-rows') : attributes %}
-{% set attributes = pinned_cols ? attributes.addClass('table-pin-cols') : attributes %}
+{%
+  set classes = [
+    'table',
+    variant and variant != 'default' ? 'table-' ~ variant,
+    zebra ? 'table-zebra',
+    pinned_rows ? 'table-pin-rows',
+    pinned_cols ? 'table-pin-cols',
+  ]
+%}
 
-{% set attributes = variant ? attributes.addClass('table-' ~ variant) : attributes %}
+{% set attributes = attributes.addClass(classes) %}
 
-<table{{ attributes.addClass('table') }}>
+<table{{ attributes }}>
 {% if header %}
   <thead>
     {{ header }}

@@ -3,11 +3,6 @@ props:
   items:
     - title: Home
       url: "#"
-    - title: Library
+    - title: Documents
       url: "#"
-    - title: Data
-    - title: Data
-    - title: Data
-    - title: Data
-    - title: Data
-  max_width: true
+    - title: Add document
