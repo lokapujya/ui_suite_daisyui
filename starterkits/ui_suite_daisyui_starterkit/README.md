@@ -12,22 +12,10 @@ Such configurations/integrations cannot be done in the base theme as
 
 ## Usage
 
-### Before Drupal 10.3
-
-You can copy/paste this theme in your `themes/custom` folder to init your own
-sub-theme.
-
-You will have to:
-- change the machine names of files
-- change the machine names inside those files
-- remove the `hidden` key in the `.info.yml` file
-
-### From Drupal 10.3
-
 See the
 [Starterkit documentation on Drupal.org](https://www.drupal.org/docs/core-modules-and-themes/core-themes/starterkit-theme).
 
-Example command to generate your theme:
+Example command to generate your theme from your `web` folder
 
 ```bash
 php core/scripts/drupal generate-theme my_daisyui_theme --starterkit ui_suite_daisyui_starterkit --path themes/custom
@@ -45,80 +33,86 @@ A default DaisuUI CSS file is provided. To update this file with updates to both
   > this encourages NPM packages to be installed in this folder, and not in a folder of a parent NPM project
 - install packages `npm update`
 
-#### Build CSS file using TailwindCSS command line interface
+#### Build CSS (uses Vite, PostCSS, TailwindCSS)
 - `npm run build`
 ```
-/*! 🌼 daisyUI 5.0.0 */
-≈ tailwindcss v4.0.9
+❯ npm run build
 
-Done in 302ms
-```
-- ```npm run dev```to build both a CSS file file, wait, and rebuild when a file is updated
+> build
+> NODE_ENV=production  vite build --emptyOutDir
 
-#### Build CSS file using PostCSS
-- rename/copy `package-postcss-example.js` to `package.json`
-- create empty file `package-json.lock`, if the file does not already exist
-- install packages `npm update`
-
-#### Build CSS file using PostCSS command line interface
-- ```npm run build``` to build a minified CSS file
-```
-/*! 🌼 daisyUI 5.0.0 */
-
-2:162498	⚠  Parse error on line 1:
+vite v6.2.2 building for production...
+transforming (4) ../../components/button/button.pcss.css[vite:css][postcss] Parse error on line 1:
 ...calc(var(--radius-field) + var(--radius-field) + var(--radius-field)))
 ------------------------------------------------------------------------^
-Expecting end of input, "ADD", "SUB", "MUL", "DIV", got unexpected "RPAREN" [postcss-calc]
+Expecting end of input, "ADD", "SUB", "MUL", "DIV", got unexpected "RPAREN"
+
+✓ 5 modules transformed.
+./components/alert/alert.css            0.09 kB │ gzip:  0.10 kB
+./components/accordion/accordion.css    0.13 kB │ gzip:  0.13 kB
+./components/button/button.css          0.44 kB │ gzip:  0.23 kB
+./dist/css/style.css                  168.54 kB │ gzip: 28.08 kB
+✓ built in 1.31s
 ```
-> _This Parse error is one of those **normal** errors. This type of error can be ignored ;-)_
-- ```npm run dev```to build both a CSS file and a map file, wait, and rebuild when a file is updated
 
-### Using Yarn
-
-#### Setup Yarn
-- `yarn set version berry`
-- `echo 'nodeLinker: node-modules' >> .yarnrc.yml`
-- copy/rename `package-example.json` to `package.json`
-- create empty file `yarn.lock`
-- install packages `yarn up`
-
-#### Build CSS file using TailwindCSS command line interface
-- `yarn run build`
+#### Build CSS (uses Vite, PostCSS, TailwindCSS) without mimyifing/compressing CSS
+- ```npm run dev``` to build both a CSS file file, wait, and rebuild when a file is updated
 ```
-/*! 🌼 daisyUI 5.0.0 */
-≈ tailwindcss v4.0.9
+❯ npm run dev
 
-Done in 302ms
+> dev
+> NODE_ENV=development vite build --emptyOutDir
+
+vite v6.2.2 building for production...
+✓ 5 modules transformed.
+./components/alert/alert.css            0.09 kB │ gzip:  0.10 kB
+./components/accordion/accordion.css    0.13 kB │ gzip:  0.13 kB
+./components/button/button.css          0.47 kB │ gzip:  0.24 kB
+./dist/css/style.css                  178.40 kB │ gzip: 28.60 kB
+✓ built in 851ms
 ```
-- ```yarn run dev```to build both a CSS file file, wait, and rebuild when a file is updated
 
-#### Build CSS file using PostCSS
-- rename/copy `package-postcss-example.js` to `package.json`
-- create empty file `yarn.lock`, if the file does not already exist
-- install packages `yarn up`
-
-#### Build CSS file using PostCSS command line interface
-- `yarn run build` to build a minified CSS file
+#### Build CSS (uses Vite, PostCSS, TailwindCSS) and automatically rebuild once a file is updated
+- ```npm run watch``` to build both a CSS file file, wait, and rebuild when a file is updated
 ```
-/*! 🌼 daisyUI 5.0.0 */
+❯ npm run watch
 
-2:162498	⚠  Parse error on line 1:
-...calc(var(--radius-field) + var(--radius-field) + var(--radius-field)))
-------------------------------------------------------------------------^
-Expecting end of input, "ADD", "SUB", "MUL", "DIV", got unexpected "RPAREN" [postcss-calc]
+> watch
+> NODE_ENV=development vite build --emptyOutDir --watch
+
+vite v6.2.2 building for production...
+
+watching for file changes...
+
+build started...
+✓ 5 modules transformed.
+./components/alert/alert.css            0.09 kB │ gzip:  0.10 kB
+./components/accordion/accordion.css    0.13 kB │ gzip:  0.13 kB
+./components/button/button.css          0.47 kB │ gzip:  0.24 kB
+./dist/css/style.css                  178.40 kB │ gzip: 28.60 kB
+built in 1205ms.
+
+build started...
+✓ 1 modules transformed.
+./components/alert/alert.css            0.09 kB │ gzip:  0.10 kB
+./components/accordion/accordion.css    0.13 kB │ gzip:  0.13 kB
+./components/button/button.css          0.47 kB │ gzip:  0.24 kB
+./dist/css/style.css                  178.40 kB │ gzip: 28.60 kB
+built in 516ms.
+
+build started...
+✓ 1 modules transformed.
+./components/alert/alert.css            0.09 kB │ gzip:  0.10 kB
+./components/accordion/accordion.css    0.13 kB │ gzip:  0.13 kB
+./components/button/button.css          0.47 kB │ gzip:  0.24 kB
+./dist/css/style.css                  178.40 kB │ gzip: 28.60 kB
+built in 468ms.
 ```
-> _This Parse error is one of those **normal** errors. This type of error can be ignored ;-)_
-- ```yarn run dev```to build both a CSS file and a map file, wait, and rebuild when a file is updated
 
 ## Update DaisyUI and/or TailwindCSS
 
-### With NPM
 - ```npm update```
 - ```npm run build```
-
-### With Yarn
-- ```yarn up```
-- ```yarn run build```
 
 ### Clear cache
 - ```drush cache:rebuild```
@@ -126,17 +120,11 @@ Expecting end of input, "ADD", "SUB", "MUL", "DIV", got unexpected "RPAREN" [pos
 ## Add TailwindCSS Typography support
 
 ### Add the ```@tailwindcss/typography```
-
-#### With NPM
 - ```npm install @tailwindcss/typography```
-
-#### With Yarn
-- ```yarn add @tailwindcss/typography```
 
 ### Add TailwindCSS Typography to the project
 
 #### Edit ```src/css/input.css```
-
 - Add ```@plugin "@tailwindcss/typography";``` to ```src/css/input.css```
 
 ```css
@@ -158,17 +146,11 @@ Expecting end of input, "ADD", "SUB", "MUL", "DIV", got unexpected "RPAREN" [pos
 ## Add TailwindCSS Forms support
 
 ### Add the ```@tailwindcss/forms```
-
-#### With NPM
 - ```npm install @tailwindcss/forms```
-
-#### With Yarn
-- ```yarn add @tailwindcss/forms```
 
 ### Add TailwindCSS Typography to the project
 
 #### Edit ```src/css/input.css```
-
 - Add ```@plugin "@tailwindcss/forms";``` to ```src/css/input.css```
 
 ```css
@@ -194,12 +176,7 @@ Expecting end of input, "ADD", "SUB", "MUL", "DIV", got unexpected "RPAREN" [pos
 ```
 
 ### Update CSS
-
-#### With NPM
 - `npm run build`
-
-#### With Yarn
-- `yarn run build`
 
 ### Clear cache
 - `drush cache:rebuild`

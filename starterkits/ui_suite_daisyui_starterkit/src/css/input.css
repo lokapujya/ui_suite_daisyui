@@ -34,5 +34,6 @@
  * We exclude DaisyUI reset.css as it prevents style from base layer to be applied.
  */
 @plugin "daisyui" {
+    logs: false;
     exclude: reset;
 }
