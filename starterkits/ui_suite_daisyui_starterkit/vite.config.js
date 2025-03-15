@@ -63,7 +63,7 @@ export default defineConfig(async () => {
       });
     });
     return {
-      base: "",
+      root: "dist/css",
       css: {
         postcss: true, // This will use your postcss.config.js
       },
