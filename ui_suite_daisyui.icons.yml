@@ -5,6 +5,7 @@ hero_solid_16:
   config:
     sources:
       - "/libraries/heroicons/16/solid/{icon_id}.svg"
+  library: ui_suite_daisyui/daisyui
   settings:
     size:
       title: Size
@@ -13,16 +14,37 @@ hero_solid_16:
       maximum: 128
       multipleOf: 4
       default: 16
-    color:
+    fill_color:
       title: Fill color
-      type: "string"
-      format: "color"
+      type: string
+      enum:
+        - fill-current
+        - fill-primary
+        - fill-primary-content
+        - fill-secondary
+        - fill-secondary-content
+        - fill-accent
+        - fill-accent-content
+        - fill-neutral
+        - fill-neutral-content
+        - fill-base-100
+        - fill-base-200
+        - fill-base-300
+        - fill-base-content
+        - fill-info
+        - fill-info-content
+        - fill-success
+        - fill-success-content
+        - fill-warning
+        - fill-warning-content
+        - fill-error
+        - fill-error-content
   template: >
     <svg xmlns="http://www.w3.org/2000/svg"
       viewBox="0 0 16 16"
       height="{{ size|default(16) }}"
       width="{{ size|default(16) }}"
-      fill="{{ color|default('currentColor') }}"
+      class="{{ fill_color|default('fill-current') }}"
     >
       {{ content }} 
     </svg>
@@ -34,6 +56,7 @@ hero_solid_20:
   config:
     sources:
       - "/libraries/heroicons/20/solid/{icon_id}.svg"
+  library: ui_suite_daisyui/daisyui
   settings:
     size:
       title: Size
@@ -42,16 +65,37 @@ hero_solid_20:
       maximum: 128
       multipleOf: 4
       default: 20
-    color:
+    fill_color:
       title: Fill color
-      type: "string"
-      format: "color"
+      type: string
+      enum:
+        - fill-current
+        - fill-primary
+        - fill-primary-content
+        - fill-secondary
+        - fill-secondary-content
+        - fill-accent
+        - fill-accent-content
+        - fill-neutral
+        - fill-neutral-content
+        - fill-base-100
+        - fill-base-200
+        - fill-base-300
+        - fill-base-content
+        - fill-info
+        - fill-info-content
+        - fill-success
+        - fill-success-content
+        - fill-warning
+        - fill-warning-content
+        - fill-error
+        - fill-error-content
   template: >
     <svg xmlns="http://www.w3.org/2000/svg"
       viewBox="0 0 20 20"
       height="{{ size|default(20) }}"
       width="{{ size|default(20) }}"
-      fill="{{ color|default('currentColor') }}"
+      class="{{ fill_color|default('fill-current') }}"
     >
       {{ content }} 
     </svg>
@@ -63,6 +107,7 @@ hero_solid_24:
   config:
     sources:
       - "/libraries/heroicons/24/solid/{icon_id}.svg"
+  library: ui_suite_daisyui/daisyui
   settings:
     size:
       title: Size
@@ -71,16 +116,37 @@ hero_solid_24:
       maximum: 128
       multipleOf: 4
       default: 24
-    color:
+    fill_color:
       title: Fill color
-      type: "string"
-      format: "color"
+      type: string
+      enum:
+        - fill-current
+        - fill-primary
+        - fill-primary-content
+        - fill-secondary
+        - fill-secondary-content
+        - fill-accent
+        - fill-accent-content
+        - fill-neutral
+        - fill-neutral-content
+        - fill-base-100
+        - fill-base-200
+        - fill-base-300
+        - fill-base-content
+        - fill-info
+        - fill-info-content
+        - fill-success
+        - fill-success-content
+        - fill-warning
+        - fill-warning-content
+        - fill-error
+        - fill-error-content
   template: >
     <svg xmlns="http://www.w3.org/2000/svg"
       viewBox="0 0 24 24"
       height="{{ size|default(24) }}"
       width="{{ size|default(24) }}"
-      fill="{{ color|default('currentColor') }}"
+      class="{{ fill_color|default('fill-current') }}"
     >
       {{ content }} 
     </svg>
@@ -92,6 +158,7 @@ hero_outline_24:
   config:
     sources:
       - "/libraries/heroicons/24/outline/{icon_id}.svg"
+  library: ui_suite_daisyui/daisyui
   settings:
     stroke_width:
       title: Stroke width
@@ -105,17 +172,38 @@ hero_outline_24:
       maximum: 128
       multipleOf: 4
       default: 24
-    color:
-      title: Fill color
-      type: "string"
-      format: "color"
+    stroke_color:
+      title: Stroke color
+      type: string
+      enum:
+        - stroke-current
+        - stroke-primary
+        - stroke-primary-content
+        - stroke-secondary
+        - stroke-secondary-content
+        - stroke-accent
+        - stroke-accent-content
+        - stroke-neutral
+        - stroke-neutral-content
+        - stroke-base-100
+        - stroke-base-200
+        - stroke-base-300
+        - stroke-base-content
+        - stroke-info
+        - stroke-info-content
+        - stroke-success
+        - stroke-success-content
+        - stroke-warning
+        - stroke-warning-content
+        - stroke-error
+        - stroke-error-content
   template: >
     <svg xmlns="http://www.w3.org/2000/svg"
       viewBox="0 0 24 24"
       height="{{ size|default(24) }}"
       width="{{ size|default(24) }}"
       fill="none"
-      stroke="{{ color|default('currentColor') }}"
+      class="{{ stroke_color|default('stroke-current') }}"
       stroke-width="{{ stroke_width|default(2) }}"
     >
       {{ content }} 
