@@ -2,7 +2,6 @@ import { defineConfig } from 'vite';
 import { resolve } from 'path';
 import { promises as fs } from 'fs';
 import { join } from 'path';
-import { fileURLToPath } from 'url';
 import { globSync } from 'glob';
 
 /**
@@ -36,7 +35,7 @@ async function listComponentFolders(componentsPath = './components') {
     const folders = folderPaths
       .filter(item => item.isDirectory)
       .map(folder => folder.name);
-    
+
     return folders;
   } catch (error) {
     console.error('Error listing component folders:', error.message);
@@ -49,11 +48,11 @@ export default defineConfig(async () => {
   try {
     // Get component folders
     const components = await listComponentFolders('./components');
-    
+
     if (components.length === 0) {
       console.error('No subfolders found in the components directory.');
     }
-    
+
     // Create entries object
     const entries = {};
     components.forEach(component => {
@@ -64,18 +63,30 @@ export default defineConfig(async () => {
       });
     });
     return {
-    base: '',
-    build: {
-      rollupOptions: {
-        input: { ...entries },
-        output: {
-          assetFileNames: '[name].[ext]',
-          manualChunks: undefined,
+      base: "",
+      css: {
+        postcss: true, // This will use your postcss.config.js
+      },
+      build: {
+        rollupOptions: {
+          input: {
+            style: resolve(__dirname, "src/css/input.pcss.css"),
+            ...entries,
+          },
+          output: {
+            dir: ".",
+            assetFileNames: (assetInfo) => {
+              if (assetInfo.names.indexOf('style.css') > -1) {
+                return "dist/css/[name].[ext]"; // Keep file unhashed
+              }
+              return "[name].[ext]"; // Hash other entry files
+            },
+            manualChunks: undefined,
+          },
         },
       },
-    },
-    clean: true,
-  };
+      clean: true,
+    };
   } catch (error) {
     console.error('Failed to build configuration:', error.message);
     process.exit(1);
