@@ -1,0 +1,4 @@
+daisyui:
+  css:
+    theme:
+      assets/css/output.css: { minified: true }
