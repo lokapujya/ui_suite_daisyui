@@ -10,8 +10,8 @@ dependencies:
   - ui_icons:ui_icons
   - ui_icons:ui_icons_patterns
 libraries:
-  - ui_suite_daisyui/daisyui_cdn
-  - ui_suite_daisyui/custom_css
+  - ui_suite_daisyui/daisyui
+  - ui_suite_daisyui/breakout
 regions:
   navbar_start: Navbar start
   navbar_center: Navbar center

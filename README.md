@@ -37,9 +37,9 @@ daisyui_cdn:
     gpl-compatible: false
   css:
     theme:
-      https://cdn.jsdelivr.net/npm/daisyui@5.0.0-beta.9/daisyui.css:
+      https://cdn.jsdelivr.net/npm/daisyui@5:
         { minified: true }
-      https://cdn.jsdelivr.net/npm/daisyui@5.0.0-beta.9/themes.css:
+      https://cdn.jsdelivr.net/npm/daisyui@5/themes.css:
         { minified: true }
   js:
     https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4: {}
@@ -55,8 +55,9 @@ daisyui:
       dist/css/daisyui/output.css: { minified: true }
 ```
 
-### Manually: install Tailwind CSS, DaisyUI with NPM
-TODO
+### Manually: install Tailwind CSS, DaisyUI with Vite and NPM
+
+Please follow instructions of UI Suite DaisyUI Starterkit under `starterkits/ui_suite_daisyui_starterkit/README.md`
 
 ### Herocions with Asset Packagist
 

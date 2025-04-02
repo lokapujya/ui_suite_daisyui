@@ -20,6 +20,7 @@ divider-primary divider-secondary divider-accent divider-neutral divider-info di
 divider-start divider-end
 grid-rows-1 grid-rows-2 grid-rows-3
 footer-center
+select2-dropdown
 drawer-end
 gap-0 gap-2 gap-4 gap-8 gap-12
 sm:gap-0 sm:gap-2 sm:gap-4 sm:gap-8 sm:gap-12
