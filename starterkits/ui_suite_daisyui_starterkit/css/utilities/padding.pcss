@@ -1,0 +1,45 @@
+/**
+ * Semantic Padding Utility Classes
+ *
+ * This file contains utility classes for applying vertical padding to elements, ensuring consistent spacing
+ * across different screen sizes. These classes are particularly useful for managing vertical spacing within
+ * boxes or container elements in your layout.
+ *
+ * Class Naming Convention:
+ * - .pt-{size}: Applies top padding of the specified size.
+ * - .pb-{size}: Applies bottom padding of the specified size.
+ * - Sizes are defined as sm, md, lg, etc., corresponding to different padding values.
+ *
+ * Usage:
+ * - Use these classes to control vertical spacing within boxes or containers.
+ * - Apply .pt-{size} for top padding and .pb-{size} for bottom padding.
+ * - Ensure that the Tailwind CSS framework is properly configured in your project to use these utilities.
+ *
+ * Example:
+ * - To apply small top padding and medium bottom padding to a box, use:
+ *   <div class="pt-sm">Content</div>
+ */
+
+@utility pt-sm {
+  @apply pt-4 lg:pt-8;
+}
+
+@utility pt-md {
+  @apply pt-8 lg:pt-16;
+}
+
+@utility pt-lg {
+  @apply pt-16 lg:pt-28;
+}
+
+@utility pb-sm {
+  @apply pb-4 lg:pb-8;
+}
+
+@utility pb-md {
+  @apply pb-16 lg:pb-28;
+}
+
+@utility pb-lg {
+  @apply pt-16 lg:pt-28;
+}
