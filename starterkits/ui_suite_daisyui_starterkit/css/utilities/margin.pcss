@@ -1,0 +1,38 @@
+/**
+ * Semantic margin classes for vertical spacing between stacked elements.
+ *
+ * This file contains utility classes for applying vertical margin between elements.
+ * These classes are particularly useful for managing vertical spacing between
+ * boxes or container elements in your layout.
+ *
+ * Class Naming Convention:
+ * - .mb-{size}: Applies bottom margin of the specified size.
+ * - .mt-{size}: Applies top margin of the specified size.
+ * - Sizes are defined as sm, md, lg, etc., corresponding to different margin values.
+ *
+ * Extending or change this classes based on your needs.
+ */
+
+@utility mb-sm {
+  @apply mb-4;
+}
+
+@utility mb-md {
+  @apply mb-8 md:mb-12;
+}
+
+@utility mb-lg {
+  @apply mb-10 md:mb-16;
+}
+
+@utility mt-sm {
+  @apply mt-4;
+}
+
+@utility mt-md {
+  @apply mt-8 md:mt-12;
+}
+
+@utility mt-lg {
+  @apply mt-10 md:mt-16;
+}

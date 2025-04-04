@@ -6,16 +6,27 @@
 # Layout / Spacing.
 ################################################################################
 
-spacing:
+margin_top:
   category: "Layout"
-  label: "Vertical spacing"
-  description: "Handle spacing between elements."
+  label: "Vertical top margin"
+  description: "Handle margin top between elements. Mostly you only apply margin botom."
   links:
     - "https://daisyui.com/docs/utilities/#-2"
   options:
-    space-sm: "Small"
-    space-md: "Medium"
-    space-lg: "Large"
+    mb-sm: "Small"
+    mb-md: "Medium"
+    mb-lg: "Large"
+
+margin_bottom:
+  category: "Layout"
+  label: "Vertical bottom margin"
+  description: "Handle margin bottom between elements."
+  links:
+    - "https://daisyui.com/docs/utilities/#-2"
+  options:
+    mb-sm: "Small"
+    mb-md: "Medium"
+    mb-lg: "Large"
 
 padding_top:
   category: "Layout"
@@ -50,17 +61,16 @@ gap:
     gap-md: "Medium"
     gap-lg: "Large"
 
-container:
+max-w:
   category: "Layout"
-  label: "Container"
+  label: "Max width"
   description: "Handle container widths."
   links:
     - "https://daisyui.com/docs/utilities/#-2"
   options:
-    container-sm: "Small"
-    container-md: "Medium"
-    container-lg: "Large"
-    container-full: "Full"
+    max-w-4xl: "Small"
+    max-w-6xl: "Medium"
+    max-w-8xl: "Large"
 
 grid:
   category: "Layout"
@@ -73,8 +83,6 @@ grid:
     grid-2: "2 Columns"
     grid-2-66x33: "2 Column 66/33"
     grid-2-33x66: "2 Column 33/66"
-    grid-2-75x25: "2 Column 75/25"
-    grid-2-25x75: "2 Column 25/75"
     grid-3: "3 Columns"
     grid-3-25x50x25: "3 Column 25/50/25"
     grid-4: "4 Columns"
