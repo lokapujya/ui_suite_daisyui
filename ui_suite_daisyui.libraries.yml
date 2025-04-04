@@ -6,7 +6,7 @@ daisyui:
     gpl-compatible: false
   css:
     theme:
-      https://cdn.jsdelivr.net/npm/daisyui@5:
+      https://cdn.jsdelivr.net/npm/daisyui@5/daisyui.css:
         { minified: true }
       https://cdn.jsdelivr.net/npm/daisyui@5/themes.css:
         { minified: true }
