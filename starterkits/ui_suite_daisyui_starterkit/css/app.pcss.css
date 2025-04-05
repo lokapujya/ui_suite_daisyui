@@ -23,9 +23,9 @@
 @source "../templates/**/*.{twig,js}";
 @source "../components/**/*.{twig,js,yml}";
 @source "../*.ui_styles.yml";
-@source "../ui_examples/*.yml";
+@source "../*.icons.yml";
 @source "./safelist.txt";
 @source "../../../contrib/ui_suite_daisyui/templates/**/*.{twig,js}";
 @source "../../../contrib/ui_suite_daisyui/components/**/*.{twig,js,yml}";
-@source "../../../contrib/ui_suite_daisyui/src/css/safelist.txt";
+@source "../../../contrib/ui_suite_daisyui/*.icons.yml";
 @source "../../../contrib/ui_suite_daisyui/*.ui_styles.yml";
