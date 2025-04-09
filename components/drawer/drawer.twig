@@ -20,11 +20,11 @@
   <input {{ drawer_attributes }} />
   <div class="drawer-content">
     <!-- Page content here -->
-    {{ content }}
+    {% block content %}{% endblock %}
   </div>
   <div class="drawer-side">
     <label {{ drawer_side_attributes }}></label>
     <!-- Sidebar content here -->
-    {{ sidebar }}
+    {% block side %}{% endblock %}
   </div>
 </div>
