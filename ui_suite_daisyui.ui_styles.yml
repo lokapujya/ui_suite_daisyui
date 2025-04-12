@@ -50,17 +50,6 @@ gap:
     gap-4: "Medium"
     gap-6: "Large"
 
-container:
-  category: "Layout"
-  label: "container"
-  description: "Handle container widths."
-  links:
-    - "https://daisyui.com/docs/utilities/#-2"
-  options:
-    mx-auto max-w-2xl mx-4: "Small"
-    mx-auto max-w-4xl mx-4: "Medium"
-    mx-auto max-w-6xl mx-4: "Large"
-
 grid:
   category: "Layout"
   label: "Grid"
@@ -73,7 +62,6 @@ grid:
     grid grid-cols-3: "3 Columns"
     grid grid-cols-4: "4 Columns"
     grid grid-cols-5: "5 Columns"
-
 
 ################################################################################
 # Colors.
