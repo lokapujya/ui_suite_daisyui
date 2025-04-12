@@ -12,7 +12,7 @@ slots:
   content:
     title: Content
     description: All your page content goes here
-  sidebar:
+  side:
     title: Sidebar
     description: Sidebar content (menu or anything)
 props:
