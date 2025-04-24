@@ -3,6 +3,10 @@ type: theme
 description: 'Example DaisyUI theme.'
 core_version_requirement: ^10.2 || ^11
 base theme: ui_suite_daisyui
+hidden: true
+starterkit: true
+version: VERSION
+
 regions:
   navbar_start: Navbar start
   navbar_center: Navbar center
