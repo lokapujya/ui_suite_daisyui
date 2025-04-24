@@ -46,10 +46,16 @@
  * @ingroup themeable
  */
 #}
+
+{% set wrapper_tag = element['#daisy_ui_form']['wrapper_tag'] %}
+{% set wrapper_class = element['#daisy_ui_form']['wrapper_class'] %}
+{% set type = element['#type'] %}
+{% set description_display = wrapper_tag == 'fieldset' ? description_display : 'hidden' %}
+{% set label_display = wrapper_class == 'floating-label' ? 'after' : label_display %}
 {%
   set classes = [
-    'form-control',
-    'my-3',
+    wrapper_class,
+    'mb-4',
     'js-form-item',
     'form-item',
     'js-form-type-' ~ type|clean_class,
@@ -66,7 +72,7 @@
     description_display == 'invisible' ? 'visually-hidden',
   ]
 %}
-<div{{ attributes.addClass(classes) }}>
+<{{ wrapper_tag|default('div') }}{{ attributes.addClass(classes) }}>
   {% if label_display in ['before', 'invisible'] %}
     {{ label }}
   {% endif %}
@@ -95,4 +101,4 @@
       {{ description.content }}
     </div>
   {% endif %}
-</div>
+</{{ wrapper_tag|default('div') }}>
