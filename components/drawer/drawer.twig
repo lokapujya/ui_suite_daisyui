@@ -2,7 +2,7 @@
   set classes = [
     'drawer',
     variant and variant != 'default' ? 'drawer-' ~ variant,
-    open ? 'drawer-open',
+    open ? open ~ ':drawer-open',
   ]
 %}
 
@@ -16,7 +16,7 @@
 {% set drawer_side_attributes = drawer_side_attributes.setAttribute('for', drawer_id) %}
 {% set drawer_side_attributes = drawer_side_attributes.setAttribute('aria-label', 'close sidebar') %}
 
-<div {{ attributes }}>
+<div {{ attributes.addClass('lg:drawer-open') }}>
   <input {{ drawer_attributes }} />
   <div class="drawer-content">
     <!-- Page content here -->

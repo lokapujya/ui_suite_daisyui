@@ -41,37 +41,46 @@
  * @ingroup themeable
  */
 #}
-<div class="!container mx-auto pb-5">
+{% embed 'ui_suite_daisyui:drawer' with {
+  drawer_id: 'page',
+  open: lg
+} %}
+  {% block side %}
+    {{ page.sidebar }}
+  {% endblock %}
+  {% block content %}
+    <div class="!container mx-auto pb-5">
 
-  {{ include('ui_suite_daisyui:navbar', {
-  start: page.navbar_start,
-  center: page.navbar_center,
-  end: page.navbar_end,
-  }, with_context: false) }}
+    {% embed 'ui_suite_daisyui:navbar' with {
+      start: page.navbar_start,
+      center: page.navbar_center,
+      end: page.navbar_end,
+    } only %}
+      {% block start %}
+        <div class="lg:hidden">
+          {{ include('ui_suite_daisyui:button', {
+            drawer_id: 'page',
+            label: 'Menu'
+          }, with_context: false) }}
+        </div>
+        {{ start }}
+      {% endblock %}
+    {% endembed %}
 
-  <a id="main-content" tabindex="-1"></a>{# link is in html.html.twig #}
-  <main role="main">
-    {% if page.sidebar %}
-      {{ include('ui_suite_daisyui:grid_2_regions', {
-      col_first: page.sidebar,
-      col_second: page.content,
-      col_span: ['col-span-12', 'col-span-12'],
-      col_span_lg: ['lg:col-span-3', 'lg:col-span-9'],
-      col_span_md: ['md:col-span-4', 'md:col-span-8'],
-      col_span_sm: ['sm:col-span-12', 'sm:col-span-12'],
-      }, with_context: false) }}
-    {% else %}
+    <a id="main-content" tabindex="-1"></a>{# link is in html.html.twig #}
+    <main role="main">
       {{ include('ui_suite_daisyui:grid_1_region', {
-      col_first: page.content,
+        col_first: page.content,
+      }, with_context: false) }}
+    </main>
+
+    {% if page.footer %}
+      {{ include('ui_suite_daisyui:grid_1_region', {
+        col_first: page.footer,
+        container_type: 'breakout',
       }, with_context: false) }}
     {% endif %}
-  </main>
 
-  {% if page.footer %}
-    {{ include('ui_suite_daisyui:grid_1_region', {
-    col_first: page.footer,
-    container_type: 'breakout',
-    }, with_context: false) }}
-  {% endif %}
-
-</div>{# /.container #}
+    </div>{# /.container #}
+  {% endblock %}
+{% endembed %}

@@ -1,11 +1,17 @@
 <div {{ attributes.addClass('navbar') }}>
   <div class="navbar-start">
-    {{ start }}
+    {% block start %}
+      {{ start }}
+    {% endblock %}
   </div>
   <div class="navbar-center">
-    {{ center }}
+    {% block center %}
+      {{ center }}
+    {% endblock %}
   </div>
   <div class="navbar-end">
-    {{ end }}
+    {% block end %}
+      {{ end }}
+    {% endblock %}
   </div>
 </div>

@@ -25,4 +25,8 @@ props:
     open:
       title: "Open?"
       description: "If true drawer will be opened by default."
-      type: boolean
+      type: string
+      enum:
+        - lg
+        - md
+        - sm
