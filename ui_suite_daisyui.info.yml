@@ -12,6 +12,11 @@ dependencies:
 libraries:
   - ui_suite_daisyui/daisyui
   - ui_suite_daisyui/breakout
+libraries-override:
+  system/base:
+    css:
+      component:
+        css/components/hidden.module.css: css/hidden.css
 regions:
   navbar_start: Navbar start
   navbar_center: Navbar center
