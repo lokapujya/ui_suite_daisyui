@@ -98,38 +98,6 @@ props:
         4: "1rem"
         8: "2rem"
         12: "3rem"
-    gap_2xl:
-      title: "Gap (2xl)"
-      description: "Utilities for controlling gutters between grid and flexbox items, for '2xl' breakpoint."
-      type: integer
-      enum:
-        - 0
-        - 2
-        - 4
-        - 8
-        - 12
-      "meta:enum":
-        0: "0rem"
-        2: "0.5rem"
-        4: "1rem"
-        8: "2rem"
-        12: "3rem"
-    gap_xl:
-      title: "Gap (xl)"
-      description: "Utilities for controlling gutters between grid and flexbox items, for 'xl' breakpoint."
-      type: integer
-      enum:
-        - 0
-        - 2
-        - 4
-        - 8
-        - 12
-      "meta:enum":
-        0: "0rem"
-        2: "0.5rem"
-        4: "1rem"
-        8: "2rem"
-        12: "3rem"
     gap_lg:
       title: "Gap (lg)"
       description: "Utilities for controlling gutters between grid and flexbox items, for 'lg' breakpoint."
@@ -181,66 +149,6 @@ props:
     grid_cols:
       title: "Grid Template Columns (mobile first)"
       description: "Utilities for specifying the columns in a grid layout, for mobile first."
-      type: integer
-      enum:
-        - 1
-        - 2
-        - 3
-        - 4
-        - 5
-        - 6
-        - 7
-        - 8
-        - 9
-        - 10
-        - 11
-        - 12
-      "meta:enum":
-        1: "1 column"
-        2: "2 columns"
-        3: "3 columns"
-        4: "4 columns"
-        5: "5 columns"
-        6: "6 columns"
-        7: "7 columns"
-        8: "8 columns"
-        9: "9 columns"
-        10: "10 columns"
-        11: "11 columns"
-        12: "12 columns"
-    grid_cols_2xl:
-      title: "Grid Template Columns (2xl)"
-      description: "Utilities for specifying the columns in a grid layout, for '2xl' breakpoint."
-      type: integer
-      enum:
-        - 1
-        - 2
-        - 3
-        - 4
-        - 5
-        - 6
-        - 7
-        - 8
-        - 9
-        - 10
-        - 11
-        - 12
-      "meta:enum":
-        1: "1 column"
-        2: "2 columns"
-        3: "3 columns"
-        4: "4 columns"
-        5: "5 columns"
-        6: "6 columns"
-        7: "7 columns"
-        8: "8 columns"
-        9: "9 columns"
-        10: "10 columns"
-        11: "11 columns"
-        12: "12 columns"
-    grid_cols_xl:
-      title: "Grid Template Columns (xl)"
-      description: "Utilities for specifying the columns in a grid layout, for 'xl' breakpoint."
       type: integer
       enum:
         - 1
