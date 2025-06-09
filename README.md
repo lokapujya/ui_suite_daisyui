@@ -2,8 +2,7 @@
 
 A site-builder friendly DaisyUI theme for Drupal, using the UI Suite approach.
 
-Use DaisyUI directly from Drupal backoffice (layout builder, manage display,
-views, blocks...).
+Use DaisyUI directly from Drupal backoffice (layout builder, manage display, views, blocks...).
 
 ## Requirements
 
@@ -22,14 +21,13 @@ This theme also requires the following libraries:
 
 This theme can be used with CDN hosted package of DaisyUI (version 5.0.0-beta.xxx) or by building your own package.
 
-## Required libraries
+## DaisyUI library
 
 ### Default: use CDN hosted package of DaisyUI5
 
-By default, the theme is configured to use CDN hosted package of DaisyUI (version 5.0.0-beta.9) as follows: 
-- inside `ui_suite_daisyui.libraries.yml` file:
+By default, the root theme uses CDN hosted package of DaisyUI 5 as follows (inside `ui_suite_daisyui.libraries.yml` file):
 ```
-daisyui_cdn:
+daisyui:
   remote: https://v5.daisyui.com/
   license:
     name: MIT
@@ -44,22 +42,20 @@ daisyui_cdn:
   js:
     https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4: {}
 
-custom_css:
+breakout:
   css:
     theme:
-      dist/css/custom/custom.css: {}
+      css/breakout/breakout.css: {}
 
-daisyui:
-  css:
-    theme:
-      dist/css/daisyui/output.css: { minified: true }
 ```
 
-### Manually: install Tailwind CSS, DaisyUI with Vite and NPM
+### Manually: use the starterkit provided in the theme to install Tailwind CSS, DaisyUI with Vite/NPM and build your own custom package 
 
-Please follow instructions of UI Suite DaisyUI Starterkit under `starterkits/ui_suite_daisyui_starterkit/README.md`
+Please follow instructions of UI Suite DaisyUI Starterkit under `starterkits/ui_suite_daisyui_starterkit` documented in [the README file](https://git.drupalcode.org/project/ui_suite_daisyui/-/blob/5.0.x/starterkits/ui_suite_daisyui_starterkit/README.md?ref_type=heads) 
 
-### Herocions with Asset Packagist
+## Icons library
+
+### Herocions: use Asset Packagist
 
 If you use the website Asset Packagist, the composer.json can be like:
 ```
@@ -95,11 +91,11 @@ If you use the website Asset Packagist, the composer.json can be like:
 }
 ```
 
-## Installation
+## Theme installation
 
 Install as you would normally install a contributed Drupal theme. For further information, see [Installing Drupal Themes](https://www.drupal.org/docs/extending-drupal/themes/installing-themes).
 
-## Configuration
+## Theme configuration
 
 The theme has no menu or modifiable settings on its own.
 
