@@ -29,6 +29,10 @@ props:
       title: "Set custom width?"
       description: "Dialog modal with custom width."
       type: boolean
+    force_open:
+      title: "Force modal to open?"
+      description: "Keeps the modal open (you can add this class using JS)."
+      type: boolean
     responsive_position:
       title: "Responsive position"
       description: "Set position for mobile screen."
