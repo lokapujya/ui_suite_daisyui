@@ -45,4 +45,9 @@
     {{ content }}
   </div>
 {% endif %}
-</div>
+
+{% if collapse_type == 'details' %}
+  </details>
+{% else %}
+  </div>
+{% endif %}
