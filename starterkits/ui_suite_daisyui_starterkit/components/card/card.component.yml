@@ -83,3 +83,7 @@ props:
       "meta:enum":
         border: "Default"
         dash: "Dash"
+    url:
+      title: URL
+      description: "The card wrapper URL. Optional."
+      $ref: "ui-patterns://url"

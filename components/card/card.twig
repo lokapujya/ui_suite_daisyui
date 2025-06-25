@@ -33,8 +33,14 @@
 {% set figure_attributes = figure_attributes.addClass(figure_classes) %}
 
 {% set heading_level = heading_level|default(2) %}
+{% set tag_name = 'div' %}
 
-<div {{ attributes }}>
+{% if url is not empty %}
+  {% set tag_name = 'a' %}
+  {% set attributes = attributes.setAttribute('href', url) %}
+{% endif %}
+
+<{{ tag_name }} {{ attributes }}>
   {% if image and not image_bottom %}
     <figure {{ figure_attributes }}>
     {% if centered %}
@@ -73,4 +79,4 @@
     {% endif %}
     </figure>
   {% endif %}
-</div>
+</{{ tag_name }}>
