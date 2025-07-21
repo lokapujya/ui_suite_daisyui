@@ -1,4 +1,4 @@
-daisyui:
+daisyui_cdn:
   remote: https://v5.daisyui.com/
   license:
     name: MIT
