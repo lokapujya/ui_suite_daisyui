@@ -23,31 +23,25 @@ This theme can be used with CDN hosted package of DaisyUI (version 5.0.0-beta.xx
 
 ## DaisyUI library
 
-### Default: use CDN hosted package of DaisyUI5
+### Default: Precompiled package of DaisyUI5
 
-By default, the root theme uses CDN hosted package of DaisyUI 5 as follows (inside `ui_suite_daisyui.libraries.yml` file):
+By default, the root theme uses a precompiled package of DaisyUI 5 as follows (inside `ui_suite_daisyui.libraries.yml` file):
 ```
 daisyui:
-  remote: https://v5.daisyui.com/
   license:
     name: MIT
     url: https://github.com/saadeghi/daisyui/blob/v5/packages/daisyui/LICENSE
     gpl-compatible: false
   css:
     theme:
-      https://cdn.jsdelivr.net/npm/daisyui@5:
+      "dist/css/app.css":
         { minified: true }
-      https://cdn.jsdelivr.net/npm/daisyui@5/themes.css:
-        { minified: true }
-  js:
-    https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4: {}
-
-breakout:
-  css:
-    theme:
-      css/breakout/breakout.css: {}
 
 ```
+
+If you want to update / rebuild it, run these commands to generate the CSS files: 
+- `npm install`
+- `npm run build`
 
 ### Manually: use the starterkit provided in the theme to install Tailwind CSS, DaisyUI with Vite/NPM and build your own custom package 
 

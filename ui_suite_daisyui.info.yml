@@ -6,12 +6,10 @@ core_version_requirement: ^10.3 || ^11
 logo: logo.png
 dependencies:
   - ui_patterns:ui_patterns
-  - ui_styles:ui_styles_block
   - ui_icons:ui_icons
   - ui_icons:ui_icons_patterns
 libraries:
-  - ui_suite_daisyui/daisyui_cdn
-  - ui_suite_daisyui/breakout
+  - ui_suite_daisyui/daisyui
 regions:
   navbar_start: Navbar start
   navbar_center: Navbar center
