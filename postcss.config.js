@@ -8,8 +8,7 @@ export default (ctx) => ({
   // If 'ctx.options.map' is defined, it uses that; otherwise, it defaults to 'false'.
   map: ctx.options?.map || false,
   plugins: [
-    stylelint({}),
-    postcssImport({plugins: [stylelint()]}),
+    postcssImport({ plugins: [stylelint()] }),
     tailwindcss(),
   ],
 });

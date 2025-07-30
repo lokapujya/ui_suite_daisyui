@@ -1,1 +1,2 @@
-<div {{ attributes }}>{{ items }}</div>
+{% set attributes = create_attribute(attributes) %}
+<div {{ attributes  }}>{{ items }}</div>
