@@ -29,7 +29,7 @@ export default {
     "at-rule-no-unknown": [
       true,
       {
-        "ignoreAtRules": ["tailwind", "theme", "reference", 'source', 'plugin']
+        "ignoreAtRules": ["tailwind", "theme", "reference", 'source', 'plugin', 'utility']
       }
     ]
   }

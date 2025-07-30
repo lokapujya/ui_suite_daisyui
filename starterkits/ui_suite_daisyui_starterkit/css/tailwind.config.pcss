@@ -1,4 +1,7 @@
 @theme {
+  /**
+   * Font configuration.
+   */
   --font-sans:
     ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
     "Segoe UI Symbol", "Noto Color Emoji";
@@ -7,10 +10,9 @@
     ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
     "Courier New", monospace;
 
-  --container-md: 28rem;
-  --container-lg: 32rem;
-  --container-xl: 36rem;
-
+  /**
+   * Text configuration.
+   */
   --text-base: 1rem;
   --text-base--line-height: calc(1.5 / 1);
   --text-lg: 1.125rem;
@@ -19,4 +21,22 @@
   --text-xl--line-height: calc(1.75 / 1.25);
   --text-2xl: 1.5rem;
   --text-2xl--line-height: calc(2 / 1.5);
+
+  /**
+   * Grid configuration.
+   */
+  --grid-cols--50x25: minmax(0, 2fr) minmax(0, 1fr);
+
+  --grid-cols--25x75: minmax(0, 1fr) minmax(0, 3fr);
+  --grid-cols--75x25: minmax(0, 3fr) minmax(0, 1fr);
+  --grid-cols--33x66: minmax(0, 2fr) minmax(0, 1fr);
+  --grid-cols--66x33: minmax(0, 1fr) minmax(0, 2fr);
+  --grid-cols--25x50x25: minmax(0, 1fr) minmax(0, 2fr) minmax(0, 1fr);
+
+  /**
+   * Max width/container configuration.
+   */
+  --container-4xl: 56rem;
+  --container-6xl: 72rem;
+  --container-8xl: 96rem;
 }
