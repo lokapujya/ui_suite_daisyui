@@ -20,9 +20,6 @@ regions:
   page_top: 'Page top'
   page_bottom: 'Page bottom'
 
-ckeditor5-stylesheets:
-  - assets/css/ckeditor5.css
-
 libraries:
   - ui_suite_daisyui_starterkit/daisyui
 
