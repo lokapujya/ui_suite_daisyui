@@ -98,7 +98,7 @@ daisyui:
       "dist/css/themes/dark.css": { minified: true }
 ``` 
 
-As the UI Skins definition of this theme is already present in the parent theme, nothing has to be updated on this part.
+As the UI Skins definition of this theme is already present in the parent theme, nothing has to be updated on this part. The Dark DaisyUI theme is available under /admin/appearance/settings/my_daisyui_theme in the theme section.
 
 ### Adding a new (random) theme
 
