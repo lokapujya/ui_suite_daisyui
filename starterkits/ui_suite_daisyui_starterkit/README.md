@@ -98,6 +98,8 @@ daisyui:
       "dist/css/themes/dark.css": { minified: true }
 ``` 
 
+As the UI Skins definition of this theme is already present in the parent theme, nothing has to be updated on this part.
+
 ### Adding a new (random) theme
 
 #### Adding new .pcss.css file
@@ -159,7 +161,9 @@ daisyui:
       "dist/css/themes/random.css": { minified: true }
 ```
 
-#### Updating the ui_skins.themes.yml file
+#### Adding of updating the ui_skins.themes.yml file
+
+If `my_daisyui_theme.ui_skins.themes.yml` file doesn't exist in your theme, just create it.
 
 In order to use this new DaisyUI theme as configuration thanks to UI Skins modules, add a new definition to the `my_daisyui_theme.ui_skins.themes.yml` file as follows: 
 
