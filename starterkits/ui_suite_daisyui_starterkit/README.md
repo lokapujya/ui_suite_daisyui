@@ -37,7 +37,9 @@ Tailwind CSS can be configured under `tailwind.config.pcss` and DaisyUI can be c
 Additional Tailwind CSS plugins should included in the app.pcss as Tailwind Typography plugin that is already in the starterkit under `css/plugins/tailwindcss.typography.config.pcss`.
 
 ### DaisyUI themes:
-DaisyUI themes are placed under css/themes/theme.pcss.css and must included in `ui_suite_daisyui_starterkit.libraries.yml`
+DaisyUI themes are placed under css/themes/theme.pcss.css and must included in `ui_suite_daisyui_starterkit.libraries.yml`.
+
+For a detailed documentation on how to deal with DaisyUI themes, please refer to the _Working with DaisyUI themes_ section below.
 
 ### Using NPM
 
