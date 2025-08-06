@@ -36,7 +36,7 @@ After that you can enable your theme under: `/admin/appearance` in the Drupal UI
 Tailwind CSS can be configured under `tailwind.config.pcss` and DaisyUI can be configured under `css/plugins/daisyui.config.pcss`.
 Additional Tailwind CSS plugins should included in the app.pcss as Tailwind Typography plugin that is already in the starterkit under `css/plugins/tailwindcss.typography.config.pcss`.
 
-### DaisyUI themes:
+### DaisyUI themes
 DaisyUI themes are placed under css/themes/theme.pcss.css and must included in `ui_suite_daisyui_starterkit.libraries.yml`.
 
 For a detailed documentation on how to deal with DaisyUI themes, please refer to the _Working with DaisyUI themes_ section below.
@@ -75,6 +75,8 @@ For a detailed documentation on how to deal with DaisyUI themes, please refer to
 
 Let's focus on the DaiysUI Dark theme override already there in the starterkit, provided as an example. 
 
+#### Updating new .pcss.css file
+
 In the `css/themes/dark.pcss.css` file the primary color of the theme has been overriden as follows:
 
 ```
@@ -89,7 +91,11 @@ In the `css/themes/dark.pcss.css` file the primary color of the theme has been o
 }
 ```
 
+#### Building the new DiasyUI package
+
 `npm run build` has been already run for this change and has generated the `dist/css/themes/dark.css` file.
+
+#### Updating the DaisyUI library
 
 In order for the theme to be aware of this theme, the `my_daisyui_theme.libraries.yml` declares the library as follows:
 ```
@@ -99,6 +105,8 @@ daisyui:
       ...
       "dist/css/themes/dark.css": { minified: true }
 ``` 
+
+#### About UI Skins awarness
 
 As the UI Skins definition of this theme is already present in the parent theme, nothing has to be updated on this part. 
 
@@ -165,7 +173,7 @@ daisyui:
       "dist/css/themes/random.css": { minified: true }
 ```
 
-#### Adding of updating the ui_skins.themes.yml file
+#### Adding or updating the ui_skins.themes.yml file
 
 If `my_daisyui_theme.ui_skins.themes.yml` file doesn't exist in your theme, just create it.
 
