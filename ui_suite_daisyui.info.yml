@@ -17,3 +17,5 @@ regions:
   content: Content
   sidebar: Sidebar
   footer: Footer
+ckeditor5-stylesheets:
+  - dist/css/app.css

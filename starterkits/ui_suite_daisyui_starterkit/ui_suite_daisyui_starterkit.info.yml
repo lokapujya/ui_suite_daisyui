@@ -28,3 +28,6 @@ libraries-override:
     css:
       theme:
         "dist/css/app.css": false
+
+ckeditor5-stylesheets:
+  - dist/css/app.css
