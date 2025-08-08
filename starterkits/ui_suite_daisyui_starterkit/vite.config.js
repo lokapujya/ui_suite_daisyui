@@ -3,6 +3,8 @@ import { resolve, join, relative } from 'path';
 import { globSync } from 'glob';
 import { viteStaticCopy } from 'vite-plugin-static-copy';
 import svgSpritePlugin from '@pivanov/vite-plugin-svg-sprite';
+import { baseTheme } from './.daisyui.config.js';
+import tailwindcss from '@tailwindcss/vite';
 
 /**
  * Defines glob patterns for CSS source files.
@@ -46,7 +48,13 @@ export default defineConfig(() => {
   );
 
   return {
+    resolve: {
+      alias: {
+        '@ui_suite_daisyui': resolve(__dirname, baseTheme),
+      }
+    },
     plugins: [
+      tailwindcss(),
       ...plugins,
       viteStaticCopy({
         targets: [
@@ -58,7 +66,7 @@ export default defineConfig(() => {
       }),
     ],
     css: {
-      postcss: true,
+      postcss: false,
     },
     build: {
       minify: process.env.NODE_ENV === 'production',

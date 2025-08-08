@@ -23,13 +23,13 @@ export default {
     "at-rule-no-deprecated": [
       true,
       {
-        "ignoreAtRules": ["apply"]
+        "ignoreAtRules": ["apply", "utility"]
       }
     ],
     "at-rule-no-unknown": [
       true,
       {
-        "ignoreAtRules": ["tailwind", "theme", "reference", 'source', 'plugin']
+        "ignoreAtRules": ["utility", "tailwind", "theme", "reference", 'source', 'plugin']
       }
     ]
   }

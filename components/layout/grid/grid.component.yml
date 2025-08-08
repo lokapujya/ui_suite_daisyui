@@ -1,0 +1,38 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+
+name: Grid
+group: Layout system
+status: experimental
+description: >
+  A lightweight layout component that arranges content in a CSS Grid. The template
+  outputs a grid container (adds the "grid" class) and renders each item in its own
+  wrapper. Use utilities from "utilities/grid" (e.g., grid-cols-*) and "utilities/gap"
+  (e.g., gap-*, gap-x-*, gap-y-*) to control columns, spacing, and responsiveness.
+  This component is primarily used within Twig templates and is rarely added directly
+  via UI Patterns. For UI-based composition, prefer using the "section" or "layout"
+  components, which wrap and configure the Grid automatically.
+
+props:
+  type: object
+  properties:
+    attributes:
+      title: Container attributes
+      $ref: "ui-patterns://attributes"
+      description: >
+        Attributes for the grid container element. Use this to pass grid-related utility
+        classes such as "grid-cols-3", responsive variants are defined in the utility classes,
+        and spacing utilities like "gap-6" Note: the "grid" class
+        is added by the template.
+
+    item_attributes:
+      title: Item attributes
+      $ref: "ui-patterns://attributes"
+      description: >
+        Attributes applied to every grid item wrapper (each cell). Useful for alignment,
+        sizing, and per-cell utilities (e.g., "h-full", "place-self-center").
+
+slots:
+  items:
+    title: Items
+    description: >
+      A list of renderable items to be placed as cells inside the grid.

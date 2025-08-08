@@ -20,4 +20,4 @@ props:
   variant: default
   heading_level: 2
   attributes:
-    class: ["bg-base-100", "w-96", "shadow-sm"]
+    class: ["bg-base-100", "w-full", "shadow-sm"]

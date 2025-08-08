@@ -154,11 +154,6 @@ sizing_width:
     w-2/5: "2/5"
     w-3/5: "3/5"
     w-4/5: "4/5"
-  previewed_with:
-    - border
-    - bg-neutral-content
-    - my-3
-    - p-2
 
 ################################################################################
 # Spacing.
@@ -171,73 +166,95 @@ spacing_padding_top:
   links:
     - "https://tailwindcss.com/docs/padding"
   options:
-    pt-0: "0"
-    pt-px: "px"
-    pt-0.5: "0.5"
-    pt-1: "1"
-    pt-1.5: "1.5"
-    pt-2: "2"
-    pt-2.5: "2.5"
-    pt-3: "3"
-    pt-3.5: "3.5"
-    pt-4: "4"
-    pt-5: "5"
-    pt-6: "6"
-    pt-7: "7"
-    pt-8: "8"
-  previewed_with:
-    - border
-    - bg-neutral-content
-    - my-3
+    pt-lg: Large
+    pt-md: Medium
+    pt-sm: Small
 
 spacing_padding_bottom:
   category: "Spacing"
   label: "Padding bottom"
   description: "Utilities for controlling an element's padding bottom."
   links:
-    - "https://tailwindcss.com/docs/padding"
+    - "css/utilities/padding.pcss"
   options:
-    pb-0: "0"
-    pb-px: "px"
-    pb-0.5: "0.5"
-    pb-1: "1"
-    pb-1.5: "1.5"
-    pb-2: "2"
-    pb-2.5: "2.5"
-    pb-3: "3"
-    pb-3.5: "3.5"
-    pb-4: "4"
-    pb-5: "5"
-    pb-6: "6"
-    pb-7: "7"
-    pb-8: "8"
-  previewed_with:
-    - border
-    - bg-neutral-content
-    - my-3
+    pb-lg: Large
+    pb-md: Medium
+    pb-sm: Small
 
 spacing_margin_bottom:
   category: "Spacing"
   label: "Margin bottom"
   description: "Utilities for controlling an element's margin bottom."
   links:
-    - "https://tailwindcss.com/docs/margin"
+    - "css/utilities/margin.pcss"
   options:
-    mb-0: "0"
-    mb-px: "px"
-    mb-0.5: "0.5"
-    mb-1: "1"
-    mb-1.5: "1.5"
-    mb-2: "2"
-    mb-2.5: "2.5"
-    mb-3: "3"
-    mb-3.5: "3.5"
-    mb-4: "4"
-    mb-5: "5"
-    mb-6: "6"
-    mb-7: "7"
-    mb-8: "8"
-  previewed_with:
-    - border
-    - bg-neutral-content
-    - my-3
+    mb-lg: "Large"
+    mb-md: "Medium"
+    mb-sm: "Small"
+
+layout_layout:
+  category: "Layout"
+  label: "Layout"
+  description: "Handle layout component."
+  links:
+    - "https://daisyui.com/docs/utilities/#-2"
+  options:
+    layout-grid-1-sm-left:
+      class: "container-md grid-sm-left"
+      label: 1 column small left
+    layout-grid-1-sm-center:
+      class: "container-sm grid-1 gap-md"
+      label: 1 column sm center
+    layout-grid-1-md:
+      class: "container-md grid-1 gap-md"
+      label: 1 column
+    layout-grid-1-full:
+      class: "w-full grid-1 gap-md"
+      label: 1 column full
+    layout-grid-2-md:
+      class: "container-md grid-2 gap-md"
+      label: 2 columns
+    layout-grid-2-md-33x66:
+      class: "container-md grid-2-33x66 gap-md"
+      label: 2 columns 33x66
+    layout-grid-2-md-66x33:
+      class: "container-md grid-2-66x33 gap-md"
+      label: 2 columns 66x33
+    layout-grid-2-sm:
+      class: "container-sm grid-2 gap-md"
+      label: 2 columns small
+    layout-grid-2-sm-33x66:
+      class: "container-sm grid-2-33x66 gap-md"
+      label: 2 columns 33x66 small
+    layout-grid-2-sm-66x33:
+      class: "container-sm grid-2-66x33 gap-md"
+      label: 2 columns 66x33 small
+    layout-grid-3-md:
+      class: "container-md grid-3 gap-md"
+      label: 3 columns
+    layout-grid-3-sm:
+      class: "container-sm grid-3 gap-md"
+      label: 3 columns small
+    layout-grid-4-md:
+      class: "container-md grid-4 gap-md"
+      label: 4 columns
+    layout-grid-5-md:
+      class: "container-sm grid-5 gap-md"
+      label: 5 columns
+
+layout_container:
+  category: "Layout"
+  label: "Container"
+  description: "Handle container width and spacing."
+  links:
+    - "https://daisyui.com/docs/utilities/#-2"
+  options:
+    container-lg:
+      class: "container-md grid-1 gap-md"
+      label: 1 column
+    container-sm:
+      class: "container-sm"
+      label: Container Small
+    container-md:
+      class: "container-md"
+      label: Container

@@ -1,0 +1,38 @@
+name: Preview
+props:
+  attributes:
+    class: "grid-4 gap-md"
+slots:
+  items:
+    - type: component
+      component: "ui_suite_daisyui:card"
+      story: default
+      variant: "default"
+    - type: component
+      component: "ui_suite_daisyui:card"
+      story: default
+      variant: "default"
+    - type: component
+      component: "ui_suite_daisyui:card"
+      story: default
+      variant: "default"
+    - type: component
+      component: "ui_suite_daisyui:card"
+      story: default
+      variant: "default"
+    - type: component
+      component: "ui_suite_daisyui:card"
+      story: default
+      variant: "default"
+    - type: component
+      component: "ui_suite_daisyui:card"
+      story: default
+      variant: "default"
+    - type: component
+      component: "ui_suite_daisyui:card"
+      story: default
+      variant: "default"
+    - type: component
+      component: "ui_suite_daisyui:card"
+      story: default
+      variant: "default"

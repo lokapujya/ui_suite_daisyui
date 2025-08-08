@@ -2,12 +2,15 @@ import { defineConfig } from 'vite';
 import { resolve, join, relative } from 'path';
 import { globSync } from 'glob';
 import svgSpritePlugin from '@pivanov/vite-plugin-svg-sprite';
+import { viteStaticCopy } from 'vite-plugin-static-copy';
+import tailwindcss from '@tailwindcss/vite';
 
 /**
  * Defines glob patterns for CSS source files.
  */
 const cssGlob = {
   '': 'css/**/*.pcss.css',
+  'css': 'components/**/*.pcss.css',
 };
 
 /**
@@ -47,6 +50,18 @@ export default defineConfig(() => {
     css: {
       postcss: true,
     },
+    plugins: [
+      tailwindcss(),
+      ...plugins,
+      viteStaticCopy({
+        targets: [
+          {
+            src: 'dist/css/components', // Copy compiled CSS directory
+            dest: '../', // to component and folder.
+          },
+        ],
+      }),
+    ],
     build: {
       minify: process.env.NODE_ENV === 'production',
       rollupOptions: {

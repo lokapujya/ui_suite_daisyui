@@ -1,0 +1,67 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+
+name: Container
+group: Layout system
+status: experimental
+description: >
+  A flexible container layout for grouping content, optionally with a header
+  and background area. Supports DaisyUI theming via UI Styles and conditional
+  display of the header.
+
+slots:
+  content:
+    title: Content
+    description: >
+      The main content area of the container. Can hold any components, text,
+      or other layout elements.
+
+  header:
+    title: Header
+    description: >
+      The top section of the container, typically used for a title, navigation,
+      or introductory elements. Visibility can be toggled with the
+      'display_header' property.
+
+  background:
+    title: Background
+    description: >
+      Slot for the container’s background, such as an image, gradient, or
+      decorative pattern placed behind the content.
+
+props:
+  type: object
+  properties:
+    attributes:
+      title: Attributes
+      $ref: "ui-patterns://attributes"
+      description: >
+        Utility/HTML attributes (CSS classes) from UI Styles. These are applied
+        to the container’s inner wrapper to control spacing, layout, and other
+        visual properties.
+
+        Commonly used UI Style keys for this component are:
+        - **spacing_margin_bottom** — controls bottom margin.
+        - **spacing_padding_bottom** — controls bottom padding.
+        - **spacing_padding_top** — controls top padding.
+        - **layout_container** — controls container width, max-width, and
+          horizontal alignment.
+
+        The corresponding CSS for these keys is defined in the project's
+        `css/utilities/*.pcss` files.
+
+    theme:
+      title: Theme
+      type: string
+      description: >
+        DaisyUI theme for the container (as defined in UI Styles). The value
+        'light' is treated as the default and does not output a `data-theme`
+        attribute; all other values are rendered as a `data-theme` attribute
+        on the container.
+
+    display_header:
+      title: Display header
+      type: boolean
+      default: false
+      description: >
+        Controls visibility of the header slot. If set to false, the header
+        area will be hidden even if header content is provided.

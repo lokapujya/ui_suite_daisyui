@@ -9,6 +9,11 @@
 @import "./plugins/daisyui.config.pcss";
 @import "./plugins/tailwindcss.typography.config.pcss";
 
+@import "./utilities/gap.pcss";
+@import "./utilities/grid.pcss";
+@import "./utilities/margin.pcss";
+@import "./utilities/padding.pcss";
+
 /**
  * Declare all source files to take into account all utility classes used in the theme for the build process.
  */
@@ -21,3 +26,8 @@
 @source "../../../contrib/ui_suite_daisyui/components/**/*.{twig,js,yml}";
 @source "../../../contrib/ui_suite_daisyui/*.icons.yml";
 @source "../../../contrib/ui_suite_daisyui/*.ui_styles.yml";
+
+@source "../../../templates/**/*.{twig,js}";
+@source "../../../components/**/*.{twig,js,yml}";
+@source "../../../*.icons.yml";
+@source "../../../*.ui_styles.yml";

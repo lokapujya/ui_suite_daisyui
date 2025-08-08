@@ -1,0 +1,42 @@
+{#
+/**
+ * @file
+ *
+ * Grid component.
+ */
+#}
+{% set class = attributes.class|default('') %}
+{% set classes = class|split(' ') %}
+
+{% set container_classes = classes|filter(c => 'grid-' not in c)|join(' ') %}
+{% set grid_classes = classes|filter(c => 'grid-' in c )|join(' ') %}
+{% set gap_classes = classes|filter(c => 'gap-' in c )|join(' ') %}
+{% if gap_classes is empty %}
+  {% set gap_classes = 'gap-md' %}
+{% endif %}
+
+{% set grid %}
+  {{
+    include ('ui_suite_daisyui:grid', {
+      attributes: create_attribute({'class': grid_classes}).addClass(gap_classes),
+      items: items,
+      item_attributes: item_attributes,
+    })
+  }}
+{% endset %}
+
+
+{#
+Template
+#}
+
+{{
+  include ('ui_suite_daisyui:container', {
+    attributes: create_attribute({'class': container_classes}),
+    content: grid,
+    header: header,
+    background: background,
+    display_header: display_header,
+    theme: theme
+  })
+}}
