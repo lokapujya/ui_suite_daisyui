@@ -13,6 +13,7 @@ const config = {
       name: '@christianwiedemann/storybook-addon-sdc', // 3. Configure addon.
       options: {
         sdcStorybookOptions: {
+          twigLib: 'twing',
           namespace: 'ui_suite_daisyui', // Your namespace.
         },
         vitePluginTwingDrupalOptions: {

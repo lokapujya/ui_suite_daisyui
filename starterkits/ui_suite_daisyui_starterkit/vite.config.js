@@ -20,6 +20,21 @@ const iconLibs = {
   'default': ['icons/default'],
 };
 
+import tailwindcss from "@tailwindcss/vite";
+
+function aliasToSource(paths) {
+  return {
+    name: "vite-alias-to-source",
+    enforce: "pre",
+    transform(code, id) {
+      if (!id.endsWith(".css")) return;
+      return code.replace(/\@source\s+"([^"]+)";/g, (_, alias) => {
+        const resolved = paths[alias];
+        return resolved ? `@source "${resolved}";` : _;
+      });
+    },
+  };
+}
 
 export default defineConfig(() => {
   const projectRoot = __dirname;
@@ -47,6 +62,7 @@ export default defineConfig(() => {
 
   return {
     plugins: [
+      tailwindcss(),
       ...plugins,
       viteStaticCopy({
         targets: [

@@ -1,5 +1,7 @@
 {% set attributes = (variant != 'default') ? attributes.addClass('timeline-' ~ variant) : attributes %}
 
+{% set items = items and items is not sequence ? [items] : items %}
+
 {% if items %}
 <ul {{ attributes.addClass('timeline') }}>
 {% for item in items %}

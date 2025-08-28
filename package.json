@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "devDependencies": {
-    "@christianwiedemann/storybook-addon-sdc": "^0.9.11",
+    "@christianwiedemann/storybook-addon-sdc": "^0.10.1",
     "@pivanov/vite-plugin-svg-sprite": "^3.0.0",
     "@storybook/addon-docs": "^9.0.18",
     "@storybook/html-vite": "^9.0.18",
