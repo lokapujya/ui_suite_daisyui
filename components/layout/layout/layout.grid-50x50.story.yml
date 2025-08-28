@@ -1,8 +1,9 @@
-name: Theme
+name: Grid 50x50
 props:
+  spacing_attributes:
+    class: [ "pb-auto", "pt-auto" ]
   attributes:
-    class: [ "grid-4", "pb-auto", "pt-auto", "w-4xl" ]
-  theme: dark
+    class: [ "grid-2 container-md" ]
 slots:
   items:
     - type: component

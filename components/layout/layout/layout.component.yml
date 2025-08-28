@@ -68,8 +68,12 @@ slots:
       The top section of the layout, typically containing a title, navigation, or key
       introductory content. Visibility can be controlled using the 'display_header' property.
 
-  items:
-    title: Items
+  content:
+    title: Content
     description: >
-      The main content area of the layout, intended for displaying a collection of elements
-      such as cards, articles, or other components.
+      Content displayed inside the layout component.  
+
+  items:
+    title: Grid Items
+    description: >
+      Items displayed as grid items inside the layout component. Use either items or content.

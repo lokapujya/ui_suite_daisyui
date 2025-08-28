@@ -1,6 +1,6 @@
 $schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
 
-name: Section
+name: Layout columns
 group: Layout system
 status: experimental
 description: >
@@ -10,7 +10,7 @@ description: >
   still allowing background media, headers, alignment, and spacing controls.
   It supports up to five column slots and internally renders the "layout" component,
   which in turn uses the "grid" component to arrange the content. For manual Twig
-  usage or more flexible layouts, prefer using "layout" or "grid" directly.
+  usage or more flexible layouts, prefer using "layout" directly.
 
 props:
   type: object

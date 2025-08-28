@@ -3,14 +3,10 @@
  */
 @reference '../../../css/app.pcss';
 
-.pb-auto {
-  @apply pb-md;
-}
-
-.container[data-on-background] .pt-auto {
+.layout[data-on-background].pt-auto {
   @apply pt-md;
 }
 
-.container-background {
+.layout-background {
   @apply absolute top-0 left-0 z-[-1] h-full w-full overflow-hidden;
 }

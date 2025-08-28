@@ -199,62 +199,16 @@ layout_layout:
   links:
     - "https://daisyui.com/docs/utilities/#-2"
   options:
-    layout-grid-1-sm-left:
-      class: "container-md grid-sm-left"
-      label: 1 column small left
-    layout-grid-1-sm-center:
-      class: "container-sm grid-1 gap-md"
-      label: 1 column sm center
-    layout-grid-1-md:
-      class: "container-md grid-1 gap-md"
-      label: 1 column
-    layout-grid-1-full:
-      class: "w-full grid-1 gap-md"
-      label: 1 column full
-    layout-grid-2-md:
-      class: "container-md grid-2 gap-md"
-      label: 2 columns
-    layout-grid-2-md-33x66:
-      class: "container-md grid-2-33x66 gap-md"
-      label: 2 columns 33x66
-    layout-grid-2-md-66x33:
-      class: "container-md grid-2-66x33 gap-md"
-      label: 2 columns 66x33
-    layout-grid-2-sm:
-      class: "container-sm grid-2 gap-md"
-      label: 2 columns small
-    layout-grid-2-sm-33x66:
-      class: "container-sm grid-2-33x66 gap-md"
-      label: 2 columns 33x66 small
-    layout-grid-2-sm-66x33:
-      class: "container-sm grid-2-66x33 gap-md"
-      label: 2 columns 66x33 small
-    layout-grid-3-md:
-      class: "container-md grid-3 gap-md"
-      label: 3 columns
-    layout-grid-3-sm:
-      class: "container-sm grid-3 gap-md"
-      label: 3 columns small
-    layout-grid-4-md:
-      class: "container-md grid-4 gap-md"
-      label: 4 columns
-    layout-grid-5-md:
-      class: "container-sm grid-5 gap-md"
-      label: 5 columns
-
-layout_container:
-  category: "Layout"
-  label: "Container"
-  description: "Handle container width and spacing."
-  links:
-    - "https://daisyui.com/docs/utilities/#-2"
-  options:
-    container-lg:
-      class: "container-md grid-1 gap-md"
-      label: 1 column
-    container-sm:
-      class: "container-sm"
-      label: Container Small
-    container-md:
-      class: "container-md"
-      label: Container
+    grid-1--sm-left container-md: 1 column small left
+    grid-1 container-sm: 1 column small
+    grid-1 container-md: 1 column
+    grid-1: 1 column full
+    grid-2 container-md: 2 column
+    grid-2-33x66 container-md: 2 columns 33x66
+    grid-2-66x33 container-md: 2 columns 66x33
+    grid-2-33x66 container-sm: 2 columns 66x33
+    grid-2-66x33 container-sm: 2 columns 33x66 (small)
+    grid-3-25x50x25 container-md: 3 columns 33x33x33
+    grid-3 container-md: 3 columns 33x33x33 (small)
+    grid-4 container-md: 4 columns 25x25x25
+    grid-5 container-md: 5 columns 20x20x20x20
