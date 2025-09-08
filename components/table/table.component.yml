@@ -21,7 +21,7 @@ slots:
     title: Header
     description: "A sequence of row components."
   body:
-    title: Header
+    title: Body
     description: "A sequence of row components."
   footer:
     title: Footer
