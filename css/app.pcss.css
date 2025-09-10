@@ -10,11 +10,6 @@
 @import "./plugins/tailwindcss.typography.config.pcss";
 
 @import "./utilities/breakout.pcss";
-@import "./utilities/container.pcss";
-@import "./utilities/gap.pcss";
-@import "./utilities/grid.pcss";
-@import "./utilities/padding.pcss";
-@import "./utilities/margin.pcss";
 
 /**
  * Declare all source files to take into account all utility classes used in the theme for the build process.

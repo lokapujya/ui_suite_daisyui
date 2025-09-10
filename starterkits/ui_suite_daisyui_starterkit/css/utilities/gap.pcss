@@ -1,4 +1,22 @@
 /**
- * Extend or overwrite base utilities.
+ * Responsive utility classes for gap.
+ *
+ * This file contains utility classes for creating responsive gap behavior.
+ *
+ * Class Naming Convention:
+ * - .gap-{size}: Applies bottom margin of the specified size.
+ *
+ * Extending or change this classes based on your needs.
  */
-@import "@ui_suite_daisyui/css/utilities/gap.pcss";
+
+@utility gap-sm {
+  @apply gap-4;
+}
+
+@utility gap-md {
+  @apply gap-6 md:gap-8;
+}
+
+@utility gap-lg {
+  @apply gap-8 md:gap-12;
+}

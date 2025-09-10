@@ -6,7 +6,11 @@
  * See section.component.yml for documentation.
  */
 #}
+
 {% set items_count = items_count|default(4) %}
+{% set attributes = attributes|default(create_attribute()) %}
+{% set spacing_attributes = spacing_attributes|default(create_attribute()) %}
+{% set alignment_attributes = alignment_attributes|default(create_attribute()) %}
 {#
   Pass columns to items.
 #}
@@ -18,8 +22,10 @@
 {#
   Template
 #}
-{{ include ('ui_suite_daisyui:layout', {
-    attributes: attributes.merge(spacing_attributes),
+
+{{ include ('ui_suite_daisyui_starterkit:layout', {
+    attributes: attributes,
+    spacing_attributes: spacing_attributes,
     items: items,
     background: background,
     theme: theme,

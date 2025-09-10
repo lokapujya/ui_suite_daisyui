@@ -4,9 +4,9 @@ name: Layout
 group: Layout system
 status: experimental
 description: >
-  A flexible layout component that defines structure, grid, alignment, spacing, and theming options.
+  A flexible layout component based on UI Styles that defines structure, grid, alignment, spacing, and theming options.
   It can include an optional header, background area, and a list of items arranged in a grid. Designed to be used
-  within the Drupal UI and UI Styles to make easy extendable.
+  within the Drupal UI UI Styles and UI Patterns UI to make easy extendable.
 
 props:
   type: object

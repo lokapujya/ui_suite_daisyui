@@ -5,11 +5,15 @@
  * Layout component.
  */
 #}
+{% set attributes = attributes|default(create_attribute()) %}
+{% set spacing_attributes = spacing_attributes|default(create_attribute()) %}
+{% set alignment_attributes = alignment_attributes|default(create_attribute()) %}
+{% set wrapper_attributes = create_attribute(spacing_attributes) %}
 
 {% set class = attributes.class|default('') %}
 {% set classes = class|split(' ') %}
 
-{% set container_classes = classes|filter(c => 'container-' in c)|join(' ') %}
+{% set main_classes = classes|filter(c => 'grid-' not in c or 'gap-' in c)|join(' ') %}
 {% set grid_classes = classes|filter(c => 'grid-' in c )|join(' ') %}
 {% set gap_classes = classes|filter(c => 'gap-' in c )|join(' ') %}
 {% if gap_classes is empty %}
@@ -22,8 +26,6 @@
     {% endif %}
 {% endset %}
 
-{% set attributes = attributes|default(create_attribute()) %}
-{% set wrapper_attributes = create_attribute(spacing_attributes) %}
 {% set theme = theme == 'light' ? '' : theme %}
 {% set has_background = background|trim|striptags%}
 {% set on_background = has_background or theme %}
@@ -60,7 +62,7 @@
         {{ background }}
     </div>
 {% endif %}
-<div{{ attributes.removeClasses(grid_classes).removeClasses(gap_classes) }}>
+<div{{ create_attribute({class: main_classes}).merge(attributes|without('class')) }}>
     {% if display_header %}
         <div class="pb-sm">{{ header }}</div>
     {% endif %}

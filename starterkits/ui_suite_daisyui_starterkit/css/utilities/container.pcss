@@ -1,4 +1,26 @@
 /**
- * Extend or overwrite base utilities.
+ * Responsive utility classes for container.
+ *
+ * This file contains utility classes for creating responsive container behavior.
+ *
+ * Class Naming Convention:
+ * - .container-{size}: Applies the container with.
+ *
+ * Extending or change this classes based on your needs.
  */
-@import "@ui_suite_daisyui/css/utilities/container.pcss";
+
+@utility container-sm {
+  @apply max-w-2xl px-4 mx-auto;
+}
+
+@utility container-md {
+  @apply max-w-4xl px-4 mx-auto;
+}
+
+@utility container-lg {
+  @apply max-w-6xl px-4 mx-auto;
+}
+
+@utility container-full {
+  @apply px-4 mx-auto;
+}

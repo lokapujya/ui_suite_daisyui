@@ -13,6 +13,7 @@
 @import "./utilities/grid.pcss";
 @import "./utilities/margin.pcss";
 @import "./utilities/padding.pcss";
+@import "./utilities/container.pcss";
 
 /**
  * Declare all source files to take into account all utility classes used in the theme for the build process.
