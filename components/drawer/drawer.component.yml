@@ -12,7 +12,7 @@ slots:
   content:
     title: Content
     description: All your page content goes here
-  sidebar:
+  side:
     title: Sidebar
     description: Sidebar content (menu or anything)
 props:
@@ -25,4 +25,8 @@ props:
     open:
       title: "Open?"
       description: "If true drawer will be opened by default."
-      type: boolean
+      type: string
+      enum:
+        - lg
+        - md
+        - sm

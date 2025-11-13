@@ -1,0 +1,39 @@
+name: Drawer
+slots:
+  start:
+    -
+      type: component
+      component: ui_suite_daisyui:drawer
+      props:
+        drawer_id: library
+      slots:
+        side:
+          type: component
+          component: ui_suite_daisyui:menu
+          story: not_collapsible
+        content:
+          type: component
+          component: ui_suite_daisyui:button
+          slots:
+            label: Menu
+          props:
+            variant: primary
+            drawer_id: library
+    -
+      type: component
+      component: ui_suite_daisyui:button
+      slots:
+        label: daisyUI
+      props:
+        variant: ghost
+  center:
+    type: component
+    component: ui_suite_daisyui:menu
+    story: flat
+    props:
+      variant: horizontal__md
+  end:
+    type: component
+    component: ui_suite_daisyui:button
+    slots:
+      label: Button
