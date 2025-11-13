@@ -1,5 +1,5 @@
 @reference '../../css/app.pcss';
 
 .card-title {
-  @apply text-2xl;
+  @apply title-md;
 }
