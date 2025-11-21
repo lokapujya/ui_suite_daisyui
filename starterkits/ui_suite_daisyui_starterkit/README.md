@@ -175,6 +175,7 @@ daisyui:
 
 #### Adding or updating the ui_skins.themes.yml file
 
+If you have not yet enabled the [UI Skins](https://www.drupal.org/project/ui_skins) module, do so first.
 If `my_daisyui_theme.ui_skins.themes.yml` file doesn't exist in your theme, just create it.
 
 In order to use this new DaisyUI theme as configuration thanks to UI Skins modules, add a new definition to the `my_daisyui_theme.ui_skins.themes.yml` file as follows: 
